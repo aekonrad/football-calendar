@@ -9783,183 +9783,6 @@ END:VEVENT
 BEGIN:VEVENT
 LAST-MODIFIED:00010101T000000Z
 DTSTAMP:00010101T000000Z
-LOCATION:Hill Dickinson Stadium\, Liverpool
-X-ECAL-SCHEDULE:
-DTSTART:20261129T120000Z
-DTEND:20261129T140000Z
-SUMMARY:📰⚽️ Everton v Liverpool
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848aa0a866b
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 12 | Watch live on UK - TNT Sports. Li
- sten live on TalkSport | #EVELIV\n\n📰 Premier League injury news: Latest
-  updates for all clubs\n\nRead all about it 👇\nhttps://premlge.co/f/2yFg
- Tl/3NSJK\n\nLatest Premier League News\nhttps://premlge.co/f/2yzxmH/3NSJK\n
- \nLatest Everton News\nhttps://premlge.co/f/2qTRlc/3NSJK\n\nEverton on X\nh
- ttps://premlge.co/f/2gRXFZ/3NSJK\n\nLatest Liverpool News\nhttps://premlge.
- co/f/2qTRlg/3NSJK\n\nLiverpool on X\nhttps://premlge.co/f/2qTRln/3NSJK\n\nM
- anage my ECAL\nhttps://premlge.co/f/2gRXGs/3NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
-LOCATION:Emirates Stadium\, London
-X-ECAL-SCHEDULE:
-DTSTART:20261129T163000Z
-DTEND:20261129T183000Z
-SUMMARY:📰⚽️ Arsenal v Manchester City
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075954aa884dbe019931
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 12 | Watch live on UK - Sky Sports. Li
- sten live on BBC Radio 5 Live | #ARSMCI\n\n📰 Ten KEY questions for Match
- week 12's fixtures\n\nRead all about it 👇\nhttps://premlge.co/f/2yFknL/3
- NSJK\n\nLatest Premier League News\nhttps://premlge.co/f/2yzGTQ/3NSJK\n\nLa
- test Arsenal News\nhttps://premlge.co/f/2gRXCc/3NSJK\n\nArsenal on X\nhttps
- ://premlge.co/f/2gRXCh/3NSJK\n\nLatest Manchester City News\nhttps://premlg
- e.co/f/2qCvZw/3NSJK\n\nManchester City on X\nhttps://premlge.co/f/2gRXCy/3N
- SJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRXCQ/3NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
-LOCATION:American Express Stadium\, Falmer
-X-ECAL-SCHEDULE:
-DTSTART:20261129T140500Z
-DTEND:20261129T160500Z
-SUMMARY:📰⚽️ Brighton & Hove Albion v Newcastle United
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848aa0a8669
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 12 | Watch live on UK - Sky Sports. Li
- sten live on BBC Radio 5 Live | #BHANEW\n\n📰 Premier League Golden Boot 
- 2026/27: Top Scorers and Rankings\n\nRead all about it 👇\nhttps://premlg
- e.co/f/2yFknP/3NSJK\n\nLatest Premier League News\nhttps://premlge.co/f/2yz
- GTm/3NSJK\n\nLatest Brighton & Hove Albion News\nhttps://premlge.co/f/2qTP9
- t/3NSJK\n\nBrighton & Hove Albion on X\nhttps://premlge.co/f/2qTP9w/3NSJK\n
- \nLatest Newcastle United News\nhttps://premlge.co/f/2qTP9D/3NSJK\n\nNewcas
- tle United on X\nhttps://premlge.co/f/2qTP9J/3NSJK\n\nManage my ECAL\nhttps
- ://premlge.co/f/2gRXDR/3NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
-LOCATION:Stadium of Light\, Sunderland
-X-ECAL-SCHEDULE:
-DTSTART:20261129T140500Z
-DTEND:20261129T160500Z
-SUMMARY:📰⚽️ Sunderland v Tottenham Hotspur
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848aa0a8671
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 12 | Watch live on UK - Sky Sports. Li
- sten live on BBC Radio 5 Live | #SUNTOT\n\n📰 Premier League injury news:
-  Latest updates for all clubs\n\nRead all about it 👇\nhttps://premlge.co
- /f/2yFknQ/3NSJK\n\nLatest Premier League News\nhttps://premlge.co/f/2yzGTL/
- 3NSJK\n\nLatest Sunderland News\nhttps://premlge.co/f/2qTPcS/3NSJK\n\nSunde
- rland on X\nhttps://premlge.co/f/2gRXNs/3NSJK\n\nLatest Tottenham Hotspur N
- ews\nhttps://premlge.co/f/2qTPcV/3NSJK\n\nTottenham Hotspur on X\nhttps://p
- remlge.co/f/2qTPd1/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRXNZ/3NS
- JK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
-LOCATION:Craven Cottage\, London
-X-ECAL-SCHEDULE:
-DTSTART:20261129T140500Z
-DTEND:20261129T160500Z
-SUMMARY:📰⚽️ Fulham v AFC Bournemouth
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848aa0a866c
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 12 | Watch live on UK - Sky Sports. Li
- sten live on BBC Radio 5 Live | #FULBOU\n\n📰 Ten KEY questions for Match
- week 12's fixtures\n\nRead all about it 👇\nhttps://premlge.co/f/2yFknR/3
- NSJK\n\nLatest Premier League News\nhttps://premlge.co/f/2yzGSM/3NSJK\n\nLa
- test Fulham News\nhttps://premlge.co/f/2qCw1v/3NSJK\n\nFulham on X\nhttps:/
- /premlge.co/f/2gRXGR/3NSJK\n\nLatest AFC Bournemouth News\nhttps://premlge.
- co/f/2gRXGW/3NSJK\n\nAFC Bournemouth on X\nhttps://premlge.co/f/2gRXH2/3NSJ
- K\n\nManage my ECAL\nhttps://premlge.co/f/2gRXHm/3NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
-LOCATION:Selhurst Park\, London
-X-ECAL-SCHEDULE:
-DTSTART:20261129T140500Z
-DTEND:20261129T160500Z
-SUMMARY:📰⚽️ Crystal Palace v Hull City
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848aa0a866a
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 12 | Watch live on UK - Sky Sports. Li
- sten live on BBC Radio 5 Live | #CRYHUL\n\n📰 Premier League Golden Boot 
- 2026/27: Top Scorers and Rankings\n\nRead all about it 👇\nhttps://premlg
- e.co/f/2yFknV/3NSJK\n\nLatest Premier League News\nhttps://premlge.co/f/2yz
- GTJ/3NSJK\n\nLatest Crystal Palace News\nhttps://premlge.co/f/2qCvZR/3NSJK\
- n\nCrystal Palace on X\nhttps://premlge.co/f/2gRXFg/3NSJK\n\nLatest Hull Ci
- ty News\nhttps://premlge.co/f/2qCvZV/3NSJK\n\nHull City on X\nhttps://preml
- ge.co/f/2gRXFr/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRXFJ/3NSJK\n
- \n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
 LOCATION:Emirates Stadium\, London
 X-ECAL-SCHEDULE:
 DTSTART:20270123T173000Z
@@ -10178,6 +10001,180 @@ DESCRIPTION:Premier League Matchweek 22 | Watch live on UK - TNT Sports | #
  lge.co/f/2qTRqq/3NSJK\n\nLatest Manchester City News\nhttps://premlge.co/f/
  2qTRqw/3NSJK\n\nManchester City on X\nhttps://premlge.co/f/2qTRqB/3NSJK\n\n
  Manage my ECAL\nhttps://premlge.co/f/2gRZLm/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Hill Dickinson Stadium\, Liverpool
+X-ECAL-SCHEDULE:
+DTSTART:20261129T120000Z
+DTEND:20261129T140000Z
+SUMMARY:🟣⚽️ Everton v Liverpool
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848aa0a866b
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 12 | Watch live on UK - TNT Sports. Li
+ sten live on TalkSport | #EVELIV\n\nEverything you need to know from kickof
+ f to the final whistle 👇\n\n▶️ Watch LIVE on UK - TNT Sports\nhttps:
+ //premlge.co/f/2trQCY/3NSJK\n\n📱 Matchday LIVE\nhttps://premlge.co/f/2gR
+ XFT/3NSJK\n\nSee other Scores\nhttps://premlge.co/f/2yFCrt/3NSJK\n\nFollow 
+ the match on Everton X\nhttps://premlge.co/f/2gRXFZ/3NSJK\n\nFollow the mat
+ ch on Liverpool X\nhttps://premlge.co/f/2qTRln/3NSJK\n\nManage my ECAL\nhtt
+ ps://premlge.co/f/2gRXGs/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Craven Cottage\, London
+X-ECAL-SCHEDULE:
+DTSTART:20261129T140500Z
+DTEND:20261129T160500Z
+SUMMARY:🟣⚽️ Fulham v AFC Bournemouth
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848aa0a866c
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 12 | Watch live on UK - Sky Sports. Li
+ sten live on BBC Radio 5 Live | #FULBOU\n\nEverything you need to know from
+  kickoff to the final whistle 👇\n\n▶️ Watch LIVE on UK - Sky Sports\
+ nhttps://premlge.co/f/2yxRrX/3NSJK\n\n📱 Matchday LIVE\nhttps://premlge.c
+ o/f/2gRXGJ/3NSJK\n\nSee other Scores\nhttps://premlge.co/f/2yFCrw/3NSJK\n\n
+ Follow the match on Fulham X\nhttps://premlge.co/f/2gRXGR/3NSJK\n\nFollow t
+ he match on AFC Bournemouth X\nhttps://premlge.co/f/2gRXH2/3NSJK\n\nManage 
+ my ECAL\nhttps://premlge.co/f/2gRXHm/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Stadium of Light\, Sunderland
+X-ECAL-SCHEDULE:
+DTSTART:20261129T140500Z
+DTEND:20261129T160500Z
+SUMMARY:🟣⚽️ Sunderland v Tottenham Hotspur
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848aa0a8671
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 12 | Watch live on UK - Sky Sports. Li
+ sten live on BBC Radio 5 Live | #SUNTOT\n\nEverything you need to know from
+  kickoff to the final whistle 👇\n\n▶️ Watch LIVE on UK - Sky Sports\
+ nhttps://premlge.co/f/2yxRrS/3NSJK\n\n📱 Matchday LIVE\nhttps://premlge.c
+ o/f/2gRXNg/3NSJK\n\nSee other Scores\nhttps://premlge.co/f/2yFCry/3NSJK\n\n
+ Follow the match on Sunderland X\nhttps://premlge.co/f/2gRXNs/3NSJK\n\nFoll
+ ow the match on Tottenham Hotspur X\nhttps://premlge.co/f/2qTPd1/3NSJK\n\nM
+ anage my ECAL\nhttps://premlge.co/f/2gRXNZ/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:American Express Stadium\, Falmer
+X-ECAL-SCHEDULE:
+DTSTART:20261129T140500Z
+DTEND:20261129T160500Z
+SUMMARY:🟣⚽️ Brighton & Hove Albion v Newcastle United
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848aa0a8669
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 12 | Watch live on UK - Sky Sports. Li
+ sten live on BBC Radio 5 Live | #BHANEW\n\nEverything you need to know from
+  kickoff to the final whistle 👇\n\n▶️ Watch LIVE on UK - Sky Sports\
+ nhttps://premlge.co/f/2yxRrv/3NSJK\n\n📱 Matchday LIVE\nhttps://premlge.c
+ o/f/2gRXD7/3NSJK\n\nSee other Scores\nhttps://premlge.co/f/2yFCrz/3NSJK\n\n
+ Follow the match on Brighton & Hove Albion X\nhttps://premlge.co/f/2qTP9w/3
+ NSJK\n\nFollow the match on Newcastle United X\nhttps://premlge.co/f/2qTP9J
+ /3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRXDR/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Selhurst Park\, London
+X-ECAL-SCHEDULE:
+DTSTART:20261129T140500Z
+DTEND:20261129T160500Z
+SUMMARY:🟣⚽️ Crystal Palace v Hull City
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848aa0a866a
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 12 | Watch live on UK - Sky Sports. Li
+ sten live on BBC Radio 5 Live | #CRYHUL\n\nEverything you need to know from
+  kickoff to the final whistle 👇\n\n▶️ Watch LIVE on UK - Sky Sports\
+ nhttps://premlge.co/f/2yxRrN/3NSJK\n\n📱 Matchday LIVE\nhttps://premlge.c
+ o/f/2gRXF4/3NSJK\n\nSee other Scores\nhttps://premlge.co/f/2yFCrD/3NSJK\n\n
+ Follow the match on Crystal Palace X\nhttps://premlge.co/f/2gRXFg/3NSJK\n\n
+ Follow the match on Hull City X\nhttps://premlge.co/f/2gRXFr/3NSJK\n\nManag
+ e my ECAL\nhttps://premlge.co/f/2gRXFJ/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Emirates Stadium\, London
+X-ECAL-SCHEDULE:
+DTSTART:20261129T163000Z
+DTEND:20261129T183000Z
+SUMMARY:🟣⚽️ Arsenal v Manchester City
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075954aa884dbe019931
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 12 | Watch live on UK - Sky Sports. Li
+ sten live on BBC Radio 5 Live | #ARSMCI\n\nEverything you need to know from
+  kickoff to the final whistle 👇\n\n▶️ Watch LIVE on UK - Sky Sports\
+ nhttps://premlge.co/f/2yxRs4/3NSJK\n\n📱 Matchday LIVE\nhttps://premlge.c
+ o/f/2gRXC6/3NSJK\n\nSee other Scores\nhttps://premlge.co/f/2yFCrL/3NSJK\n\n
+ Follow the match on Arsenal X\nhttps://premlge.co/f/2gRXCh/3NSJK\n\nFollow 
+ the match on Manchester City X\nhttps://premlge.co/f/2gRXCy/3NSJK\n\nManage
+  my ECAL\nhttps://premlge.co/f/2gRXCQ/3NSJK\n\n
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 BEGIN:VALARM
 TRIGGER:-PT15M

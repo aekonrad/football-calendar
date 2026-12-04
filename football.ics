@@ -8607,71 +8607,6 @@ END:VEVENT
 BEGIN:VEVENT
 LAST-MODIFIED:00010101T000000Z
 DTSTAMP:00010101T000000Z
-LOCATION:Vitality Stadium\, Bournemouth
-X-ECAL-SCHEDULE:
-DTSTART:20261205T150000Z
-DTEND:20261205T170000Z
-SUMMARY:⚡⚽️ AFC Bournemouth v Hull City
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbe019933
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 14 | Follow the game on Matchday Live 
- | #BOUHUL\n\n⚡ Bournemouth are enjoying their best-ever start to a top-fl
- ight campaign with 22 points from 13 games\, while newly promoted Hull City
-  have lost just three of their opening 13 matches.\n\nDive into the latest 
- news\, press conferences and the final injury updates.\n\nMatch Preview and
-  Lineups\nhttps://premlge.co/f/2gRY2M/3NSJK\n\nLatest Premier League News\n
- https://premlge.co/f/2yKgPd/3NSJK\n\nLatest AFC Bournemouth News\nhttps://p
- remlge.co/f/2qTPhL/3NSJK\n\nAFC Bournemouth on X\nhttps://premlge.co/f/2qTP
- hQ/3NSJK\n\nLatest Hull City News\nhttps://premlge.co/f/2qTPhS/3NSJK\n\nHul
- l City on X\nhttps://premlge.co/f/2nB7Jv/3NSJK\n\nManage my ECAL\nhttps://p
- remlge.co/f/2gRY3t/3NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
-LOCATION:The City Ground\, Nottingham
-X-ECAL-SCHEDULE:
-DTSTART:20261205T173000Z
-DTEND:20261205T193000Z
-SUMMARY:⚡⚽️ Nottingham Forest v Brighton & Hove Albion
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbe019938
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 14 | Watch live on UK - Sky Sports. Li
- sten live on BBC Radio 5 Live | #FORBHA\n\n⚡ Brighton boast eight Premier
-  League clean sheets this season\, while Nottingham Forest look to build on
-  a 1-1 midweek draw at Hull City as they host the Seagulls at the City Grou
- nd.\n\nDive into the latest news\, press conferences and the final injury u
- pdates.\n\nMatch Preview and Lineups\nhttps://premlge.co/f/2gRY81/3NSJK\n\n
- Latest Premier League News\nhttps://premlge.co/f/2yKgPf/3NSJK\n\nLatest Not
- tingham Forest News\nhttps://premlge.co/f/2qCGKh/3NSJK\n\nNottingham Forest
-  on X\nhttps://premlge.co/f/2gRY85/3NSJK\n\nLatest Brighton & Hove Albion N
- ews\nhttps://premlge.co/f/2qCGKn/3NSJK\n\nBrighton & Hove Albion on X\nhttp
- s://premlge.co/f/2gRY8c/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRY8
- K/3NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
 LOCATION:Elland Road\, Leeds
 X-ECAL-SCHEDULE:
 DTSTART:20270101T200000Z
@@ -9139,133 +9074,6 @@ DESCRIPTION:Premier League Matchweek 21 | Watch live on UK - Sky Sports | #
  ttps://premlge.co/f/2qTPHM/3NSJK\n\nDownload the Manchester United App\nhtt
  ps://premlge.co/f/2qTPHW/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRZ
  vx/3NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
-LOCATION:Stamford Bridge\, London
-X-ECAL-SCHEDULE:
-DTSTART:20261205T123000Z
-DTEND:20261205T143000Z
-SUMMARY:🆚⚽️ Chelsea v Liverpool
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848ab04b9f6
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 14 | Watch live on UK - TNT Sports. Li
- sten live on TalkSport | #CHELIV\n\n🆚 Chelsea have won their last two Pr
- emier League meetings with Liverpool at Stamford Bridge—scoring five goal
- s across those two victories.\n\nDive into the latest news\, press conferen
- ces and the final injury updates.\n\nMatch Preview and Lineups\nhttps://pre
- mlge.co/f/2gRXtj/3NSJK\n\nLatest Premier League News\nhttps://premlge.co/f/
- 2yKgQT/3NSJK\n\nLatest Chelsea News\nhttps://premlge.co/f/2qTPjt/3NSJK\n\nC
- helsea on X\nhttps://premlge.co/f/2qTPjx/3NSJK\n\nLatest Liverpool News\nht
- tps://premlge.co/f/2qTPjB/3NSJK\n\nLiverpool on X\nhttps://premlge.co/f/2qT
- PjH/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRXvm/3NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
-LOCATION:Old Trafford\, Manchester
-X-ECAL-SCHEDULE:
-DTSTART:20261205T150000Z
-DTEND:20261205T170000Z
-SUMMARY:👕⚽️ Manchester United v Coventry City
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbe019936
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 14 | Listen live on BBC Radio 5 Live |
-  #MUNCOV\n\n👕 Bruno Fernandes sits on 149 Premier League goal contributi
- ons for Manchester United (75 goals\, 74 assists)—just one goal or assist
-  away from hitting 150 in the competition.\n\nDive into the latest news\, p
- ress conferences and the final injury updates.\n\nMatch Preview and Lineups
- \nhttps://premlge.co/f/2gRY69/3NSJK\n\nLatest Premier League News\nhttps://
- premlge.co/f/2yKgQW/3NSJK\n\nLatest Manchester United News\nhttps://premlge
- .co/f/2qCGK2/3NSJK\n\nManchester United on X\nhttps://premlge.co/f/2gRY6p/3
- NSJK\n\nLatest Coventry City News\nhttps://premlge.co/f/2gRY6x/3NSJK\n\nCov
- entry City on X\nhttps://premlge.co/f/2gRY6K/3NSJK\n\nManage my ECAL\nhttps
- ://premlge.co/f/2gRY72/3NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
-LOCATION:Elland Road\, Leeds
-X-ECAL-SCHEDULE:
-DTSTART:20261205T150000Z
-DTEND:20261205T170000Z
-SUMMARY:⚡⚽️ Leeds United v Ipswich Town
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbe019935
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 14 | Listen live on BBC Radio 5 Live |
-  #LEEIPS\n\n⚡ Leeds United remain formidable at Elland Road having avoide
- d defeat in their opening six home matches this term\, while Ipswich Town c
- hase just a second away victory of the campaign.\n\nDive into the latest ne
- ws\, press conferences and the final injury updates.\n\nMatch Preview and L
- ineups\nhttps://premlge.co/f/2gRY5f/3NSJK\n\nLatest Premier League News\nht
- tps://premlge.co/f/2yKgQZ/3NSJK\n\nLatest Leeds United News\nhttps://premlg
- e.co/f/2qTPk6/3NSJK\n\nLeeds United on X\nhttps://premlge.co/f/2gRY5y/3NSJK
- \n\nLatest Ipswich Town News\nhttps://premlge.co/f/2qTPkb/3NSJK\n\nIpswich 
- Town on X\nhttps://premlge.co/f/2nB7Jy/3NSJK\n\nManage my ECAL\nhttps://pre
- mlge.co/f/2gRY5X/3NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
-LOCATION:Villa Park\, Birmingham
-X-ECAL-SCHEDULE:
-DTSTART:20261205T150000Z
-DTEND:20261205T170000Z
-SUMMARY:🆚⚽️ Aston Villa v Crystal Palace
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848aa0a867c
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 14 | Follow the game on Matchday Live 
- | #VILCRY\n\n🆚 Crystal Palace are unbeaten in their last five Premier Le
- ague matches against Aston Villa (3 wins\, 2 draws)\, outscoring the Villan
- s 14-3 as Villa chase their first win since 2023.\n\nDive into the latest n
- ews\, press conferences and the final injury updates.\n\nMatch Preview and 
- Lineups\nhttps://premlge.co/f/2gRY1Q/3NSJK\n\nLatest Premier League News\nh
- ttps://premlge.co/f/2yKgR2/3NSJK\n\nLatest Aston Villa News\nhttps://premlg
- e.co/f/2qTPkD/3NSJK\n\nAston Villa on X\nhttps://premlge.co/f/2gRY1Y/3NSJK\
- n\nLatest Crystal Palace News\nhttps://premlge.co/f/2qTPkK/3NSJK\n\nCrystal
-  Palace on X\nhttps://premlge.co/f/2gRY28/3NSJK\n\nManage my ECAL\nhttps://
- premlge.co/f/2gRY2t/3NSJK\n\n
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 BEGIN:VALARM
 TRIGGER:-PT15M
@@ -10208,6 +10016,181 @@ DESCRIPTION:The Drama doesn’t stop at the final whistle!\n\nDive back int
  sults\nhttps://premlge.co/f/2yKbFC/3NSJK\n\nLatest Tottenham Hotspur News\n
  https://premlge.co/f/2qTPhp/3NSJK\n\nLatest Fulham News\nhttps://premlge.co
  /f/2qTPhw/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRY1s/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Stamford Bridge\, London
+X-ECAL-SCHEDULE:
+DTSTART:20261205T123000Z
+DTEND:20261205T143000Z
+SUMMARY:📰⚽️ Chelsea v Liverpool
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848ab04b9f6
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 14 | Watch live on UK - TNT Sports. Li
+ sten live on TalkSport | #CHELIV\n\n📰 Get all the team news ahead of the
+  weekend's matches\n\nRead all about it 👇\nhttps://premlge.co/f/2yLrDr/3
+ NSJK\n\nLatest Premier League News\nhttps://premlge.co/f/2yKgQT/3NSJK\n\nLa
+ test Chelsea News\nhttps://premlge.co/f/2qTPjt/3NSJK\n\nChelsea on X\nhttps
+ ://premlge.co/f/2qTPjx/3NSJK\n\nLatest Liverpool News\nhttps://premlge.co/f
+ /2qTPjB/3NSJK\n\nLiverpool on X\nhttps://premlge.co/f/2qTPjH/3NSJK\n\nManag
+ e my ECAL\nhttps://premlge.co/f/2gRXvm/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Old Trafford\, Manchester
+X-ECAL-SCHEDULE:
+DTSTART:20261205T150000Z
+DTEND:20261205T170000Z
+SUMMARY:📰⚽️ Manchester United v Coventry City
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa884dbe019936
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 14 | Listen live on BBC Radio 5 Live |
+  #MUNCOV\n\n📰 Premier League injury news: Latest updates for all clubs\n
+ \nRead all about it 👇\nhttps://premlge.co/f/2yLxMQ/3NSJK\n\nLatest Premi
+ er League News\nhttps://premlge.co/f/2yKgQW/3NSJK\n\nLatest Manchester Unit
+ ed News\nhttps://premlge.co/f/2qCGK2/3NSJK\n\nManchester United on X\nhttps
+ ://premlge.co/f/2gRY6p/3NSJK\n\nLatest Coventry City News\nhttps://premlge.
+ co/f/2gRY6x/3NSJK\n\nCoventry City on X\nhttps://premlge.co/f/2gRY6K/3NSJK\
+ n\nManage my ECAL\nhttps://premlge.co/f/2gRY72/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Elland Road\, Leeds
+X-ECAL-SCHEDULE:
+DTSTART:20261205T150000Z
+DTEND:20261205T170000Z
+SUMMARY:📰⚽️ Leeds United v Ipswich Town
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa884dbe019935
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 14 | Listen live on BBC Radio 5 Live |
+  #LEEIPS\n\n📰 Get all the team news ahead of the weekend's matches\n\nRe
+ ad all about it 👇\nhttps://premlge.co/f/2yLxMS/3NSJK\n\nLatest Premier L
+ eague News\nhttps://premlge.co/f/2yKgQZ/3NSJK\n\nLatest Leeds United News\n
+ https://premlge.co/f/2qTPk6/3NSJK\n\nLeeds United on X\nhttps://premlge.co/
+ f/2gRY5y/3NSJK\n\nLatest Ipswich Town News\nhttps://premlge.co/f/2qTPkb/3NS
+ JK\n\nIpswich Town on X\nhttps://premlge.co/f/2nB7Jy/3NSJK\n\nManage my ECA
+ L\nhttps://premlge.co/f/2gRY5X/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Vitality Stadium\, Bournemouth
+X-ECAL-SCHEDULE:
+DTSTART:20261205T150000Z
+DTEND:20261205T170000Z
+SUMMARY:📰⚽️ AFC Bournemouth v Hull City
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa884dbe019933
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 14 | Follow the game on Matchday Live 
+ | #BOUHUL\n\n📰 Premier League referee appointments: Matchweek 14 officia
+ ls\n\nRead all about it 👇\nhttps://premlge.co/f/2yLxN5/3NSJK\n\nLatest P
+ remier League News\nhttps://premlge.co/f/2yKgPd/3NSJK\n\nLatest AFC Bournem
+ outh News\nhttps://premlge.co/f/2qTPhL/3NSJK\n\nAFC Bournemouth on X\nhttps
+ ://premlge.co/f/2qTPhQ/3NSJK\n\nLatest Hull City News\nhttps://premlge.co/f
+ /2qTPhS/3NSJK\n\nHull City on X\nhttps://premlge.co/f/2nB7Jv/3NSJK\n\nManag
+ e my ECAL\nhttps://premlge.co/f/2gRY3t/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:The City Ground\, Nottingham
+X-ECAL-SCHEDULE:
+DTSTART:20261205T173000Z
+DTEND:20261205T193000Z
+SUMMARY:📰⚽️ Nottingham Forest v Brighton & Hove Albion
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa884dbe019938
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 14 | Watch live on UK - Sky Sports. Li
+ sten live on BBC Radio 5 Live | #FORBHA\n\n📰 Premier League referee appo
+ intments: Matchweek 14 officials\n\nRead all about it 👇\nhttps://premlge
+ .co/f/2yLxN8/3NSJK\n\nLatest Premier League News\nhttps://premlge.co/f/2yKg
+ Pf/3NSJK\n\nLatest Nottingham Forest News\nhttps://premlge.co/f/2qCGKh/3NSJ
+ K\n\nNottingham Forest on X\nhttps://premlge.co/f/2gRY85/3NSJK\n\nLatest Br
+ ighton & Hove Albion News\nhttps://premlge.co/f/2qCGKn/3NSJK\n\nBrighton & 
+ Hove Albion on X\nhttps://premlge.co/f/2gRY8c/3NSJK\n\nManage my ECAL\nhttp
+ s://premlge.co/f/2gRY8K/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Villa Park\, Birmingham
+X-ECAL-SCHEDULE:
+DTSTART:20261205T150000Z
+DTEND:20261205T170000Z
+SUMMARY:📰⚽️ Aston Villa v Crystal Palace
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848aa0a867c
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 14 | Follow the game on Matchday Live 
+ | #VILCRY\n\n📰 Premier League injury news: Latest updates for all clubs\
+ n\nRead all about it 👇\nhttps://premlge.co/f/2yLxNg/3NSJK\n\nLatest Prem
+ ier League News\nhttps://premlge.co/f/2yKgR2/3NSJK\n\nLatest Aston Villa Ne
+ ws\nhttps://premlge.co/f/2qTPkD/3NSJK\n\nAston Villa on X\nhttps://premlge.
+ co/f/2gRY1Y/3NSJK\n\nLatest Crystal Palace News\nhttps://premlge.co/f/2qTPk
+ K/3NSJK\n\nCrystal Palace on X\nhttps://premlge.co/f/2gRY28/3NSJK\n\nManage
+  my ECAL\nhttps://premlge.co/f/2gRY2t/3NSJK\n\n
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 BEGIN:VALARM
 TRIGGER:-PT15M
@@ -11321,41 +11304,8 @@ END:VALARM
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-LAST-MODIFIED:20261128T150333Z
-DTSTAMP:20261128T150333Z
-LOCATION:Riyadh Air Metropolitano\, Madrid
-X-ECAL-SCHEDULE:544702905eba34a95e000000
-DTSTART:20261115T194500Z
-DTEND:20261115T214500Z
-SUMMARY:🏴󠁧󠁢󠁥󠁮󠁧󠁿 Spain vs England
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:69afb4e054aa88350e48eece
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:UEFA Nations League | Join the conversation #ThreeLions\n\nJoin
-  My England Football\, our free-to-join rewards programme to recognise the 
- passion of England fans\, grassroots players and volunteers.\n\nPurchase Ti
- ckets\nhttps://ecal.ai/f/2cPCDk/3NSJS\n\nJoin My England Football\nhttps://
- ecal.ai/f/2cPCDl/3NSJS\n\nEngland Store\nhttps://ecal.ai/f/2cPCDm/3NSJS\n\n
- Latest Video\nhttps://ecal.ai/f/2cPCDn/3NSJS\n\nFacebook\nhttps://ecal.ai/f
- /2cPCDp/3NSJS\n\nX\nhttps://ecal.ai/f/2cPCDq/3NSJS\n\nManage my ECAL\nhttps
- ://ecal.ai/f/2cPCDt/3NSJS\n\n
-BEGIN:VALARM
-TRIGGER:-P2DT
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261128T150333Z
-DTSTAMP:20261128T150333Z
+LAST-MODIFIED:20261204T201914Z
+DTSTAMP:20261204T201914Z
 LOCATION:TBC
 X-ECAL-SCHEDULE:544702905eba34a95e000000
 DTSTART:20270327T170000Z
@@ -11387,8 +11337,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261128T150333Z
-DTSTAMP:20261128T150333Z
+LAST-MODIFIED:20261204T201914Z
+DTSTAMP:20261204T201914Z
 LOCATION:Wembley Stadium\, London
 X-ECAL-SCHEDULE:544702905eba34a95e000000
 DTSTART:20270330T184500Z

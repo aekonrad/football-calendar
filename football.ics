@@ -8860,34 +8860,6 @@ END:VEVENT
 BEGIN:VEVENT
 LAST-MODIFIED:00010101T000000Z
 DTSTAMP:00010101T000000Z
-LOCATION:Anfield\, Liverpool
-X-ECAL-SCHEDULE:
-DTSTART:20270130T123000Z
-DTEND:20270130T143000Z
-SUMMARY:⚽️ Liverpool v Everton
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbc65c99c
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 23 | Follow the game on Matchday Live 
- | #LIVEVE\n\nMatchday Live\nhttps://premlge.co/f/2gS11J/3NSJK\n\nShop Offic
- ial Liverpool Merchandise\nhttps://premlge.co/f/2qTRrq/3NSJK\n\nDownload th
- e Liverpool App\nhttps://premlge.co/f/2qTRrt/3NSJK\n\nShop Official Everton
-  Merchandise\nhttps://premlge.co/f/2qTRry/3NSJK\n\nDownload the Everton App
- \nhttps://premlge.co/f/2qTRrF/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f
- /2gS12H/3NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
 LOCATION:Tottenham Hotspur Stadium\, London
 X-ECAL-SCHEDULE:
 DTSTART:20270131T140000Z
@@ -9590,33 +9562,6 @@ END:VEVENT
 BEGIN:VEVENT
 LAST-MODIFIED:00010101T000000Z
 DTSTAMP:00010101T000000Z
-LOCATION:Stamford Bridge\, London
-X-ECAL-SCHEDULE:
-DTSTART:20270130T173000Z
-DTEND:20270130T193000Z
-SUMMARY:⚽️ Chelsea v Nottingham Forest
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbc65c999
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 23 | Follow the game on Matchday Live 
- | #CHEFOR\n\nMatchday Live\nhttps://premlge.co/f/2gRZXR/3NSJK\n\nLatest Che
- lsea News\nhttps://premlge.co/f/2qTPQ4/3NSJK\n\nChelsea on X\nhttps://preml
- ge.co/f/2qTPQ6/3NSJK\n\nLatest Nottingham Forest News\nhttps://premlge.co/f
- /2qTPQf/3NSJK\n\nNottingham Forest on X\nhttps://premlge.co/f/2nB7Mb/3NSJK\
- n\nManage my ECAL\nhttps://premlge.co/f/2gRZYs/3NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
 LOCATION:Vitality Stadium\, Bournemouth
 X-ECAL-SCHEDULE:
 DTSTART:20270131T140000Z
@@ -9718,70 +9663,6 @@ DESCRIPTION:Premier League Matchweek 12 | Watch live on UK - TNT Sports. Li
  co/f/2gRXFZ/3NSJK\n\nLatest Liverpool News\nhttps://premlge.co/f/2qTRlg/3NS
  JK\n\nLiverpool on X\nhttps://premlge.co/f/2qTRln/3NSJK\n\nManage my ECAL\n
  https://premlge.co/f/2gRXGs/3NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
-LOCATION:St. James' Park\, Newcastle
-X-ECAL-SCHEDULE:
-DTSTART:20261206T140000Z
-DTEND:20261206T160000Z
-SUMMARY:🆚⚽️ Newcastle United v Sunderland
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbe019937
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 14 | Watch live on UK - Sky Sports. Li
- sten live on BBC Radio 5 Live | #NEWSUN\n\n🆚 Sunderland are unbeaten in 
- their last ten Premier League meetings with Newcastle United (8 wins\, 2 dr
- aws)\, keeping six clean sheets during that dominant Tyne-Wear derby streak
- .\n\nDive into the latest news\, press conferences and the final injury upd
- ates.\n\nMatch Preview and Lineups\nhttps://premlge.co/f/2gRY7d/3NSJK\n\nLa
- test Premier League News\nhttps://premlge.co/f/2yKJRV/3NSJK\n\nLatest Newca
- stle United News\nhttps://premlge.co/f/2qTRzc/3NSJK\n\nNewcastle United on 
- X\nhttps://premlge.co/f/2qTRzk/3NSJK\n\nLatest Sunderland News\nhttps://pre
- mlge.co/f/2qTRzq/3NSJK\n\nSunderland on X\nhttps://premlge.co/f/2nB7Pz/3NSJ
- K\n\nManage my ECAL\nhttps://premlge.co/f/2gRY7R/3NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
-LOCATION:Hill Dickinson Stadium\, Liverpool
-X-ECAL-SCHEDULE:
-DTSTART:20261206T140000Z
-DTEND:20261206T160000Z
-SUMMARY:⚡⚽️ Everton v Fulham
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848aa0a8680
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 14 | Watch live on UK - Sky Sports. Li
- sten live on BBC Radio 5 Live | #EVEFUL\n\n⚡ Everton have lost just once 
- in six Premier League home games at Hill Dickinson Stadium this season (W3 
- D2)\, while Fulham have struggled for victories under new boss Álvaro Arbe
- loa.\n\nDive into the latest news\, press conferences and the final injury 
- updates.\n\nMatch Preview and Lineups\nhttps://premlge.co/f/2gRY4k/3NSJK\n\
- nLatest Premier League News\nhttps://premlge.co/f/2yKJSB/3NSJK\n\nLatest Ev
- erton News\nhttps://premlge.co/f/2qCGJ5/3NSJK\n\nEverton on X\nhttps://prem
- lge.co/f/2gRY4t/3NSJK\n\nLatest Fulham News\nhttps://premlge.co/f/2qCGJb/3N
- SJK\n\nFulham on X\nhttps://premlge.co/f/2gRY4B/3NSJK\n\nManage my ECAL\nht
- tps://premlge.co/f/2gRY4X/3NSJK\n\n
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 BEGIN:VALARM
 TRIGGER:-PT15M
@@ -9936,38 +9817,6 @@ LAST-MODIFIED:00010101T000000Z
 DTSTAMP:00010101T000000Z
 LOCATION:Tottenham Hotspur Stadium\, London
 X-ECAL-SCHEDULE:
-DTSTART:20261206T163000Z
-DTEND:20261206T183000Z
-SUMMARY:🆚⚽️ Tottenham Hotspur v Arsenal
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848ab04b9f8
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 14 | Watch live on UK - Sky Sports. Li
- sten live on BBC Radio 5 Live | #TOTARS\n\n🆚 Arsenal are unbeaten in the
- ir last eight Premier League derbies against Tottenham (7 wins\, 1 draw)\, 
- having won four consecutive away league visits to Tottenham Hotspur Stadium
- .\n\nDive into the latest news\, press conferences and the final injury upd
- ates.\n\nMatch Preview and Lineups\nhttps://premlge.co/f/2gRY8R/3NSJK\n\nLa
- test Premier League News\nhttps://premlge.co/f/2yKPlx/3NSJK\n\nLatest Totte
- nham Hotspur News\nhttps://premlge.co/f/2qCGGN/3NSJK\n\nTottenham Hotspur o
- n X\nhttps://premlge.co/f/2nsjkm/3NSJK\n\nLatest Arsenal News\nhttps://prem
- lge.co/f/2nsjkp/3NSJK\n\nArsenal on X\nhttps://premlge.co/f/2nsjkq/3NSJK\n\
- nManage my ECAL\nhttps://premlge.co/f/2gRY9f/3NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
-LOCATION:Tottenham Hotspur Stadium\, London
-X-ECAL-SCHEDULE:
 DTSTART:20261203T200000Z
 DTEND:20261203T220000Z
 SUMMARY:▶️⚽️ Tottenham Hotspur 1 - Fulham 1
@@ -10013,35 +9862,6 @@ DESCRIPTION:Premier League Matchweek 14 | Listen live on BBC Radio 5 Live |
  ited X\nhttps://premlge.co/f/2gRY5y/3NSJK\n\nFollow the match on Ipswich To
  wn X\nhttps://premlge.co/f/2nB7Jy/3NSJK\n\nManage my ECAL\nhttps://premlge.
  co/f/2gRY5X/3NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
-LOCATION:Old Trafford\, Manchester
-X-ECAL-SCHEDULE:
-DTSTART:20261205T150000Z
-DTEND:20261205T170000Z
-SUMMARY:🟣⚽️ Manchester United v Coventry City
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbe019936
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 14 | Listen live on BBC Radio 5 Live |
-  #MUNCOV\n\nEverything you need to know from kickoff to the final whistle 
- 👇\n\n▶️ Listen LIVE on BBC Radio 5 Live\nhttps://premlge.co/f/2gRY63
- /3NSJK\n\n📱 Matchday LIVE\nhttps://premlge.co/f/2gRY69/3NSJK\n\nSee othe
- r Scores\nhttps://premlge.co/f/2yLNdp/3NSJK\n\nFollow the match on Manchest
- er United X\nhttps://premlge.co/f/2gRY6p/3NSJK\n\nFollow the match on Coven
- try City X\nhttps://premlge.co/f/2gRY6K/3NSJK\n\nManage my ECAL\nhttps://pr
- emlge.co/f/2gRY72/3NSJK\n\n
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 BEGIN:VALARM
 TRIGGER:-PT15M
@@ -10139,35 +9959,6 @@ END:VEVENT
 BEGIN:VEVENT
 LAST-MODIFIED:00010101T000000Z
 DTSTAMP:00010101T000000Z
-LOCATION:Stamford Bridge\, London
-X-ECAL-SCHEDULE:
-DTSTART:20261205T123000Z
-DTEND:20261205T143000Z
-SUMMARY:🟣⚽️ Chelsea v Liverpool
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848ab04b9f6
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 14 | Watch live on UK - TNT Sports. Li
- sten live on TalkSport | #CHELIV\n\nEverything you need to know from kickof
- f to the final whistle 👇\n\n▶️ Watch LIVE on UK - TNT Sports\nhttps:
- //premlge.co/f/2v1y9x/3NSJK\n\n📱 Matchday LIVE\nhttps://premlge.co/f/2gR
- Xtj/3NSJK\n\nSee other Scores\nhttps://premlge.co/f/2yLNf9/3NSJK\n\nFollow 
- the match on Chelsea X\nhttps://premlge.co/f/2qTPjx/3NSJK\n\nFollow the mat
- ch on Liverpool X\nhttps://premlge.co/f/2qTPjH/3NSJK\n\nManage my ECAL\nhtt
- ps://premlge.co/f/2gRXvm/3NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
 LOCATION:Villa Park\, Birmingham
 X-ECAL-SCHEDULE:
 DTSTART:20261205T150000Z
@@ -10187,6 +9978,208 @@ DESCRIPTION:Premier League Matchweek 14 | Follow the game on Matchday Live
  X\nhttps://premlge.co/f/2gRY1Y/3NSJK\n\nFollow the match on Crystal Palace 
  X\nhttps://premlge.co/f/2gRY28/3NSJK\n\nManage my ECAL\nhttps://premlge.co/
  f/2gRY2t/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:St. James' Park\, Newcastle
+X-ECAL-SCHEDULE:
+DTSTART:20261206T140000Z
+DTEND:20261206T160000Z
+SUMMARY:📰⚽️ Newcastle United v Sunderland
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa884dbe019937
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 14 | Watch live on UK - Sky Sports. Li
+ sten live on BBC Radio 5 Live | #NEWSUN\n\n📰 Premier League referee appo
+ intments: Matchweek 14 officials\n\nRead all about it 👇\nhttps://premlge
+ .co/f/2yLXn5/3NSJK\n\nLatest Premier League News\nhttps://premlge.co/f/2yKJ
+ RV/3NSJK\n\nLatest Newcastle United News\nhttps://premlge.co/f/2qTRzc/3NSJK
+ \n\nNewcastle United on X\nhttps://premlge.co/f/2qTRzk/3NSJK\n\nLatest Sund
+ erland News\nhttps://premlge.co/f/2qTRzq/3NSJK\n\nSunderland on X\nhttps://
+ premlge.co/f/2nB7Pz/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRY7R/3N
+ SJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Anfield\, Liverpool
+X-ECAL-SCHEDULE:
+DTSTART:20270130T123000Z
+DTEND:20270130T143000Z
+SUMMARY:⚽️ Liverpool v Everton
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa884dbc65c99c
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 23 | Watch live on UK - TNT Sports | #
+ LIVEVE\n\nWatch Live\nhttps://premlge.co/f/2yLXn6/3NSJK\n\nMatchday Live\nh
+ ttps://premlge.co/f/2gS11J/3NSJK\n\nLatest Liverpool News\nhttps://premlge.
+ co/f/2qCHhx/3NSJK\n\nLiverpool on X\nhttps://premlge.co/f/2gS125/3NSJK\n\nL
+ atest Everton News\nhttps://premlge.co/f/2qCHhD/3NSJK\n\nEverton on X\nhttp
+ s://premlge.co/f/2gS12j/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gS12
+ H/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Hill Dickinson Stadium\, Liverpool
+X-ECAL-SCHEDULE:
+DTSTART:20261206T140000Z
+DTEND:20261206T160000Z
+SUMMARY:📰⚽️ Everton v Fulham
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848aa0a8680
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 14 | Watch live on UK - Sky Sports. Li
+ sten live on BBC Radio 5 Live | #EVEFUL\n\n📰 Premier League injury news:
+  Latest updates for all clubs\n\nRead all about it 👇\nhttps://premlge.co
+ /f/2yLXny/3NSJK\n\nLatest Premier League News\nhttps://premlge.co/f/2yKJSB/
+ 3NSJK\n\nLatest Everton News\nhttps://premlge.co/f/2qCGJ5/3NSJK\n\nEverton 
+ on X\nhttps://premlge.co/f/2gRY4t/3NSJK\n\nLatest Fulham News\nhttps://prem
+ lge.co/f/2qCGJb/3NSJK\n\nFulham on X\nhttps://premlge.co/f/2gRY4B/3NSJK\n\n
+ Manage my ECAL\nhttps://premlge.co/f/2gRY4X/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Old Trafford\, Manchester
+X-ECAL-SCHEDULE:
+DTSTART:20261205T163500Z
+DTEND:20261205T183500Z
+SUMMARY:🟣⚽️ Manchester United v Coventry City
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa884dbe019936
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 14 | Listen live on BBC Radio 5 Live |
+  #MUNCOV\n\nEverything you need to know from kickoff to the final whistle 
+ 👇\n\n▶️ Listen LIVE on BBC Radio 5 Live\nhttps://premlge.co/f/2gRY63
+ /3NSJK\n\n📱 Matchday LIVE\nhttps://premlge.co/f/2gRY69/3NSJK\n\nSee othe
+ r Scores\nhttps://premlge.co/f/2yLNdp/3NSJK\n\nFollow the match on Manchest
+ er United X\nhttps://premlge.co/f/2gRY6p/3NSJK\n\nFollow the match on Coven
+ try City X\nhttps://premlge.co/f/2gRY6K/3NSJK\n\nManage my ECAL\nhttps://pr
+ emlge.co/f/2gRY72/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Stamford Bridge\, London
+X-ECAL-SCHEDULE:
+DTSTART:20261205T123000Z
+DTEND:20261205T143000Z
+SUMMARY:▶️⚽️ Chelsea 3 - Liverpool 0
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848ab04b9f6
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:The Drama doesn’t stop at the final whistle!\n\nDive back int
+ o the action! Catch every goal\, spectacular save\, and match highlight rig
+ ht here.\n\nWatch highlights on UK - TNT Sports\nhttps://premlge.co/f/2v1y9
+ x/3NSJK\n\nMatch Summary\nhttps://premlge.co/f/2gRXtj/3NSJK\n\nSee other Re
+ sults\nhttps://premlge.co/f/2yLNf9/3NSJK\n\nLatest Chelsea News\nhttps://pr
+ emlge.co/f/2qTPjt/3NSJK\n\nLatest Liverpool News\nhttps://premlge.co/f/2qTP
+ jB/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRXvm/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Tottenham Hotspur Stadium\, London
+X-ECAL-SCHEDULE:
+DTSTART:20261206T163000Z
+DTEND:20261206T183000Z
+SUMMARY:📰⚽️ Tottenham Hotspur v Arsenal
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848ab04b9f8
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 14 | Watch live on UK - Sky Sports. Li
+ sten live on BBC Radio 5 Live | #TOTARS\n\n📰 Get all the team news ahead
+  of the weekend's matches\n\nRead all about it 👇\nhttps://premlge.co/f/2
+ yLZSl/3NSJK\n\nLatest Premier League News\nhttps://premlge.co/f/2yKPlx/3NSJ
+ K\n\nLatest Tottenham Hotspur News\nhttps://premlge.co/f/2qCGGN/3NSJK\n\nTo
+ ttenham Hotspur on X\nhttps://premlge.co/f/2nsjkm/3NSJK\n\nLatest Arsenal N
+ ews\nhttps://premlge.co/f/2nsjkp/3NSJK\n\nArsenal on X\nhttps://premlge.co/
+ f/2nsjkq/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRY9f/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Stamford Bridge\, London
+X-ECAL-SCHEDULE:
+DTSTART:20270130T173000Z
+DTEND:20270130T193000Z
+SUMMARY:⚽️ Chelsea v Nottingham Forest
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa884dbc65c999
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 23 | Watch live on UK - Sky Sports | #
+ CHEFOR\n\nWatch Live\nhttps://premlge.co/f/2yLZSt/3NSJK\n\nMatchday Live\nh
+ ttps://premlge.co/f/2gRZXR/3NSJK\n\nShop Official Chelsea Merchandise\nhttp
+ s://premlge.co/f/2gRZXW/3NSJK\n\nDownload the Chelsea App\nhttps://premlge.
+ co/f/2gRZY2/3NSJK\n\nShop Official Nottingham Forest Merchandise\nhttps://p
+ remlge.co/f/2gRZY7/3NSJK\n\nDownload the Nottingham Forest App\nhttps://pre
+ mlge.co/f/2qCHgM/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRZYs/3NSJK
+ \n\n
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 BEGIN:VALARM
 TRIGGER:-PT15M
@@ -10448,39 +10441,6 @@ DESCRIPTION:Premier League | Watch live on UK - Sky Sports | Join in: #SUNL
  /ecal.ai/f/2gSPLx/3NSJD\n\nFacebook\nhttps://ecal.ai/f/2gSPNd/3NSJD\n\nX\nh
  ttps://ecal.ai/f/2gSPP1/3NSJD\n\nInstagram\nhttps://ecal.ai/f/2gSPQ7/3NSJD\
  n\nManage my ECAL\nhttps://ecal.ai/f/2gSPT6/3NSJD\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT1H
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261125T184318Z
-DTSTAMP:20261125T184318Z
-LOCATION:Anfield\, Liverpool
-X-ECAL-SCHEDULE:677e0a69d745973fb33fcd4a
-DTSTART:20270130T123000Z
-DTEND:20270130T143000Z
-SUMMARY:🔴⚽️ Liverpool vs Everton
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35078754aa8848ab04bf1a
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League | Follow the live action on the Liverpool websit
- e or App | Join in: #LIVEVE \n\nShow your colours\, shop official Liverpool
-  merchandise online. Worldwide shipping available. Shop now!\n\nMatch Centr
- e\nhttps://ecal.ai/f/2x7Bsw/3NSJD\n\nAll Red Video\nhttps://ecal.ai/f/2gSQn
- P/3NSJD\n\nAll Red Membership\nhttps://ecal.ai/f/2gSQpG/3NSJD\n\nLFC Shop\n
- https://ecal.ai/f/2gSQqJ/3NSJD\n\nFacebook\nhttps://ecal.ai/f/2gSQsw/3NSJD\
- n\nX\nhttps://ecal.ai/f/2gSQt8/3NSJD\n\nInstagram\nhttps://ecal.ai/f/2gSQtH
- /3NSJD\n\nManage my ECAL\nhttps://ecal.ai/f/2gSQx3/3NSJD\n\n
 BEGIN:VALARM
 TRIGGER:-P1DT
 ACTION:DISPLAY
@@ -11286,6 +11246,40 @@ DESCRIPTION:Premier League | Watch live on TalkSport\, UK - TNT Sports | Jo
  hop\nhttps://ecal.ai/f/2gSNxj/3NSJD\n\nFacebook\nhttps://ecal.ai/f/2gSNyn/3
  NSJD\n\nX\nhttps://ecal.ai/f/2gSNzh/3NSJD\n\nInstagram\nhttps://ecal.ai/f/2
  gSNzY/3NSJD\n\nManage my ECAL\nhttps://ecal.ai/f/2gSNDG/3NSJD\n\n
+X-ECAL-SCHEDULE:677e0a69d745973fb33fcd4a
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Anfield\, Liverpool
+X-ECAL-SCHEDULE:
+DTSTART:20270130T123000Z
+DTEND:20270130T143000Z
+SUMMARY:🔴⚽️ Liverpool vs Everton
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35078754aa8848ab04bf1a
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League | Watch live on UK - TNT Sports | Join in: #LIVE
+ VE \n\nShow your colours\, shop official Liverpool merchandise online. Worl
+ dwide shipping available. Shop now!\n\nMatch Centre\nhttps://ecal.ai/f/2x7B
+ sw/3NSJD\n\nAll Red Video\nhttps://ecal.ai/f/2gSQnP/3NSJD\n\nAll Red Member
+ ship\nhttps://ecal.ai/f/2gSQpG/3NSJD\n\nLFC Shop\nhttps://ecal.ai/f/2gSQqJ/
+ 3NSJD\n\nFacebook\nhttps://ecal.ai/f/2gSQsw/3NSJD\n\nX\nhttps://ecal.ai/f/2
+ gSQt8/3NSJD\n\nInstagram\nhttps://ecal.ai/f/2gSQtH/3NSJD\n\nManage my ECAL\
+ nhttps://ecal.ai/f/2gSQx3/3NSJD\n\n
 X-ECAL-SCHEDULE:677e0a69d745973fb33fcd4a
 BEGIN:VALARM
 TRIGGER:-P1DT

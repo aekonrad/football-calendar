@@ -3411,35 +3411,6 @@ END:VEVENT
 BEGIN:VEVENT
 LAST-MODIFIED:00010101T000000Z
 DTSTAMP:00010101T000000Z
-LOCATION:MKM Stadium\, Hull
-X-ECAL-SCHEDULE:
-DTSTART:20261214T200000Z
-DTEND:20261214T220000Z
-SUMMARY:⚽️ Hull City v Tottenham Hotspur
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848aa0a8689
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 15 | Watch live on UK - Sky Sports | #
- HULTOT\n\nWatch Live\nhttps://premlge.co/f/2v1GRN/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRYg2/3NSJK\n\nShop Official Hull City Merchandise\nht
- tps://premlge.co/f/2gRYg3/3NSJK\n\nDownload the Hull City App\nhttps://prem
- lge.co/f/2qCGMG/3NSJK\n\nShop Official Tottenham Hotspur Merchandise\nhttps
- ://premlge.co/f/2gRYgm/3NSJK\n\nDownload the Tottenham Hotspur App\nhttps:/
- /premlge.co/f/2qCGMN/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYgS/3
- NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
 LOCATION:Gtech Community Stadium\, Brentford
 X-ECAL-SCHEDULE:
 DTSTART:20261219T123000Z
@@ -9741,38 +9712,6 @@ END:VEVENT
 BEGIN:VEVENT
 LAST-MODIFIED:00010101T000000Z
 DTSTAMP:00010101T000000Z
-LOCATION:Portman Road\, Ipswich
-X-ECAL-SCHEDULE:
-DTSTART:20261212T150000Z
-DTEND:20261212T170000Z
-SUMMARY:🆚⚽️ Ipswich Town v Newcastle United
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848ab04b9fe
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 15 | Follow the game on Matchday Live 
- | #IPSNEW\n\n🆚 Newcastle have won three of their last four league trips 
- to Ipswich Town (3 wins\, 1 loss)\, outscoring the Tractor Boys 10-3 and ke
- eping clean sheets in all three victories.\n\nDive into the latest news\, p
- ress conferences and the final injury updates.\n\nMatch Preview and Lineups
- \nhttps://premlge.co/f/2gRYh4/3NSJK\n\nLatest Premier League News\nhttps://
- premlge.co/f/2yRbbh/3NSJK\n\nLatest Ipswich Town News\nhttps://premlge.co/f
- /2gRYh7/3NSJK\n\nIpswich Town on X\nhttps://premlge.co/f/2gRYhd/3NSJK\n\nLa
- test Newcastle United News\nhttps://premlge.co/f/2qCGN1/3NSJK\n\nNewcastle 
- United on X\nhttps://premlge.co/f/2gRYhv/3NSJK\n\nManage my ECAL\nhttps://p
- remlge.co/f/2gRYhR/3NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
 LOCATION:Vitality Stadium\, Bournemouth
 X-ECAL-SCHEDULE:
 DTSTART:20261205T150000Z
@@ -9942,102 +9881,6 @@ END:VEVENT
 BEGIN:VEVENT
 LAST-MODIFIED:00010101T000000Z
 DTSTAMP:00010101T000000Z
-LOCATION:Anfield\, Liverpool
-X-ECAL-SCHEDULE:
-DTSTART:20261212T150000Z
-DTEND:20261212T170000Z
-SUMMARY:🆚⚽️ Liverpool v Leeds United
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848ab04b9ff
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 15 | Listen live on BBC Radio 5 Live |
-  #LIVLEE\n\n🆚 Liverpool have lost just one of their last 14 league clash
- es with Leeds United (8 wins\, 5 draws)\, netting 38 goals in that span sin
- ce a 2-1 defeat at Anfield in April 2001.\n\nDive into the latest news\, pr
- ess conferences and the final injury updates.\n\nMatch Preview and Lineups\
- nhttps://premlge.co/f/2gRYj8/3NSJK\n\nLatest Premier League News\nhttps://p
- remlge.co/f/2yRbbT/3NSJK\n\nLatest Liverpool News\nhttps://premlge.co/f/2qT
- PmH/3NSJK\n\nLiverpool on X\nhttps://premlge.co/f/2qTPmK/3NSJK\n\nLatest Le
- eds United News\nhttps://premlge.co/f/2qTPmM/3NSJK\n\nLeeds United on X\nht
- tps://premlge.co/f/2nB7JV/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gR
- YjL/3NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
-LOCATION:Craven Cottage\, London
-X-ECAL-SCHEDULE:
-DTSTART:20261212T150000Z
-DTEND:20261212T170000Z
-SUMMARY:⚡⚽️ Fulham v Brentford
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848ab04b9fc
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 15 | Listen live on BBC Radio 5 Live |
-  #FULBRE\n\n⚡ Fulham are winless in their last six league matches after d
- rawing four of their past five\, while sixth-placed Brentford head to Crave
- n Cottage on a solid three-game unbeaten run.\n\nDive into the latest news\
- , press conferences and the final injury updates.\n\nMatch Preview and Line
- ups\nhttps://premlge.co/f/2gRYdG/3NSJK\n\nLatest Premier League News\nhttps
- ://premlge.co/f/2yRbbV/3NSJK\n\nLatest Fulham News\nhttps://premlge.co/f/2q
- CGMh/3NSJK\n\nFulham on X\nhttps://premlge.co/f/2gRYf3/3NSJK\n\nLatest Bren
- tford News\nhttps://premlge.co/f/2qCGMq/3NSJK\n\nBrentford on X\nhttps://pr
- emlge.co/f/2gRYfj/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYfN/3NSJ
- K\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
-LOCATION:Etihad Stadium\, Manchester
-X-ECAL-SCHEDULE:
-DTSTART:20261212T173000Z
-DTEND:20261212T193000Z
-SUMMARY:👕⚽️ Manchester City v Chelsea
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848aa0a868c
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 15 | Watch live on UK - Sky Sports. Li
- sten live on BBC Radio 5 Live | #MCICHE\n\n👕 Erling Haaland (Man City) a
- rrives full of swagger after bagging his 100th home goal for the club\, bec
- oming City's second-highest all-time scorer as he leads the line against Ch
- elsea.\n\nDive into the latest news\, press conferences and the final injur
- y updates.\n\nMatch Preview and Lineups\nhttps://premlge.co/f/2gRYk2/3NSJK\
- n\nLatest Premier League News\nhttps://premlge.co/f/2yRbbX/3NSJK\n\nLatest 
- Manchester City News\nhttps://premlge.co/f/2qCGNw/3NSJK\n\nManchester City 
- on X\nhttps://premlge.co/f/2gRYkc/3NSJK\n\nLatest Chelsea News\nhttps://pre
- mlge.co/f/2qCGNB/3NSJK\n\nChelsea on X\nhttps://premlge.co/f/2gRYkp/3NSJK\n
- \nManage my ECAL\nhttps://premlge.co/f/2gRYkD/3NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
 LOCATION:Emirates Stadium\, London
 X-ECAL-SCHEDULE:
 DTSTART:20261213T140000Z
@@ -10092,38 +9935,6 @@ DESCRIPTION:Premier League Matchweek 15 | Watch live on UK - Sky Sports. Li
  n X\nhttps://premlge.co/f/2qTRlY/3NSJK\n\nLatest Everton News\nhttps://prem
  lge.co/f/2qTRm3/3NSJK\n\nEverton on X\nhttps://premlge.co/f/2nB7JH/3NSJK\n\
  nManage my ECAL\nhttps://premlge.co/f/2gRYbN/3NSJK\n\n
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
-LOCATION:Coventry Building Society Arena\, Coventry
-X-ECAL-SCHEDULE:
-DTSTART:20261213T163000Z
-DTEND:20261213T183000Z
-SUMMARY:👕⚽️ Coventry City v Aston Villa
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbe01993a
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 15 | Watch live on UK - Sky Sports | #
- COVVIL\n\n👕 Aston Villa captain John McGinn is closing in on 250 Premier
-  League appearances for the club (currently on 247)\, having been the drivi
- ng heartbeat of the Villans' midfield since promotion.\n\nDive into the lat
- est news\, press conferences and the final injury updates.\n\nMatch Preview
-  and Lineups\nhttps://premlge.co/f/2gRYbZ/3NSJK\n\nLatest Premier League Ne
- ws\nhttps://premlge.co/f/2yRMBM/3NSJK\n\nLatest Coventry City News\nhttps:/
- /premlge.co/f/2gRYc6/3NSJK\n\nCoventry City on X\nhttps://premlge.co/f/2gRY
- cb/3NSJK\n\nLatest Aston Villa News\nhttps://premlge.co/f/2qCGLD/3NSJK\n\nA
- ston Villa on X\nhttps://premlge.co/f/2gRYcl/3NSJK\n\nManage my ECAL\nhttps
- ://premlge.co/f/2gRYcH/3NSJK\n\n
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 BEGIN:VALARM
 TRIGGER:-PT15M
@@ -10194,6 +10005,38 @@ END:VEVENT
 BEGIN:VEVENT
 LAST-MODIFIED:00010101T000000Z
 DTSTAMP:00010101T000000Z
+LOCATION:Coventry Building Society Arena\, Coventry
+X-ECAL-SCHEDULE:
+DTSTART:20261213T163000Z
+DTEND:20261213T183000Z
+SUMMARY:👕⚽️ Coventry City v Aston Villa
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa884dbe01993a
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 15 | Watch live on UK - Sky Sports. Li
+ sten live on BBC Radio 5 Live | #COVVIL\n\n👕 Aston Villa captain John Mc
+ Ginn is closing in on 250 Premier League appearances for the club (currentl
+ y on 247)\, having been the driving heartbeat of the Villans' midfield sinc
+ e promotion.\n\nDive into the latest news\, press conferences and the final
+  injury updates.\n\nMatch Preview and Lineups\nhttps://premlge.co/f/2gRYbZ/
+ 3NSJK\n\nLatest Premier League News\nhttps://premlge.co/f/2yRMBM/3NSJK\n\nL
+ atest Coventry City News\nhttps://premlge.co/f/2gRYc6/3NSJK\n\nCoventry Cit
+ y on X\nhttps://premlge.co/f/2gRYcb/3NSJK\n\nLatest Aston Villa News\nhttps
+ ://premlge.co/f/2qCGLD/3NSJK\n\nAston Villa on X\nhttps://premlge.co/f/2gRY
+ cl/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYcH/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
 LOCATION:Selhurst Park\, London
 X-ECAL-SCHEDULE:
 DTSTART:20261213T190000Z
@@ -10205,17 +10048,165 @@ UID:6a35075a54aa8848aa0a8687
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 15 | Watch live on UK - TNT Sports | #
- CRYMUN\n\n🆚 Crystal Palace and Manchester United are deadlocked across t
- heir last five Premier League meetings (2 wins\, 1 draw)\, with United winn
- ing the previous two encounters by 2-1 scorelines.\n\nDive into the latest 
- news\, press conferences and the final injury updates.\n\nMatch Preview and
-  Lineups\nhttps://premlge.co/f/2gRYcR/3NSJK\n\nLatest Premier League News\n
- https://premlge.co/f/2yRVGX/3NSJK\n\nLatest Crystal Palace News\nhttps://pr
- emlge.co/f/2qTPl6/3NSJK\n\nCrystal Palace on X\nhttps://premlge.co/f/2qTPl9
- /3NSJK\n\nLatest Manchester United News\nhttps://premlge.co/f/2qTPld/3NSJK\
- n\nManchester United on X\nhttps://premlge.co/f/2qTPlh/3NSJK\n\nManage my E
- CAL\nhttps://premlge.co/f/2gRYds/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 15 | Watch live on UK - TNT Sports. Li
+ sten live on TalkSport | #CRYMUN\n\n🆚 Crystal Palace and Manchester Unit
+ ed are deadlocked across their last five Premier League meetings (2 wins\, 
+ 1 draw)\, with United winning the previous two encounters by 2-1 scorelines
+ .\n\nDive into the latest news\, press conferences and the final injury upd
+ ates.\n\nMatch Preview and Lineups\nhttps://premlge.co/f/2gRYcR/3NSJK\n\nLa
+ test Premier League News\nhttps://premlge.co/f/2yRVGX/3NSJK\n\nLatest Cryst
+ al Palace News\nhttps://premlge.co/f/2qTPl6/3NSJK\n\nCrystal Palace on X\nh
+ ttps://premlge.co/f/2qTPl9/3NSJK\n\nLatest Manchester United News\nhttps://
+ premlge.co/f/2qTPld/3NSJK\n\nManchester United on X\nhttps://premlge.co/f/2
+ qTPlh/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYds/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:MKM Stadium\, Hull
+X-ECAL-SCHEDULE:
+DTSTART:20261214T200000Z
+DTEND:20261214T220000Z
+SUMMARY:⚡⚽️ Hull City v Tottenham Hotspur
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848aa0a8689
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 15 | Watch live on UK - Sky Sports. Li
+ sten live on TalkSport | #HULTOT\n\n⚡ Hull City look to extend their unbe
+ aten start at the MKM Stadium after three home clean sheets\, while Tottenh
+ am Hotspur aim for back-to-back Premier League away wins.\n\nDive into the 
+ latest news\, press conferences and the final injury updates.\n\nMatch Prev
+ iew and Lineups\nhttps://premlge.co/f/2gRYg2/3NSJK\n\nLatest Premier League
+  News\nhttps://premlge.co/f/2ySyx6/3NSJK\n\nLatest Hull City News\nhttps://
+ premlge.co/f/2qTPlT/3NSJK\n\nHull City on X\nhttps://premlge.co/f/2gRYg8/3N
+ SJK\n\nLatest Tottenham Hotspur News\nhttps://premlge.co/f/2qTPm1/3NSJK\n\n
+ Tottenham Hotspur on X\nhttps://premlge.co/f/2qTPm4/3NSJK\n\nManage my ECAL
+ \nhttps://premlge.co/f/2gRYgS/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Portman Road\, Ipswich
+X-ECAL-SCHEDULE:
+DTSTART:20261212T150000Z
+DTEND:20261212T170000Z
+SUMMARY:🟣⚽️ Ipswich Town v Newcastle United
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848ab04b9fe
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 15 | Follow the game on Matchday Live 
+ | #IPSNEW\n\nEverything you need to know from kickoff to the final whistle 
+ 👇\n\n▶️ Watch LIVE on Matchday Live\nhttps://premlge.co/f/2gRYgY/3NS
+ JK\n\n📱 Matchday LIVE\nhttps://premlge.co/f/2gRYh4/3NSJK\n\nSee other Sc
+ ores\nhttps://premlge.co/f/2ySC26/3NSJK\n\nFollow the match on Ipswich Town
+  X\nhttps://premlge.co/f/2gRYhd/3NSJK\n\nFollow the match on Newcastle Unit
+ ed X\nhttps://premlge.co/f/2gRYhv/3NSJK\n\nManage my ECAL\nhttps://premlge.
+ co/f/2gRYhR/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Anfield\, Liverpool
+X-ECAL-SCHEDULE:
+DTSTART:20261212T150000Z
+DTEND:20261212T170000Z
+SUMMARY:🟣⚽️ Liverpool v Leeds United
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848ab04b9ff
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 15 | Listen live on BBC Radio 5 Live |
+  #LIVLEE\n\nEverything you need to know from kickoff to the final whistle 
+ 👇\n\n▶️ Listen LIVE on BBC Radio 5 Live\nhttps://premlge.co/f/2gRYj2
+ /3NSJK\n\n📱 Matchday LIVE\nhttps://premlge.co/f/2gRYj8/3NSJK\n\nSee othe
+ r Scores\nhttps://premlge.co/f/2ySC27/3NSJK\n\nFollow the match on Liverpoo
+ l X\nhttps://premlge.co/f/2qTPmK/3NSJK\n\nFollow the match on Leeds United 
+ X\nhttps://premlge.co/f/2nB7JV/3NSJK\n\nManage my ECAL\nhttps://premlge.co/
+ f/2gRYjL/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Craven Cottage\, London
+X-ECAL-SCHEDULE:
+DTSTART:20261212T150000Z
+DTEND:20261212T170000Z
+SUMMARY:🟣⚽️ Fulham v Brentford
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848ab04b9fc
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 15 | Listen live on BBC Radio 5 Live |
+  #FULBRE\n\nEverything you need to know from kickoff to the final whistle 
+ 👇\n\n▶️ Listen LIVE on BBC Radio 5 Live\nhttps://premlge.co/f/2gRYdC
+ /3NSJK\n\n📱 Matchday LIVE\nhttps://premlge.co/f/2gRYdG/3NSJK\n\nSee othe
+ r Scores\nhttps://premlge.co/f/2ySC28/3NSJK\n\nFollow the match on Fulham X
+ \nhttps://premlge.co/f/2gRYf3/3NSJK\n\nFollow the match on Brentford X\nhtt
+ ps://premlge.co/f/2gRYfj/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRY
+ fN/3NSJK\n\n
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Etihad Stadium\, Manchester
+X-ECAL-SCHEDULE:
+DTSTART:20261212T173000Z
+DTEND:20261212T193000Z
+SUMMARY:🟣⚽️ Manchester City v Chelsea
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848aa0a868c
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 15 | Watch live on UK - Sky Sports. Li
+ sten live on BBC Radio 5 Live | #MCICHE\n\nEverything you need to know from
+  kickoff to the final whistle 👇\n\n▶️ Watch LIVE on UK - Sky Sports\
+ nhttps://premlge.co/f/2ySC2y/3NSJK\n\n📱 Matchday LIVE\nhttps://premlge.c
+ o/f/2gRYk2/3NSJK\n\nSee other Scores\nhttps://premlge.co/f/2ySC2z/3NSJK\n\n
+ Follow the match on Manchester City X\nhttps://premlge.co/f/2gRYkc/3NSJK\n\
+ nFollow the match on Chelsea X\nhttps://premlge.co/f/2gRYkp/3NSJK\n\nManage
+  my ECAL\nhttps://premlge.co/f/2gRYkD/3NSJK\n\n
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 BEGIN:VALARM
 TRIGGER:-PT15M

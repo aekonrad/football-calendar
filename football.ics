@@ -11341,8 +11341,41 @@ END:VALARM
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-LAST-MODIFIED:20261204T201914Z
-DTSTAMP:20261204T201914Z
+LAST-MODIFIED:20261216T164219Z
+DTSTAMP:20261216T164219Z
+LOCATION:Ullevaal Stadion\, Oslo
+X-ECAL-SCHEDULE:544702905eba34a95e000000
+DTSTART:20270327T170000Z
+DTEND:20270327T190000Z
+SUMMARY:🏴󠁧󠁢󠁥󠁮󠁧󠁿 Norway vs England
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6b00e78154aa88396b200487
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:UEFA Nations League | Join the conversation #ThreeLions\n\nJoin
+  My England Football\, our free-to-join rewards programme to recognise the 
+ passion of England fans\, grassroots players and volunteers.\n\nPurchase Ti
+ ckets\nhttps://ecal.ai/f/2yndf4/3NSJS\n\nJoin My England Football\nhttps://
+ ecal.ai/f/2yndf5/3NSJS\n\nEngland Store\nhttps://ecal.ai/f/2yndf6/3NSJS\n\n
+ Latest Video\nhttps://ecal.ai/f/2yndf7/3NSJS\n\nFacebook\nhttps://ecal.ai/f
+ /2yndf8/3NSJS\n\nX\nhttps://ecal.ai/f/2yndf9/3NSJS\n\nManage my ECAL\nhttps
+ ://ecal.ai/f/2yndfd/3NSJS\n\n
+BEGIN:VALARM
+TRIGGER:-P2DT
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261216T164219Z
+DTSTAMP:20261216T164219Z
 LOCATION:Wembley Stadium\, London
 X-ECAL-SCHEDULE:544702905eba34a95e000000
 DTSTART:20270330T184500Z
@@ -11362,40 +11395,6 @@ DESCRIPTION:UEFA Nations League | Join the conversation #ThreeLions\n\nWatc
  ndfh/3NSJS\n\nLatest Video\nhttps://ecal.ai/f/2yndfj/3NSJS\n\nFacebook\nhtt
  ps://ecal.ai/f/2yndfk/3NSJS\n\nX\nhttps://ecal.ai/f/2yndfl/3NSJS\n\nManage 
  my ECAL\nhttps://ecal.ai/f/2yndfp/3NSJS\n\n
-BEGIN:VALARM
-TRIGGER:-P2DT
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
-LOCATION:Ullevaal Stadion\, Oslo
-X-ECAL-SCHEDULE:
-DTSTART:20270327T170000Z
-DTEND:20270327T190000Z
-SUMMARY:🏴󠁧󠁢󠁥󠁮󠁧󠁿 Norway vs England
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6b00e78154aa88396b200487
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:UEFA Nations League | Join the conversation #ThreeLions\n\nJoin
-  My England Football\, our free-to-join rewards programme to recognise the 
- passion of England fans\, grassroots players and volunteers.\n\nPurchase Ti
- ckets\nhttps://ecal.ai/f/2yndf4/3NSJS\n\nJoin My England Football\nhttps://
- ecal.ai/f/2yndf5/3NSJS\n\nEngland Store\nhttps://ecal.ai/f/2yndf6/3NSJS\n\n
- Latest Video\nhttps://ecal.ai/f/2yndf7/3NSJS\n\nFacebook\nhttps://ecal.ai/f
- /2yndf8/3NSJS\n\nX\nhttps://ecal.ai/f/2yndf9/3NSJS\n\nManage my ECAL\nhttps
- ://ecal.ai/f/2yndfd/3NSJS\n\n
-X-ECAL-SCHEDULE:544702905eba34a95e000000
 BEGIN:VALARM
 TRIGGER:-P2DT
 ACTION:DISPLAY

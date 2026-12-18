@@ -11339,6 +11339,75 @@ ACTION:DISPLAY
 DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Anfield\, Liverpool
+X-ECAL-SCHEDULE:
+DTSTART:20270112T150000Z
+DTEND:20270112T170000Z
+SUMMARY:🔴⚽️ Liverpool vs Crystal Palace
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6b2494ee54aa883956748224
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:English League Cup | Follow the live action on the Liverpool we
+ bsite or App | Join in: @LFC \n\nShow your colours\, shop official Liverpoo
+ l merchandise online. Worldwide shipping available. Shop now!\n\nMatch Cent
+ re\nhttps://ecal.ai/f/2z18Yw/3NSJD\n\nAll Red Video\nhttps://ecal.ai/f/2z18
+ Yx/3NSJD\n\nAll Red Membership\nhttps://ecal.ai/f/2z18Yy/3NSJD\n\nLFC Shop\
+ nhttps://ecal.ai/f/2z18Yz/3NSJD\n\nFacebook\nhttps://ecal.ai/f/2z18YB/3NSJD
+ \n\nX\nhttps://ecal.ai/f/2z18YC/3NSJD\n\nInstagram\nhttps://ecal.ai/f/2z18Y
+ D/3NSJD\n\nManage my ECAL\nhttps://ecal.ai/f/2z18YH/3NSJD\n\n
+X-ECAL-SCHEDULE:677e0a69d745973fb33fcd4a
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Selhurst Park\, London
+X-ECAL-SCHEDULE:
+DTSTART:20270202T150000Z
+DTEND:20270202T170000Z
+SUMMARY:🔴⚽️ Crystal Palace vs Liverpool
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6b2494ee54aa883956748225
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:English League Cup | Follow the live action on the Liverpool we
+ bsite or App | Join in: @LFC \n\nGET CLOSER TO LFC. Register to access excl
+ usive video content\, enter competitions\, and receive the official newslet
+ ter.\n\nMatch Centre\nhttps://ecal.ai/f/2z18YJ/3NSJD\n\nAll Red Video\nhttp
+ s://ecal.ai/f/2z18YK/3NSJD\n\nAll Red Membership\nhttps://ecal.ai/f/2z18YL/
+ 3NSJD\n\nLFC Shop\nhttps://ecal.ai/f/2z18YM/3NSJD\n\nFacebook\nhttps://ecal
+ .ai/f/2z18YN/3NSJD\n\nX\nhttps://ecal.ai/f/2z18YP/3NSJD\n\nInstagram\nhttps
+ ://ecal.ai/f/2z18YQ/3NSJD\n\nManage my ECAL\nhttps://ecal.ai/f/2z18YT/3NSJD
+ \n\n
+X-ECAL-SCHEDULE:677e0a69d745973fb33fcd4a
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
 LAST-MODIFIED:20261216T164219Z

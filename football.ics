@@ -8909,10 +8909,10 @@ END:VALARM
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-LAST-MODIFIED:20261222T224423Z
-DTSTAMP:20261222T224423Z
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
 LOCATION:Ullevaal Stadion\, Oslo
-X-ECAL-SCHEDULE:544702905eba34a95e000000
+X-ECAL-SCHEDULE:
 DTSTART:20270327T170000Z
 DTEND:20270327T190000Z
 SUMMARY:🏴󠁧󠁢󠁥󠁮󠁧󠁿 Norway vs England
@@ -8923,13 +8923,14 @@ PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:UEFA Nations League | Join the conversation #ThreeLions\n\nJoin
-  My England Football\, our free-to-join rewards programme to recognise the 
- passion of England fans\, grassroots players and volunteers.\n\nPurchase Ti
- ckets\nhttps://ecal.ai/f/2yndf4/3NSJS\n\nJoin My England Football\nhttps://
- ecal.ai/f/2yndf5/3NSJS\n\nEngland Store\nhttps://ecal.ai/f/2yndf6/3NSJS\n\n
- Latest Video\nhttps://ecal.ai/f/2yndf7/3NSJS\n\nFacebook\nhttps://ecal.ai/f
- /2yndf8/3NSJS\n\nX\nhttps://ecal.ai/f/2yndf9/3NSJS\n\nManage my ECAL\nhttps
- ://ecal.ai/f/2yndfd/3NSJS\n\n
+  England+\, our fan membership offering priority home ticket access\, premi
+ um content\, competitions and exclusive rewards to get you closer to the te
+ ams you love.\n\nPurchase Tickets\nhttps://ecal.ai/f/2yndf4/3NSJS\n\nJoin E
+ ngland+\nhttps://ecal.ai/f/2yndf5/3NSJS\n\nEngland Store\nhttps://ecal.ai/f
+ /2yndf6/3NSJS\n\nLatest Video\nhttps://ecal.ai/f/2yndf7/3NSJS\n\nFacebook\n
+ https://ecal.ai/f/2yndf8/3NSJS\n\nX\nhttps://ecal.ai/f/2yndf9/3NSJS\n\nMana
+ ge my ECAL\nhttps://ecal.ai/f/2yndfd/3NSJS\n\n
+X-ECAL-SCHEDULE:544702905eba34a95e000000
 BEGIN:VALARM
 TRIGGER:-P2DT
 ACTION:DISPLAY
@@ -8942,10 +8943,10 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261222T224423Z
-DTSTAMP:20261222T224423Z
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
 LOCATION:Wembley Stadium\, London
-X-ECAL-SCHEDULE:544702905eba34a95e000000
+X-ECAL-SCHEDULE:
 DTSTART:20270330T184500Z
 DTEND:20270330T204500Z
 SUMMARY:🏴󠁧󠁢󠁥󠁮󠁧󠁿 England vs Norway
@@ -8958,11 +8959,12 @@ CLASS:PUBLIC
 DESCRIPTION:UEFA Nations League | Join the conversation #ThreeLions\n\nWatc
  h England live at Wembley Stadium\, get your tickets now!\n\nShow your colo
  urs! Shop official Three Lions merchandise at the England Store. Shop now.\
- n\nPurchase Tickets\nhttps://ecal.ai/f/2yndff/3NSJS\n\nJoin My England Foot
- ball\nhttps://ecal.ai/f/2yndfg/3NSJS\n\nEngland Store\nhttps://ecal.ai/f/2y
- ndfh/3NSJS\n\nLatest Video\nhttps://ecal.ai/f/2yndfj/3NSJS\n\nFacebook\nhtt
- ps://ecal.ai/f/2yndfk/3NSJS\n\nX\nhttps://ecal.ai/f/2yndfl/3NSJS\n\nManage 
- my ECAL\nhttps://ecal.ai/f/2yndfp/3NSJS\n\n
+ n\nPurchase Tickets\nhttps://ecal.ai/f/2yndff/3NSJS\n\nJoin England+\nhttps
+ ://ecal.ai/f/2yndfg/3NSJS\n\nEngland Store\nhttps://ecal.ai/f/2yndfh/3NSJS\
+ n\nLatest Video\nhttps://ecal.ai/f/2yndfj/3NSJS\n\nFacebook\nhttps://ecal.a
+ i/f/2yndfk/3NSJS\n\nX\nhttps://ecal.ai/f/2yndfl/3NSJS\n\nManage my ECAL\nht
+ tps://ecal.ai/f/2yndfp/3NSJS\n\n
+X-ECAL-SCHEDULE:544702905eba34a95e000000
 BEGIN:VALARM
 TRIGGER:-P2DT
 ACTION:DISPLAY

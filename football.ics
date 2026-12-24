@@ -5,8 +5,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:English Premier League
 X-Built-On-Cache-Miss:true
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Anfield\, Liverpool
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270130T123000Z
@@ -32,26 +32,136 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:American Express Stadium\, Falmer
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20261220T140000Z
+DTEND:20261220T160000Z
+SUMMARY:⚽️ Brighton & Hove Albion v Ipswich Town
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848aa0a8691
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 16 | Watch live on UK - Sky Sports. Li
+ sten live on BBC Radio 5 Live | #BHAIPS\n\nWatch Live\nhttps://premlge.co/f
+ /2yYjN6/3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRYrL/3NSJK\n\nLatest
+  Brighton & Hove Albion News\nhttps://premlge.co/f/2qTPpp/3NSJK\n\nBrighton
+  & Hove Albion on X\nhttps://premlge.co/f/2qTPpv/3NSJK\n\nLatest Ipswich To
+ wn News\nhttps://premlge.co/f/2qTPpy/3NSJK\n\nIpswich Town on X\nhttps://pr
+ emlge.co/f/2nB7K6/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYss/3NSJ
+ K\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:The City Ground\, Nottingham
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20261220T140000Z
+DTEND:20261220T160000Z
+SUMMARY:⚽️ Nottingham Forest v Everton
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa884dbe019944
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 16 | Watch live on UK - Sky Sports. Li
+ sten live on BBC Radio 5 Live | #FOREVE\n\nWatch Live\nhttps://premlge.co/f
+ /2yYjN7/3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRYxh/3NSJK\n\nShop O
+ fficial Nottingham Forest Merchandise\nhttps://premlge.co/f/2qTPql/3NSJK\n\
+ nDownload the Nottingham Forest App\nhttps://premlge.co/f/2qTPqn/3NSJK\n\nS
+ hop Official Everton Merchandise\nhttps://premlge.co/f/2qTPqs/3NSJK\n\nDown
+ load the Everton App\nhttps://premlge.co/f/2qTPqy/3NSJK\n\nManage my ECAL\n
+ https://premlge.co/f/2gRYxX/3NSJK\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Anfield\, Liverpool
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20270102T150000Z
+DTEND:20270102T170000Z
+SUMMARY:⚽️ Liverpool v Coventry City
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa884dc433f432
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 19 | Listen live on BBC Radio 5 Live |
+  #LIVCOV\n\nWatch Live\nhttps://premlge.co/f/2gRVVK/3NSJK\n\nMatchday Live\
+ nhttps://premlge.co/f/2gRVVM/3NSJK\n\nLatest Liverpool News\nhttps://premlg
+ e.co/f/2qCH42/3NSJK\n\nLiverpool on X\nhttps://premlge.co/f/2gRVVT/3NSJK\n\
+ nLatest Coventry City News\nhttps://premlge.co/f/2gRVVW/3NSJK\n\nCoventry C
+ ity on X\nhttps://premlge.co/f/2gRVVY/3NSJK\n\nManage my ECAL\nhttps://prem
+ lge.co/f/2gRVW8/3NSJK\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Selhurst Park\, London
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20270124T140000Z
+DTEND:20270124T160000Z
+SUMMARY:⚽️ Crystal Palace v Tottenham Hotspur
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848aa0a86a5
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 22 | Watch live on UK - Sky Sports | #
+ CRYTOT\n\nWatch Live\nhttps://premlge.co/f/2yFLYW/3NSJK\n\nMatchday Live\nh
+ ttps://premlge.co/f/2gRZLs/3NSJK\n\nLatest Crystal Palace News\nhttps://pre
+ mlge.co/f/2qCHcP/3NSJK\n\nCrystal Palace on X\nhttps://premlge.co/f/2gRZLF/
+ 3NSJK\n\nLatest Tottenham Hotspur News\nhttps://premlge.co/f/2qCHcV/3NSJK\n
+ \nTottenham Hotspur on X\nhttps://premlge.co/f/2gRZLW/3NSJK\n\nManage my EC
+ AL\nhttps://premlge.co/f/2gRZMb/3NSJK\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Hill Dickinson Stadium\, Liverpool
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261206T140000Z
-DTEND:20261206T160000Z
-SUMMARY:⚽️ Everton v Fulham
+DTSTART:20270124T140000Z
+DTEND:20270124T160000Z
+SUMMARY:⚽️ Everton v Brentford
 TRANSP:TRANSPARENT
 SEQUENCE:0
-UID:6a35075a54aa8848aa0a8680
+UID:6a35075a54aa884dbc65c991
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 14 | Watch live on UK - Sky Sports. Li
- sten live on BBC Radio 5 Live | #EVEFUL\n\nWatch Live\nhttps://premlge.co/f
- /2yHHhR/3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRY4k/3NSJK\n\nLatest
-  Everton News\nhttps://premlge.co/f/2qCGJ5/3NSJK\n\nEverton on X\nhttps://p
- remlge.co/f/2gRY4t/3NSJK\n\nLatest Fulham News\nhttps://premlge.co/f/2qCGJb
- /3NSJK\n\nFulham on X\nhttps://premlge.co/f/2gRY4B/3NSJK\n\nManage my ECAL\
- nhttps://premlge.co/f/2gRY4X/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 22 | Watch live on UK - Sky Sports | #
+ EVEBRE\n\nWatch Live\nhttps://premlge.co/f/2yFLYJ/3NSJK\n\nMatchday Live\nh
+ ttps://premlge.co/f/2gRZMk/3NSJK\n\nShop Official Everton Merchandise\nhttp
+ s://premlge.co/f/2qCHd5/3NSJK\n\nDownload the Everton App\nhttps://premlge.
+ co/f/2qCHdf/3NSJK\n\nShop Official Brentford Merchandise\nhttps://premlge.c
+ o/f/2gRZMC/3NSJK\n\nDownload the Brentford App\nhttps://premlge.co/f/2gRZMG
+ /3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRZNh/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -59,63 +169,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:St. James' Park\, Newcastle
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261206T140000Z
-DTEND:20261206T160000Z
-SUMMARY:⚽️ Newcastle United v Sunderland
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbe019937
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 14 | Watch live on UK - Sky Sports. Li
- sten live on BBC Radio 5 Live | #NEWSUN\n\nWatch Live\nhttps://premlge.co/f
- /2yHHhQ/3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRY7d/3NSJK\n\nShop O
- fficial Newcastle United Merchandise\nhttps://premlge.co/f/2gRY7g/3NSJK\n\n
- Download the Newcastle United App\nhttps://premlge.co/f/2gRY7q/3NSJK\n\nSho
- p Official Sunderland Merchandise\nhttps://premlge.co/f/2gRY7w/3NSJK\n\nDow
- nload the Sunderland App\nhttps://premlge.co/f/2qCGJM/3NSJK\n\nManage my EC
- AL\nhttps://premlge.co/f/2gRY7R/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Gtech Community Stadium\, Brentford
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261205T200000Z
-DTEND:20261205T220000Z
-SUMMARY:⚽️ Brentford v Manchester City
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848aa0a867e
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 14 | Watch live on UK - Sky Sports. Li
- sten live on TalkSport | #BREMCI\n\nWatch Live\nhttps://premlge.co/f/2yHHhM
- /3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRY3B/3NSJK\n\nLatest Brentf
- ord News\nhttps://premlge.co/f/2qCGHv/3NSJK\n\nBrentford on X\nhttps://prem
- lge.co/f/2gRY3M/3NSJK\n\nLatest Manchester City News\nhttps://premlge.co/f/
- 2qCGHC/3NSJK\n\nManchester City on X\nhttps://premlge.co/f/2gRY3V/3NSJK\n\n
- Manage my ECAL\nhttps://premlge.co/f/2gRY46/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Tottenham Hotspur Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270131T140000Z
@@ -142,8 +197,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stadium of Light\, Sunderland
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20261213T140000Z
@@ -169,8 +224,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Emirates Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20261213T140000Z
@@ -197,8 +252,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:American Express Stadium\, Falmer
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20261213T140000Z
@@ -224,8 +279,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Coventry Building Society Arena\, Coventry
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270131T140000Z
@@ -252,143 +307,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Old Trafford\, Manchester
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261227T163000Z
-DTEND:20261227T183000Z
-SUMMARY:⚽️ Manchester United v Nottingham Forest
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbe01994d
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 17 | Watch live on UK - Sky Sports | #
- MUNFOR\n\nWatch Live\nhttps://premlge.co/f/2xHCwY/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRYJ3/3NSJK\n\nLatest Manchester United News\nhttps://
- premlge.co/f/2qTPtT/3NSJK\n\nManchester United on X\nhttps://premlge.co/f/2
- qTPtX/3NSJK\n\nLatest Nottingham Forest News\nhttps://premlge.co/f/2qTPv5/3
- NSJK\n\nNottingham Forest on X\nhttps://premlge.co/f/2nB7Ks/3NSJK\n\nManage
-  my ECAL\nhttps://premlge.co/f/2gRYJv/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Selhurst Park\, London
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261227T190000Z
-DTEND:20261227T210000Z
-SUMMARY:⚽️ Crystal Palace v Arsenal
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848ab04ba08
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 17 | Watch live on UK - Sky Sports | #
- CRYARS\n\nWatch Live\nhttps://premlge.co/f/2xHJkx/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRYBG/3NSJK\n\nShop Official Crystal Palace Merchandis
- e\nhttps://premlge.co/f/2qTPrr/3NSJK\n\nDownload the Crystal Palace App\nht
- tps://premlge.co/f/2qTPrt/3NSJK\n\nShop Official Arsenal Merchandise\nhttps
- ://premlge.co/f/2qTPrw/3NSJK\n\nDownload the Arsenal App\nhttps://premlge.c
- o/f/2qTPry/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYCr/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Craven Cottage\, London
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261230T193000Z
-DTEND:20261230T213000Z
-SUMMARY:⚽️ Fulham v Arsenal
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848ab04ba0f
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 18 | Watch live on UK - Sky Sports | #
- FULARS\n\nWatch Live\nhttps://premlge.co/f/2xQ1r9/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRYQ1/3NSJK\n\nShop Official Fulham Merchandise\nhttps
- ://premlge.co/f/2qTPxP/3NSJK\n\nDownload the Fulham App\nhttps://premlge.co
- /f/2qTPxT/3NSJK\n\nShop Official Arsenal Merchandise\nhttps://premlge.co/f/
- 2qTPxV/3NSJK\n\nDownload the Arsenal App\nhttps://premlge.co/f/2qTPy3/3NSJK
- \n\nManage my ECAL\nhttps://premlge.co/f/2gRYQD/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Anfield\, Liverpool
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270102T150000Z
-DTEND:20270102T170000Z
-SUMMARY:⚽️ Liverpool v Coventry City
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dc433f432
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 19 | Follow the game on Matchday Live 
- | #LIVCOV\n\nMatchday Live\nhttps://premlge.co/f/2gRVVM/3NSJK\n\nShop Offic
- ial Liverpool Merchandise\nhttps://premlge.co/f/2qTR6q/3NSJK\n\nDownload th
- e Liverpool App\nhttps://premlge.co/f/2qTR6v/3NSJK\n\nShop Official Coventr
- y City Merchandise\nhttps://premlge.co/f/2qTR6z/3NSJK\n\nDownload the Coven
- try City App\nhttps://premlge.co/f/2qTR6F/3NSJK\n\nManage my ECAL\nhttps://
- premlge.co/f/2gRVW8/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:MKM Stadium\, Hull
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270210T200000Z
-DTEND:20270210T220000Z
-SUMMARY:⚽️ Hull City v Sunderland
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dc433f443
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 25 | Follow the game on Matchday Live 
- | #HULSUN\n\nMatchday Live\nhttps://premlge.co/f/2gRZgp/3NSJK\n\nShop Offic
- ial Hull City Merchandise\nhttps://premlge.co/f/2gRZgt/3NSJK\n\nDownload th
- e Hull City App\nhttps://premlge.co/f/2qCv1h/3NSJK\n\nShop Official Sunderl
- and Merchandise\nhttps://premlge.co/f/2gRZgH/3NSJK\n\nDownload the Sunderla
- nd App\nhttps://premlge.co/f/2qCv1p/3NSJK\n\nManage my ECAL\nhttps://premlg
- e.co/f/2gRZh5/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Vitality Stadium\, Bournemouth
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270313T150000Z
@@ -414,35 +334,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Villa Park\, Birmingham
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261226T123000Z
-DTEND:20261226T143000Z
-SUMMARY:⚽️ Aston Villa v Leeds United
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848ab04ba06
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 17 | Watch live on UK - TNT Sports | #
- VILLEE\n\nWatch Live\nhttps://premlge.co/f/2xkzx9/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRYz3/3NSJK\n\nLatest Aston Villa News\nhttps://premlg
- e.co/f/2qTPvV/3NSJK\n\nAston Villa on X\nhttps://premlge.co/f/2gRYzd/3NSJK\
- n\nLatest Leeds United News\nhttps://premlge.co/f/2qTPw1/3NSJK\n\nLeeds Uni
- ted on X\nhttps://premlge.co/f/2gRYzp/3NSJK\n\nManage my ECAL\nhttps://prem
- lge.co/f/2gRYzF/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:St. James' Park\, Newcastle
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20261230T193000Z
@@ -454,13 +347,14 @@ UID:6a35075a54aa884dbe019950
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 18 | Watch live on UK - Sky Sports | #
- NEWFOR\n\nWatch Live\nhttps://premlge.co/f/2xQ1r6/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRYSd/3NSJK\n\nLatest Newcastle United News\nhttps://p
- remlge.co/f/2qCGZB/3NSJK\n\nNewcastle United on X\nhttps://premlge.co/f/2gR
- YSq/3NSJK\n\nLatest Nottingham Forest News\nhttps://premlge.co/f/2qCGZK/3NS
- JK\n\nNottingham Forest on X\nhttps://premlge.co/f/2gRYSH/3NSJK\n\nManage m
- y ECAL\nhttps://premlge.co/f/2gRYT3/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 18 | Watch live on UK - Sky Sports. Li
+ sten live on TalkSport | #NEWFOR\n\nWatch Live\nhttps://premlge.co/f/2z6P9V
+ /3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRYSd/3NSJK\n\nShop Official
+  Newcastle United Merchandise\nhttps://premlge.co/f/2qTR5W/3NSJK\n\nDownloa
+ d the Newcastle United App\nhttps://premlge.co/f/2qTR5Y/3NSJK\n\nShop Offic
+ ial Nottingham Forest Merchandise\nhttps://premlge.co/f/2qTR63/3NSJK\n\nDow
+ nload the Nottingham Forest App\nhttps://premlge.co/f/2qTR65/3NSJK\n\nManag
+ e my ECAL\nhttps://premlge.co/f/2gRYT3/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -468,62 +362,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Hill Dickinson Stadium\, Liverpool
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270124T140000Z
-DTEND:20270124T160000Z
-SUMMARY:⚽️ Everton v Brentford
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbc65c991
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 22 | Watch live on UK - Sky Sports | #
- EVEBRE\n\nWatch Live\nhttps://premlge.co/f/2yFLYJ/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRZMk/3NSJK\n\nLatest Everton News\nhttps://premlge.co
- /f/2qTPM5/3NSJK\n\nEverton on X\nhttps://premlge.co/f/2gRZMw/3NSJK\n\nLates
- t Brentford News\nhttps://premlge.co/f/2qTPMh/3NSJK\n\nBrentford on X\nhttp
- s://premlge.co/f/2qTPMs/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRZN
- h/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Craven Cottage\, London
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270206T150000Z
-DTEND:20270206T170000Z
-SUMMARY:⚽️ Fulham v Manchester City
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbc65c99f
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 24 | Follow the game on Matchday Live 
- | #FULMCI\n\nMatchday Live\nhttps://premlge.co/f/2gS172/3NSJK\n\nShop Offic
- ial Fulham Merchandise\nhttps://premlge.co/f/2qTPVb/3NSJK\n\nDownload the F
- ulham App\nhttps://premlge.co/f/2qTPVk/3NSJK\n\nShop Official Manchester Ci
- ty Merchandise\nhttps://premlge.co/f/2qTPVr/3NSJK\n\nDownload the Mancheste
- r City App\nhttps://premlge.co/f/2qTPVt/3NSJK\n\nManage my ECAL\nhttps://pr
- emlge.co/f/2gS17N/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:St. James' Park\, Newcastle
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270227T150000Z
@@ -548,8 +388,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:American Express Stadium\, Falmer
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270303T200000Z
@@ -575,8 +415,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stamford Bridge\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270515T140000Z
@@ -601,8 +441,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:American Express Stadium\, Falmer
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270523T140000Z
@@ -627,8 +467,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Elland Road\, Leeds
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270101T200000Z
@@ -640,13 +480,14 @@ UID:6a35075a54aa884dc433f431
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 19 | Watch live on UK - Sky Sports | #
- LEEEVE\n\nWatch Live\nhttps://premlge.co/f/2xVhcd/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRVVd/3NSJK\n\nShop Official Leeds United Merchandise\
- nhttps://premlge.co/f/2gRVVj/3NSJK\n\nDownload the Leeds United App\nhttps:
- //premlge.co/f/2qCH3v/3NSJK\n\nShop Official Everton Merchandise\nhttps://p
- remlge.co/f/2qCH3C/3NSJK\n\nDownload the Everton App\nhttps://premlge.co/f/
- 2qCH3K/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRVVH/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 19 | Watch live on UK - Sky Sports. Li
+ sten live on TalkSport | #LEEEVE\n\nWatch Live\nhttps://premlge.co/f/2z78FW
+ /3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRVVd/3NSJK\n\nShop Official
+  Leeds United Merchandise\nhttps://premlge.co/f/2gRVVj/3NSJK\n\nDownload th
+ e Leeds United App\nhttps://premlge.co/f/2qCH3v/3NSJK\n\nShop Official Ever
+ ton Merchandise\nhttps://premlge.co/f/2qCH3C/3NSJK\n\nDownload the Everton 
+ App\nhttps://premlge.co/f/2qCH3K/3NSJK\n\nManage my ECAL\nhttps://premlge.c
+ o/f/2gRVVH/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -654,8 +495,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stadium of Light\, Sunderland
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270102T150000Z
@@ -681,8 +522,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Etihad Stadium\, Manchester
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270103T163000Z
@@ -708,8 +549,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:American Express Stadium\, Falmer
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270105T193000Z
@@ -735,8 +576,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Hill Dickinson Stadium\, Liverpool
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270105T193000Z
@@ -762,8 +603,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Old Trafford\, Manchester
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270107T200000Z
@@ -789,8 +630,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Anfield\, Liverpool
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270116T150000Z
@@ -815,8 +656,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Etihad Stadium\, Manchester
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270116T150000Z
@@ -842,8 +683,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Vitality Stadium\, Bournemouth
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270117T140000Z
@@ -869,8 +710,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Tottenham Hotspur Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270117T163000Z
@@ -897,8 +738,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stamford Bridge\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270220T150000Z
@@ -923,8 +764,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Gtech Community Stadium\, Brentford
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270118T200000Z
@@ -950,26 +791,30 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Elland Road\, Leeds
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Craven Cottage\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261205T150000Z
-DTEND:20261205T170000Z
-SUMMARY:⚽️ Leeds United v Ipswich Town
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:👕⚽️ Fulham v Brighton & Hove Albion
 TRANSP:TRANSPARENT
 SEQUENCE:0
-UID:6a35075a54aa884dbe019935
+UID:6a35075a54aa884dbe01994a
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 14 | Listen live on BBC Radio 5 Live |
-  #LEEIPS\n\nWatch Live\nhttps://premlge.co/f/2gRY57/3NSJK\n\nMatchday Live\
- nhttps://premlge.co/f/2gRY5f/3NSJK\n\nLatest Leeds United News\nhttps://pre
- mlge.co/f/2qTPk6/3NSJK\n\nLeeds United on X\nhttps://premlge.co/f/2gRY5y/3N
- SJK\n\nLatest Ipswich Town News\nhttps://premlge.co/f/2qTPkb/3NSJK\n\nIpswi
- ch Town on X\nhttps://premlge.co/f/2nB7Jy/3NSJK\n\nManage my ECAL\nhttps://
- premlge.co/f/2gRY5X/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 17 | Follow the game on Matchday Live 
+ | #FULBHA\n\n👕 Pascal Gross (Brighton) is the first midfielder aged 35+ 
+ to reach 10 Premier League goal involvements in a season since Ryan Giggs i
+ n 2011/12. Can he shine at Craven Cottage?\n\nDive into the latest news\, p
+ ress conferences and the final injury updates.\n\nMatch Preview and Lineups
+ \nhttps://premlge.co/f/2gRYDw/3NSJK\n\nLatest Premier League News\nhttps://
+ premlge.co/f/2z6SH3/3NSJK\n\nLatest Fulham News\nhttps://premlge.co/f/2qCGT
+ D/3NSJK\n\nFulham on X\nhttps://premlge.co/f/2gRYDP/3NSJK\n\nLatest Brighto
+ n & Hove Albion News\nhttps://premlge.co/f/2qCGTK/3NSJK\n\nBrighton & Hove 
+ Albion on X\nhttps://premlge.co/f/2gRYFd/3NSJK\n\nManage my ECAL\nhttps://p
+ remlge.co/f/2gRYFz/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -977,27 +822,30 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Old Trafford\, Manchester
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Portman Road\, Ipswich
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261205T163500Z
-DTEND:20261205T183500Z
-SUMMARY:⚽️ Manchester United v Coventry City
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:⚡⚽️ Ipswich Town v Brentford
 TRANSP:TRANSPARENT
 SEQUENCE:0
-UID:6a35075a54aa884dbe019936
+UID:6a35075a54aa884dbc65c979
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 14 | Listen live on BBC Radio 5 Live |
-  #MUNCOV\n\nWatch Live\nhttps://premlge.co/f/2gRY63/3NSJK\n\nMatchday Live\
- nhttps://premlge.co/f/2gRY69/3NSJK\n\nShop Official Manchester United Merch
- andise\nhttps://premlge.co/f/2qTPkk/3NSJK\n\nDownload the Manchester United
-  App\nhttps://premlge.co/f/2qTPkp/3NSJK\n\nShop Official Coventry City Merc
- handise\nhttps://premlge.co/f/2qTPkw/3NSJK\n\nDownload the Coventry City Ap
- p\nhttps://premlge.co/f/2qTPkx/3NSJK\n\nManage my ECAL\nhttps://premlge.co/
- f/2gRY72/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 17 | Follow the game on Matchday Live 
+ | #IPSBRE\n\n⚡ Ipswich Town enter their first match since parting ways wi
+ th Gary O'Neil on a 10-game winless Premier League run\, while high-flying 
+ Brentford have won back-to-back away games to nil.\n\nDive into the latest 
+ news\, press conferences and the final injury updates.\n\nMatch Preview and
+  Lineups\nhttps://premlge.co/f/2gRYGH/3NSJK\n\nLatest Premier League News\n
+ https://premlge.co/f/2z6SH8/3NSJK\n\nLatest Ipswich Town News\nhttps://prem
+ lge.co/f/2gRYGJ/3NSJK\n\nIpswich Town on X\nhttps://premlge.co/f/2gRYGP/3NS
+ JK\n\nLatest Brentford News\nhttps://premlge.co/f/2qCGVf/3NSJK\n\nBrentford
+  on X\nhttps://premlge.co/f/2gRYH1/3NSJK\n\nManage my ECAL\nhttps://premlge
+ .co/f/2gRYHy/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -1005,26 +853,123 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Villa Park\, Birmingham
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20261226T123000Z
+DTEND:20261226T143000Z
+SUMMARY:⚡⚽️ Aston Villa v Leeds United
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848ab04ba06
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 17 | Watch live on UK - TNT Sports. Li
+ sten live on TalkSport | #VILLEE\n\n⚡ Aston Villa enter Boxing Day unbeat
+ en in 12 Premier League matches after beating Chelsea 2-0\, while fifth-pla
+ ced Leeds United arrive at Villa Park fresh off a 3-0 win over Fulham.\n\nD
+ ive into the latest news\, press conferences and the final injury updates.\
+ n\nMatch Preview and Lineups\nhttps://premlge.co/f/2gRYz3/3NSJK\n\nLatest P
+ remier League News\nhttps://premlge.co/f/2z6PbQ/3NSJK\n\nLatest Aston Villa
+  News\nhttps://premlge.co/f/2qTPvV/3NSJK\n\nAston Villa on X\nhttps://preml
+ ge.co/f/2gRYzd/3NSJK\n\nLatest Leeds United News\nhttps://premlge.co/f/2qTP
+ w1/3NSJK\n\nLeeds United on X\nhttps://premlge.co/f/2gRYzp/3NSJK\n\nManage 
+ my ECAL\nhttps://premlge.co/f/2gRYzF/3NSJK\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Hill Dickinson Stadium\, Liverpool
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:⚡⚽️ Everton v Sunderland
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848ab04ba09
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 17 | Listen live on BBC Radio 5 Live |
+  #EVESUN\n\n⚡ Everton enter Boxing Day winless in six Premier League matc
+ hes\, while Sunderland arrive at Hill Dickinson Stadium with just one victo
+ ry in eight top-flight away trips this season.\n\nDive into the latest news
+ \, press conferences and the final injury updates.\n\nMatch Preview and Lin
+ eups\nhttps://premlge.co/f/2gRYCD/3NSJK\n\nLatest Premier League News\nhttp
+ s://premlge.co/f/2z6SH1/3NSJK\n\nLatest Everton News\nhttps://premlge.co/f/
+ 2qTPrP/3NSJK\n\nEverton on X\nhttps://premlge.co/f/2gRYCP/3NSJK\n\nLatest S
+ underland News\nhttps://premlge.co/f/2qTPrY/3NSJK\n\nSunderland on X\nhttps
+ ://premlge.co/f/2nB7PB/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYDj
+ /3NSJK\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Tottenham Hotspur Stadium\, London
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:⚡⚽️ Tottenham Hotspur v AFC Bournemouth
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848ab04ba0c
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 17 | Listen live on BBC Radio 5 Live |
+  #TOTBOU\n\n⚡ Tottenham Hotspur are winless in four matches across all co
+ mpetitions\, though unbeaten in three at home\, while AFC Bournemouth arriv
+ e in North London on a six-match winless run.\n\nDive into the latest news\
+ , press conferences and the final injury updates.\n\nMatch Preview and Line
+ ups\nhttps://premlge.co/f/2gRYKG/3NSJK\n\nLatest Premier League News\nhttps
+ ://premlge.co/f/2z6SHz/3NSJK\n\nLatest Tottenham Hotspur News\nhttps://prem
+ lge.co/f/2qCGSJ/3NSJK\n\nTottenham Hotspur on X\nhttps://premlge.co/f/2nsjl
+ 2/3NSJK\n\nLatest AFC Bournemouth News\nhttps://premlge.co/f/2nsjl3/3NSJK\n
+ \nAFC Bournemouth on X\nhttps://premlge.co/f/2nsjl5/3NSJK\n\nManage my ECAL
+ \nhttps://premlge.co/f/2gRYLz/3NSJK\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:MKM Stadium\, Hull
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20261226T173000Z
 DTEND:20261226T193000Z
-SUMMARY:⚽️ Hull City v Liverpool
+SUMMARY:🆚⚽️ Hull City v Liverpool
 TRANSP:TRANSPARENT
 SEQUENCE:0
 UID:6a35075a54aa884dbe01994b
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 17 | Watch live on UK - Sky Sports | #
- HULLIV\n\nWatch Live\nhttps://premlge.co/f/2xkFvL/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRYFK/3NSJK\n\nShop Official Hull City Merchandise\nht
- tps://premlge.co/f/2gRYFN/3NSJK\n\nDownload the Hull City App\nhttps://prem
- lge.co/f/2qCGV1/3NSJK\n\nShop Official Liverpool Merchandise\nhttps://preml
- ge.co/f/2gRYFW/3NSJK\n\nDownload the Liverpool App\nhttps://premlge.co/f/2g
- RYG4/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYGr/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 17 | Watch live on UK - Sky Sports. Li
+ sten live on BBC Radio 5 Live | #HULLIV\n\n🆚 Hull City are unbeaten in t
+ heir last four home Premier League meetings against Liverpool (3 wins\, 1 d
+ raw)\, winning the last three in a row while outscoring the Reds 6-1.\n\nDi
+ ve into the latest news\, press conferences and the final injury updates.\n
+ \nMatch Preview and Lineups\nhttps://premlge.co/f/2gRYFK/3NSJK\n\nLatest Pr
+ emier League News\nhttps://premlge.co/f/2z6SH5/3NSJK\n\nLatest Hull City Ne
+ ws\nhttps://premlge.co/f/2qTPsH/3NSJK\n\nHull City on X\nhttps://premlge.co
+ /f/2gRYFQ/3NSJK\n\nLatest Liverpool News\nhttps://premlge.co/f/2qTPsZ/3NSJK
+ \n\nLiverpool on X\nhttps://premlge.co/f/2qTPt6/3NSJK\n\nManage my ECAL\nht
+ tps://premlge.co/f/2gRYGr/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -1032,12 +977,106 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:St. James' Park\, Newcastle
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20261226T200000Z
+DTEND:20261226T220000Z
+SUMMARY:🆚⚽️ Newcastle United v Manchester City
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa884dbe01994e
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 17 | Watch live on UK - Sky Sports. Li
+ sten live on TalkSport | #NEWMCI\n\n🆚 Manchester City have won five of t
+ heir last six meetings with Newcastle United across all competitions (5 win
+ s\, 1 loss)\, though the Magpies won this exact Premier League fixture 2-1.
+ \n\nDive into the latest news\, press conferences and the final injury upda
+ tes.\n\nMatch Preview and Lineups\nhttps://premlge.co/f/2gRYJD/3NSJK\n\nLat
+ est Premier League News\nhttps://premlge.co/f/2z6WcR/3NSJK\n\nLatest Newcas
+ tle United News\nhttps://premlge.co/f/2qCGVT/3NSJK\n\nNewcastle United on X
+ \nhttps://premlge.co/f/2gRYJP/3NSJK\n\nLatest Manchester City News\nhttps:/
+ /premlge.co/f/2qCGVY/3NSJK\n\nManchester City on X\nhttps://premlge.co/f/2g
+ RYJZ/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYKm/3NSJK\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Coventry Building Society Arena\, Coventry
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20261227T140000Z
+DTEND:20261227T160000Z
+SUMMARY:🆚⚽️ Coventry City v Chelsea
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848ab04ba07
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 17 | Watch live on UK - Sky Sports. Li
+ sten live on BBC Radio 5 Live | #COVCHE\n\n🆚 Chelsea are unbeaten in the
+ ir last seven meetings with Coventry City (5 wins\, 2 draw)\, keeping three
+  consecutive clean sheets since a 6-1 Premier League victory in October 200
+ 0.\n\nDive into the latest news\, press conferences and the final injury up
+ dates.\n\nMatch Preview and Lineups\nhttps://premlge.co/f/2gRYzT/3NSJK\n\nL
+ atest Premier League News\nhttps://premlge.co/f/2z7bYR/3NSJK\n\nLatest Cove
+ ntry City News\nhttps://premlge.co/f/2jgBPn/3NSJK\n\nCoventry City on X\nht
+ tps://premlge.co/f/2gRYB3/3NSJK\n\nLatest Chelsea News\nhttps://premlge.co/
+ f/2qTPr9/3NSJK\n\nChelsea on X\nhttps://premlge.co/f/2jgBPq/3NSJK\n\nManage
+  my ECAL\nhttps://premlge.co/f/2gRYBs/3NSJK\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Old Trafford\, Manchester
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20261227T163000Z
+DTEND:20261227T183000Z
+SUMMARY:🆚⚽️ Manchester United v Nottingham Forest
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa884dbe01994d
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 17 | Watch live on UK - Sky Sports. Li
+ sten live on BBC Radio 5 Live | #MUNFOR\n\n🆚 Manchester United have won 
+ four of their last five home meetings against Nottingham Forest (4 wins\, 1
+  loss)\, though Forest have lost just one of the last five league clashes o
+ verall.\n\nDive into the latest news\, press conferences and the final inju
+ ry updates.\n\nMatch Preview and Lineups\nhttps://premlge.co/f/2gRYJ3/3NSJK
+ \n\nLatest Premier League News\nhttps://premlge.co/f/2z7djl/3NSJK\n\nLatest
+  Manchester United News\nhttps://premlge.co/f/2qTPtT/3NSJK\n\nManchester Un
+ ited on X\nhttps://premlge.co/f/2qTPtX/3NSJK\n\nLatest Nottingham Forest Ne
+ ws\nhttps://premlge.co/f/2qTPv5/3NSJK\n\nNottingham Forest on X\nhttps://pr
+ emlge.co/f/2nB7Ks/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYJv/3NSJ
+ K\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Elland Road\, Leeds
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270206T150000Z
-DTEND:20270206T170000Z
+DTSTART:20270205T200000Z
+DTEND:20270205T220000Z
 SUMMARY:⚽️ Leeds United v AFC Bournemouth
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -1045,13 +1084,14 @@ UID:6a35075a54aa884dc433f43e
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 24 | Follow the game on Matchday Live 
- | #LEEBOU\n\nMatchday Live\nhttps://premlge.co/f/2gRZ4b/3NSJK\n\nShop Offic
- ial Leeds United Merchandise\nhttps://premlge.co/f/2qTRFG/3NSJK\n\nDownload
-  the Leeds United App\nhttps://premlge.co/f/2qTRFK/3NSJK\n\nShop Official A
- FC Bournemouth Merchandise\nhttps://premlge.co/f/2qTRFM/3NSJK\n\nDownload t
- he AFC Bournemouth App\nhttps://premlge.co/f/2qTRFQ/3NSJK\n\nManage my ECAL
- \nhttps://premlge.co/f/2gRZ4P/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 24 | Watch live on UK - Sky Sports | #
+ LEEBOU\n\nWatch Live\nhttps://premlge.co/f/2z6v9D/3NSJK\n\nMatchday Live\nh
+ ttps://premlge.co/f/2gRZ4b/3NSJK\n\nShop Official Leeds United Merchandise\
+ nhttps://premlge.co/f/2qTRFG/3NSJK\n\nDownload the Leeds United App\nhttps:
+ //premlge.co/f/2qTRFK/3NSJK\n\nShop Official AFC Bournemouth Merchandise\nh
+ ttps://premlge.co/f/2qTRFM/3NSJK\n\nDownload the AFC Bournemouth App\nhttps
+ ://premlge.co/f/2qTRFQ/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRZ4P
+ /3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -1059,38 +1099,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Old Trafford\, Manchester
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270206T150000Z
-DTEND:20270206T170000Z
-SUMMARY:⚽️ Manchester United v Chelsea
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dc433f43f
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 24 | Follow the game on Matchday Live 
- | #MUNCHE\n\nMatchday Live\nhttps://premlge.co/f/2gRZ76/3NSJK\n\nLatest Man
- chester United News\nhttps://premlge.co/f/2qTPWg/3NSJK\n\nManchester United
-  on X\nhttps://premlge.co/f/2qTPWm/3NSJK\n\nLatest Chelsea News\nhttps://pr
- emlge.co/f/2qTPWv/3NSJK\n\nChelsea on X\nhttps://premlge.co/f/2qTPWC/3NSJK\
- n\nManage my ECAL\nhttps://premlge.co/f/2gRZ7K/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Craven Cottage\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270227T150000Z
-DTEND:20270227T170000Z
+DTSTART:20270226T200000Z
+DTEND:20270226T220000Z
 SUMMARY:⚽️ Fulham v Leeds United
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -1111,35 +1125,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:St. James' Park\, Newcastle
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261226T200000Z
-DTEND:20261226T220000Z
-SUMMARY:⚽️ Newcastle United v Manchester City
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbe01994e
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 17 | Watch live on UK - Sky Sports | #
- NEWMCI\n\nWatch Live\nhttps://premlge.co/f/2xkV8s/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRYJD/3NSJK\n\nLatest Newcastle United News\nhttps://p
- remlge.co/f/2qCGVT/3NSJK\n\nNewcastle United on X\nhttps://premlge.co/f/2gR
- YJP/3NSJK\n\nLatest Manchester City News\nhttps://premlge.co/f/2qCGVY/3NSJK
- \n\nManchester City on X\nhttps://premlge.co/f/2gRYJZ/3NSJK\n\nManage my EC
- AL\nhttps://premlge.co/f/2gRYKm/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Villa Park\, Birmingham
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270313T150000Z
@@ -1165,8 +1152,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Elland Road\, Leeds
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270106T201500Z
@@ -1193,8 +1180,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:American Express Stadium\, Falmer
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270206T150000Z
@@ -1219,8 +1206,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Anfield\, Liverpool
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270410T140000Z
@@ -1245,8 +1232,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Tottenham Hotspur Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270410T140000Z
@@ -1272,8 +1259,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Craven Cottage\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270417T140000Z
@@ -1298,8 +1285,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Etihad Stadium\, Manchester
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270417T140000Z
@@ -1325,8 +1312,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:American Express Stadium\, Falmer
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270501T140000Z
@@ -1352,8 +1339,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stadium of Light\, Sunderland
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270501T140000Z
@@ -1379,8 +1366,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Gtech Community Stadium\, Brentford
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270508T140000Z
@@ -1406,8 +1393,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Hill Dickinson Stadium\, Liverpool
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270508T140000Z
@@ -1433,8 +1420,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Emirates Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270515T140000Z
@@ -1460,8 +1447,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Tottenham Hotspur Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270508T140000Z
@@ -1486,8 +1473,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Villa Park\, Birmingham
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270515T140000Z
@@ -1513,8 +1500,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Coventry Building Society Arena\, Coventry
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270515T140000Z
@@ -1540,8 +1527,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:St. James' Park\, Newcastle
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270523T140000Z
@@ -1567,8 +1554,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stamford Bridge\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270530T150000Z
@@ -1593,8 +1580,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Selhurst Park\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270530T150000Z
@@ -1619,8 +1606,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Portman Road\, Ipswich
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270530T150000Z
@@ -1645,8 +1632,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stadium of Light\, Sunderland
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270530T150000Z
@@ -1672,26 +1659,26 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:MKM Stadium\, Hull
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20261214T200000Z
 DTEND:20261214T220000Z
-SUMMARY:▶️⚽️ Hull City 2 - Tottenham Hotspur 0
+SUMMARY:⚽️ Hull City v Tottenham Hotspur
 TRANSP:TRANSPARENT
 SEQUENCE:0
 UID:6a35075a54aa8848aa0a8689
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:The Drama doesn’t stop at the final whistle!\n\nDive back int
- o the action! Catch every goal\, spectacular save\, and match highlight rig
- ht here.\n\nWatch highlights on UK - Sky Sports\nhttps://premlge.co/f/2yVht
- s/3NSJK\n\nMatch Summary\nhttps://premlge.co/f/2gRYg2/3NSJK\n\nSee other Re
- sults\nhttps://premlge.co/f/2yTnZc/3NSJK\n\nLatest Hull City News\nhttps://
- premlge.co/f/2qTPlT/3NSJK\n\nLatest Tottenham Hotspur News\nhttps://premlge
- .co/f/2qTPm1/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYgS/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 15 | Watch live on UK - Sky Sports. Li
+ sten live on TalkSport | #HULTOT\n\nWatch Live\nhttps://premlge.co/f/2ySmcY
+ /3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRYg2/3NSJK\n\nLatest Hull C
+ ity News\nhttps://premlge.co/f/2qTPlT/3NSJK\n\nHull City on X\nhttps://prem
+ lge.co/f/2gRYg8/3NSJK\n\nLatest Tottenham Hotspur News\nhttps://premlge.co/
+ f/2qTPm1/3NSJK\n\nTottenham Hotspur on X\nhttps://premlge.co/f/2qTPm4/3NSJK
+ \n\nManage my ECAL\nhttps://premlge.co/f/2gRYgS/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -1699,8 +1686,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Etihad Stadium\, Manchester
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270131T163000Z
@@ -1726,8 +1713,35 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Stamford Bridge\, London
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20261221T200000Z
+DTEND:20261221T220000Z
+SUMMARY:▶️⚽️ Chelsea 0 - Aston Villa 2
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa884dbe019940
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:The Drama doesn’t stop at the final whistle!\n\nDive back int
+ o the action! Catch every goal\, spectacular save\, and match highlight rig
+ ht here.\n\nWatch highlights on UK - Sky Sports\nhttps://premlge.co/f/2z611
+ L/3NSJK\n\nMatch Summary\nhttps://premlge.co/f/2gRYsJ/3NSJK\n\nSee other Re
+ sults\nhttps://premlge.co/f/2z5Hmj/3NSJK\n\nLatest Chelsea News\nhttps://pr
+ emlge.co/f/2qCGQv/3NSJK\n\nLatest Aston Villa News\nhttps://premlge.co/f/2q
+ CGQy/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYtr/3NSJK\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Portman Road\, Ipswich
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270106T193000Z
@@ -1753,8 +1767,64 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Portman Road\, Ipswich
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20261230T201500Z
+DTEND:20261230T221500Z
+SUMMARY:⚽️ Ipswich Town v Chelsea
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa884dc433f42d
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 18 | Watch live on UK - Sky Sports. Li
+ sten live on TalkSport | #IPSCHE\n\nWatch Live\nhttps://premlge.co/f/2z6Pcg
+ /3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRVLM/3NSJK\n\nShop Official
+  Ipswich Town Merchandise\nhttps://premlge.co/f/2qTPyN/3NSJK\n\nDownload th
+ e Ipswich Town App\nhttps://premlge.co/f/2qTPyW/3NSJK\n\nShop Official Chel
+ sea Merchandise\nhttps://premlge.co/f/2qTPz4/3NSJK\n\nDownload the Chelsea 
+ App\nhttps://premlge.co/f/2qTPz9/3NSJK\n\nManage my ECAL\nhttps://premlge.c
+ o/f/2gRVMB/3NSJK\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Anfield\, Liverpool
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20261219T173000Z
+DTEND:20261219T193000Z
+SUMMARY:⚽️ Liverpool v Tottenham Hotspur
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848ab04ba02
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 16 | Watch live on UK - Sky Sports. Li
+ sten live on BBC Radio 5 Live | #LIVTOT\n\nWatch Live\nhttps://premlge.co/f
+ /2yYjNG/3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRYnW/3NSJK\n\nShop O
+ fficial Liverpool Merchandise\nhttps://premlge.co/f/2qTRmF/3NSJK\n\nDownloa
+ d the Liverpool App\nhttps://premlge.co/f/2qTRmJ/3NSJK\n\nShop Official Tot
+ tenham Hotspur Merchandise\nhttps://premlge.co/f/2qTRmQ/3NSJK\n\nDownload t
+ he Tottenham Hotspur App\nhttps://premlge.co/f/2qTRmT/3NSJK\n\nManage my EC
+ AL\nhttps://premlge.co/f/2gRYpS/3NSJK\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Portman Road\, Ipswich
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20261212T150000Z
@@ -1779,8 +1849,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Anfield\, Liverpool
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20261212T150000Z
@@ -1806,8 +1876,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Craven Cottage\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20261212T150000Z
@@ -1833,25 +1903,26 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Portman Road\, Ipswich
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Elland Road\, Leeds
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270206T150000Z
-DTEND:20270206T170000Z
-SUMMARY:⚽️ Ipswich Town v Tottenham Hotspur
+DTSTART:20261219T150000Z
+DTEND:20261219T170000Z
+SUMMARY:⚽️ Leeds United v Fulham
 TRANSP:TRANSPARENT
 SEQUENCE:0
-UID:6a35075a54aa884dc433f43d
+UID:6a35075a54aa8848aa0a8693
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 24 | Follow the game on Matchday Live 
- | #IPSTOT\n\nMatchday Live\nhttps://premlge.co/f/2gRZ3f/3NSJK\n\nLatest Ips
- wich Town News\nhttps://premlge.co/f/2qTPVL/3NSJK\n\nIpswich Town on X\nhtt
- ps://premlge.co/f/2gRZ3s/3NSJK\n\nLatest Tottenham Hotspur News\nhttps://pr
- emlge.co/f/2qTPVR/3NSJK\n\nTottenham Hotspur on X\nhttps://premlge.co/f/2qT
- PVY/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRZ42/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 16 | Listen live on BBC Radio 5 Live |
+  #LEEFUL\n\nWatch Live\nhttps://premlge.co/f/2gRYtF/3NSJK\n\nMatchday Live\
+ nhttps://premlge.co/f/2gRYtH/3NSJK\n\nShop Official Leeds United Merchandis
+ e\nhttps://premlge.co/f/2gRYtT/3NSJK\n\nDownload the Leeds United App\nhttp
+ s://premlge.co/f/2qCGQM/3NSJK\n\nShop Official Fulham Merchandise\nhttps://
+ premlge.co/f/2gRYv7/3NSJK\n\nDownload the Fulham App\nhttps://premlge.co/f/
+ 2gRYvd/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYvH/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -1859,8 +1930,62 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Etihad Stadium\, Manchester
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20261219T150000Z
+DTEND:20261219T170000Z
+SUMMARY:⚽️ Manchester City v Hull City
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848ab04ba03
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 16 | Listen live on BBC Radio 5 Live |
+  #MCIHUL\n\nWatch Live\nhttps://premlge.co/f/2gRYq1/3NSJK\n\nMatchday Live\
+ nhttps://premlge.co/f/2gRYq3/3NSJK\n\nLatest Manchester City News\nhttps://
+ premlge.co/f/2qTRn7/3NSJK\n\nManchester City on X\nhttps://premlge.co/f/2qT
+ Rn9/3NSJK\n\nLatest Hull City News\nhttps://premlge.co/f/2qTRnh/3NSJK\n\nHu
+ ll City on X\nhttps://premlge.co/f/2nB7Kd/3NSJK\n\nManage my ECAL\nhttps://
+ premlge.co/f/2gRYqw/3NSJK\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Portman Road\, Ipswich
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20270206T123000Z
+DTEND:20270206T143000Z
+SUMMARY:⚽️ Ipswich Town v Tottenham Hotspur
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa884dc433f43d
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 24 | Watch live on UK - TNT Sports | #
+ IPSTOT\n\nWatch Live\nhttps://premlge.co/f/2z6vbB/3NSJK\n\nMatchday Live\nh
+ ttps://premlge.co/f/2gRZ3f/3NSJK\n\nLatest Ipswich Town News\nhttps://preml
+ ge.co/f/2qTPVL/3NSJK\n\nIpswich Town on X\nhttps://premlge.co/f/2gRZ3s/3NSJ
+ K\n\nLatest Tottenham Hotspur News\nhttps://premlge.co/f/2qTPVR/3NSJK\n\nTo
+ ttenham Hotspur on X\nhttps://premlge.co/f/2qTPVY/3NSJK\n\nManage my ECAL\n
+ https://premlge.co/f/2gRZ42/3NSJK\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:The City Ground\, Nottingham
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270206T150000Z
@@ -1886,8 +2011,90 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:MKM Stadium\, Hull
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20261229T193000Z
+DTEND:20261229T213000Z
+SUMMARY:⚽️ Hull City v Leeds United
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa884dbc65c97c
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 18 | Watch live on UK - Sky Sports. Li
+ sten live on TalkSport | #HULLEE\n\nWatch Live\nhttps://premlge.co/f/2z6vbS
+ /3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRYQN/3NSJK\n\nLatest Hull C
+ ity News\nhttps://premlge.co/f/2qCGWB/3NSJK\n\nHull City on X\nhttps://prem
+ lge.co/f/2gRYQT/3NSJK\n\nLatest Leeds United News\nhttps://premlge.co/f/2qC
+ GWG/3NSJK\n\nLeeds United on X\nhttps://premlge.co/f/2jgBPy/3NSJK\n\nManage
+  my ECAL\nhttps://premlge.co/f/2gRYRd/3NSJK\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Craven Cottage\, London
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20261230T193000Z
+DTEND:20261230T213000Z
+SUMMARY:⚽️ Fulham v Arsenal
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848ab04ba0f
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 18 | Watch live on UK - Sky Sports. Li
+ sten live on TalkSport | #FULARS\n\nWatch Live\nhttps://premlge.co/f/2z6P9M
+ /3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRYQ1/3NSJK\n\nLatest Fulham
+  News\nhttps://premlge.co/f/2qCGYh/3NSJK\n\nFulham on X\nhttps://premlge.co
+ /f/2gRYQ8/3NSJK\n\nLatest Arsenal News\nhttps://premlge.co/f/2gRYQf/3NSJK\n
+ \nArsenal on X\nhttps://premlge.co/f/2gRYQm/3NSJK\n\nManage my ECAL\nhttps:
+ //premlge.co/f/2gRYQD/3NSJK\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Old Trafford\, Manchester
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20261230T193000Z
+DTEND:20261230T213000Z
+SUMMARY:⚽️ Manchester United v Sunderland
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa884dbe01994f
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 18 | Watch live on UK - Sky Sports. Li
+ sten live on TalkSport | #MUNSUN\n\nWatch Live\nhttps://premlge.co/f/2z6Pcd
+ /3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRYRp/3NSJK\n\nShop Official
+  Manchester United Merchandise\nhttps://premlge.co/f/2qCGZ7/3NSJK\n\nDownlo
+ ad the Manchester United App\nhttps://premlge.co/f/2gRYRw/3NSJK\n\nShop Off
+ icial Sunderland Merchandise\nhttps://premlge.co/f/2gRYRB/3NSJK\n\nDownload
+  the Sunderland App\nhttps://premlge.co/f/2qCGZm/3NSJK\n\nManage my ECAL\nh
+ ttps://premlge.co/f/2gRYRY/3NSJK\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stamford Bridge\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270116T150000Z
@@ -1912,8 +2119,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Villa Park\, Birmingham
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270116T173000Z
@@ -1940,8 +2147,148 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Selhurst Park\, London
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20261227T190000Z
+DTEND:20261227T210000Z
+SUMMARY:🆚⚽️ Crystal Palace v Arsenal
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848ab04ba08
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 17 | Watch live on UK - Sky Sports. Li
+ sten live on TalkSport | #CRYARS\n\n🆚 Arsenal are unbeaten in their last
+  ten meetings with Crystal Palace (8 wins\, 2 draws)\, winning all three cl
+ ashes in 2025-26\, including a 2-1 title-winning victory at Selhurst Park.\
+ n\nDive into the latest news\, press conferences and the final injury updat
+ es.\n\nMatch Preview and Lineups\nhttps://premlge.co/f/2gRYBG/3NSJK\n\nLate
+ st Premier League News\nhttps://premlge.co/f/2z7ftr/3NSJK\n\nLatest Crystal
+  Palace News\nhttps://premlge.co/f/2qCGTh/3NSJK\n\nCrystal Palace on X\nhtt
+ ps://premlge.co/f/2gRYBR/3NSJK\n\nLatest Arsenal News\nhttps://premlge.co/f
+ /2gRYBZ/3NSJK\n\nArsenal on X\nhttps://premlge.co/f/2gRYC7/3NSJK\n\nManage 
+ my ECAL\nhttps://premlge.co/f/2gRYCr/3NSJK\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Old Trafford\, Manchester
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20270206T173000Z
+DTEND:20270206T193000Z
+SUMMARY:⚽️ Manchester United v Chelsea
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa884dc433f43f
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 24 | Watch live on UK - Sky Sports | #
+ MUNCHE\n\nWatch Live\nhttps://premlge.co/f/2z6vbW/3NSJK\n\nMatchday Live\nh
+ ttps://premlge.co/f/2gRZ76/3NSJK\n\nShop Official Manchester United Merchan
+ dise\nhttps://premlge.co/f/2qCtWG/3NSJK\n\nDownload the Manchester United A
+ pp\nhttps://premlge.co/f/2gRZ7k/3NSJK\n\nShop Official Chelsea Merchandise\
+ nhttps://premlge.co/f/2gRZ7p/3NSJK\n\nDownload the Chelsea App\nhttps://pre
+ mlge.co/f/2gRZ7t/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRZ7K/3NSJK
+ \n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Craven Cottage\, London
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20270207T140000Z
+DTEND:20270207T160000Z
+SUMMARY:⚽️ Fulham v Manchester City
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa884dbc65c99f
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 24 | Watch live on UK - Sky Sports | #
+ FULMCI\n\nWatch Live\nhttps://premlge.co/f/2z6vc1/3NSJK\n\nMatchday Live\nh
+ ttps://premlge.co/f/2gS172/3NSJK\n\nShop Official Fulham Merchandise\nhttps
+ ://premlge.co/f/2qTPVb/3NSJK\n\nDownload the Fulham App\nhttps://premlge.co
+ /f/2qTPVk/3NSJK\n\nShop Official Manchester City Merchandise\nhttps://preml
+ ge.co/f/2qTPVr/3NSJK\n\nDownload the Manchester City App\nhttps://premlge.c
+ o/f/2qTPVt/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gS17N/3NSJK\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:MKM Stadium\, Hull
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20270209T193000Z
+DTEND:20270209T213000Z
+SUMMARY:⚽️ Hull City v Sunderland
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa884dc433f443
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 25 | Watch live on UK - TNT Sports | #
+ HULSUN\n\nWatch Live\nhttps://premlge.co/f/2z6vc5/3NSJK\n\nMatchday Live\nh
+ ttps://premlge.co/f/2gRZgp/3NSJK\n\nShop Official Hull City Merchandise\nht
+ tps://premlge.co/f/2gRZgt/3NSJK\n\nDownload the Hull City App\nhttps://prem
+ lge.co/f/2qCv1h/3NSJK\n\nShop Official Sunderland Merchandise\nhttps://prem
+ lge.co/f/2gRZgH/3NSJK\n\nDownload the Sunderland App\nhttps://premlge.co/f/
+ 2qCv1p/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRZh5/3NSJK\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Selhurst Park\, London
+X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
+DTSTART:20270209T193000Z
+DTEND:20270209T213000Z
+SUMMARY:⚽️ Crystal Palace v Brentford
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35075a54aa8848ab04ba12
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League Matchweek 25 | Watch live on UK - TNT Sports | #
+ CRYBRE\n\nWatch Live\nhttps://premlge.co/f/2z6vc7/3NSJK\n\nMatchday Live\nh
+ ttps://premlge.co/f/2gRZcQ/3NSJK\n\nLatest Crystal Palace News\nhttps://pre
+ mlge.co/f/2qCHpG/3NSJK\n\nCrystal Palace on X\nhttps://premlge.co/f/2gRZd1/
+ 3NSJK\n\nLatest Brentford News\nhttps://premlge.co/f/2qCHpQ/3NSJK\n\nBrentf
+ ord on X\nhttps://premlge.co/f/2gRZd6/3NSJK\n\nManage my ECAL\nhttps://prem
+ lge.co/f/2gRZdn/3NSJK\n\n
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Coventry Building Society Arena\, Coventry
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20261213T163000Z
@@ -1967,13 +2314,13 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Gtech Community Stadium\, Brentford
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20261219T123000Z
 DTEND:20261219T143000Z
-SUMMARY:📰⚽️ Brentford v Newcastle United
+SUMMARY:⚽️ Brentford v Newcastle United
 TRANSP:TRANSPARENT
 SEQUENCE:0
 UID:6a35075a54aa8848aa0a8690
@@ -1981,13 +2328,12 @@ PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Premier League Matchweek 16 | Watch live on UK - TNT Sports. Li
- sten live on TalkSport | #BRENEW\n\n📰 Ten KEY questions for Matchweek 16
- 's fixtures\n\nRead all about it 👇\nhttps://premlge.co/f/2z4WcY/3NSJK\n\
- nLatest Premier League News\nhttps://premlge.co/f/2yYNyK/3NSJK\n\nLatest Br
- entford News\nhttps://premlge.co/f/2qCGPS/3NSJK\n\nBrentford on X\nhttps://
- premlge.co/f/2gRYqS/3NSJK\n\nLatest Newcastle United News\nhttps://premlge.
- co/f/2qCGPW/3NSJK\n\nNewcastle United on X\nhttps://premlge.co/f/2gRYr9/3NS
- JK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYrw/3NSJK\n\n
+ sten live on TalkSport | #BRENEW\n\nWatch Live\nhttps://premlge.co/f/2wVYGv
+ /3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRYqH/3NSJK\n\nLatest Brentf
+ ord News\nhttps://premlge.co/f/2qCGPS/3NSJK\n\nBrentford on X\nhttps://prem
+ lge.co/f/2gRYqS/3NSJK\n\nLatest Newcastle United News\nhttps://premlge.co/f
+ /2qCGPW/3NSJK\n\nNewcastle United on X\nhttps://premlge.co/f/2gRYr9/3NSJK\n
+ \nManage my ECAL\nhttps://premlge.co/f/2gRYrw/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -1995,13 +2341,13 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Vitality Stadium\, Bournemouth
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20261219T150000Z
 DTEND:20261219T170000Z
-SUMMARY:📰⚽️ AFC Bournemouth v Coventry City
+SUMMARY:⚽️ AFC Bournemouth v Coventry City
 TRANSP:TRANSPARENT
 SEQUENCE:0
 UID:6a35075a54aa884dbe01993d
@@ -2009,13 +2355,11 @@ PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Premier League Matchweek 16 | Follow the game on Matchday Live 
- | #BOUCOV\n\n📰 Premier League injury news: Latest updates for all clubs\
- n\nRead all about it 👇\nhttps://premlge.co/f/2z51FZ/3NSJK\n\nLatest Prem
- ier League News\nhttps://premlge.co/f/2yYQX7/3NSJK\n\nLatest AFC Bournemout
- h News\nhttps://premlge.co/f/2qTPp4/3NSJK\n\nAFC Bournemouth on X\nhttps://
- premlge.co/f/2qTPp9/3NSJK\n\nLatest Coventry City News\nhttps://premlge.co/
- f/2qTPpg/3NSJK\n\nCoventry City on X\nhttps://premlge.co/f/2nB7K1/3NSJK\n\n
- Manage my ECAL\nhttps://premlge.co/f/2gRYnJ/3NSJK\n\n
+ | #BOUCOV\n\nMatchday Live\nhttps://premlge.co/f/2gRYmS/3NSJK\n\nLatest AFC
+  Bournemouth News\nhttps://premlge.co/f/2qTPp4/3NSJK\n\nAFC Bournemouth on 
+ X\nhttps://premlge.co/f/2qTPp9/3NSJK\n\nLatest Coventry City News\nhttps://
+ premlge.co/f/2qTPpg/3NSJK\n\nCoventry City on X\nhttps://premlge.co/f/2nB7K
+ 1/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYnJ/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -2023,155 +2367,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:American Express Stadium\, Falmer
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261220T140000Z
-DTEND:20261220T160000Z
-SUMMARY:🆚⚽️ Brighton & Hove Albion v Ipswich Town
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848aa0a8691
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 16 | Watch live on UK - Sky Sports. Li
- sten live on BBC Radio 5 Live | #BHAIPS\n\n🆚 Brighton are unbeaten in th
- eir last four meetings with Ipswich Town (1 win\, 3 draws)\, while the Trac
- tor Boys target their first victory over the Seagulls since December 2015.\
- n\nDive into the latest news\, press conferences and the final injury updat
- es.\n\nMatch Preview and Lineups\nhttps://premlge.co/f/2gRYrL/3NSJK\n\nLate
- st Premier League News\nhttps://premlge.co/f/2yZB1J/3NSJK\n\nLatest Brighto
- n & Hove Albion News\nhttps://premlge.co/f/2qTPpp/3NSJK\n\nBrighton & Hove 
- Albion on X\nhttps://premlge.co/f/2qTPpv/3NSJK\n\nLatest Ipswich Town News\
- nhttps://premlge.co/f/2qTPpy/3NSJK\n\nIpswich Town on X\nhttps://premlge.co
- /f/2nB7K6/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYss/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:The City Ground\, Nottingham
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261220T140000Z
-DTEND:20261220T160000Z
-SUMMARY:👕⚽️ Nottingham Forest v Everton
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbe019944
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 16 | Watch live on UK - Sky Sports. Li
- sten live on BBC Radio 5 Live | #FOREVE\n\n👕 Fresh from making his 100th
-  Premier League appearance at Sunderland\, Nottingham Forest keeper Matz Se
- ls aims to celebrate at The City Ground with a clean sheet against Everton.
- \n\nDive into the latest news\, press conferences and the final injury upda
- tes.\n\nMatch Preview and Lineups\nhttps://premlge.co/f/2gRYxh/3NSJK\n\nLat
- est Premier League News\nhttps://premlge.co/f/2yZB1K/3NSJK\n\nLatest Nottin
- gham Forest News\nhttps://premlge.co/f/2qCGRS/3NSJK\n\nNottingham Forest on
-  X\nhttps://premlge.co/f/2gRYxr/3NSJK\n\nLatest Everton News\nhttps://preml
- ge.co/f/2qCGS3/3NSJK\n\nEverton on X\nhttps://premlge.co/f/2gRYxD/3NSJK\n\n
- Manage my ECAL\nhttps://premlge.co/f/2gRYxX/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Elland Road\, Leeds
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261219T150000Z
-DTEND:20261219T170000Z
-SUMMARY:📰⚽️ Leeds United v Fulham
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848aa0a8693
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 16 | Listen live on BBC Radio 5 Live |
-  #LEEFUL\n\n📰 Premier League referee appointments: Matchweek 16 official
- s\n\nRead all about it 👇\nhttps://premlge.co/f/2z51G3/3NSJK\n\nLatest Pr
- emier League News\nhttps://premlge.co/f/2yYQX5/3NSJK\n\nLatest Leeds United
-  News\nhttps://premlge.co/f/2qTRBJ/3NSJK\n\nLeeds United on X\nhttps://prem
- lge.co/f/2gRYv2/3NSJK\n\nLatest Fulham News\nhttps://premlge.co/f/2qTRBQ/3N
- SJK\n\nFulham on X\nhttps://premlge.co/f/2qTRBW/3NSJK\n\nManage my ECAL\nht
- tps://premlge.co/f/2gRYvH/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Etihad Stadium\, Manchester
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261219T150000Z
-DTEND:20261219T170000Z
-SUMMARY:📰⚽️ Manchester City v Hull City
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848ab04ba03
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 16 | Listen live on BBC Radio 5 Live |
-  #MCIHUL\n\n📰 Ten KEY questions for Matchweek 16's fixtures\n\nRead all 
- about it 👇\nhttps://premlge.co/f/2z51G4/3NSJK\n\nLatest Premier League N
- ews\nhttps://premlge.co/f/2yYQWQ/3NSJK\n\nLatest Manchester City News\nhttp
- s://premlge.co/f/2qTRn7/3NSJK\n\nManchester City on X\nhttps://premlge.co/f
- /2qTRn9/3NSJK\n\nLatest Hull City News\nhttps://premlge.co/f/2qTRnh/3NSJK\n
- \nHull City on X\nhttps://premlge.co/f/2nB7Kd/3NSJK\n\nManage my ECAL\nhttp
- s://premlge.co/f/2gRYqw/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Anfield\, Liverpool
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261219T173000Z
-DTEND:20261219T193000Z
-SUMMARY:📰⚽️ Liverpool v Tottenham Hotspur
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848ab04ba02
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 16 | Watch live on UK - Sky Sports. Li
- sten live on BBC Radio 5 Live | #LIVTOT\n\n📰 Premier League injury news:
-  Latest updates for all clubs\n\nRead all about it 👇\nhttps://premlge.co
- /f/2z51G5/3NSJK\n\nLatest Premier League News\nhttps://premlge.co/f/2yYQWS/
- 3NSJK\n\nLatest Liverpool News\nhttps://premlge.co/f/2qCGQW/3NSJK\n\nLiverp
- ool on X\nhttps://premlge.co/f/2gRYp5/3NSJK\n\nLatest Tottenham Hotspur New
- s\nhttps://premlge.co/f/2qCGR5/3NSJK\n\nTottenham Hotspur on X\nhttps://pre
- mlge.co/f/2gRYpt/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYpS/3NSJK
- \n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:St. James' Park\, Newcastle
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270130T150000Z
@@ -2197,8 +2394,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Etihad Stadium\, Manchester
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20261212T173000Z
@@ -2225,143 +2422,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Vitality Stadium\, Bournemouth
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261205T150000Z
-DTEND:20261205T170000Z
-SUMMARY:⚽️ AFC Bournemouth v Hull City
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbe019933
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 14 | Follow the game on Matchday Live 
- | #BOUHUL\n\nMatchday Live\nhttps://premlge.co/f/2gRY2M/3NSJK\n\nLatest AFC
-  Bournemouth News\nhttps://premlge.co/f/2qTPhL/3NSJK\n\nAFC Bournemouth on 
- X\nhttps://premlge.co/f/2qTPhQ/3NSJK\n\nLatest Hull City News\nhttps://prem
- lge.co/f/2qTPhS/3NSJK\n\nHull City on X\nhttps://premlge.co/f/2nB7Jv/3NSJK\
- n\nManage my ECAL\nhttps://premlge.co/f/2gRY3t/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:The City Ground\, Nottingham
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261205T173000Z
-DTEND:20261205T193000Z
-SUMMARY:⚽️ Nottingham Forest v Brighton & Hove Albion
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbe019938
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 14 | Watch live on UK - Sky Sports. Li
- sten live on BBC Radio 5 Live | #FORBHA\n\nWatch Live\nhttps://premlge.co/f
- /2yHHhP/3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRY81/3NSJK\n\nLatest
-  Nottingham Forest News\nhttps://premlge.co/f/2qCGKh/3NSJK\n\nNottingham Fo
- rest on X\nhttps://premlge.co/f/2gRY85/3NSJK\n\nLatest Brighton & Hove Albi
- on News\nhttps://premlge.co/f/2qCGKn/3NSJK\n\nBrighton & Hove Albion on X\n
- https://premlge.co/f/2gRY8c/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2
- gRY8K/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Stamford Bridge\, London
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261205T123000Z
-DTEND:20261205T143000Z
-SUMMARY:⚽️ Chelsea v Liverpool
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848ab04b9f6
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 14 | Watch live on UK - TNT Sports. Li
- sten live on TalkSport | #CHELIV\n\nWatch Live\nhttps://premlge.co/f/2v1y9x
- /3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRXtj/3NSJK\n\nLatest Chelse
- a News\nhttps://premlge.co/f/2qTPjt/3NSJK\n\nChelsea on X\nhttps://premlge.
- co/f/2qTPjx/3NSJK\n\nLatest Liverpool News\nhttps://premlge.co/f/2qTPjB/3NS
- JK\n\nLiverpool on X\nhttps://premlge.co/f/2qTPjH/3NSJK\n\nManage my ECAL\n
- https://premlge.co/f/2gRXvm/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Villa Park\, Birmingham
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261205T150000Z
-DTEND:20261205T170000Z
-SUMMARY:⚽️ Aston Villa v Crystal Palace
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848aa0a867c
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 14 | Follow the game on Matchday Live 
- | #VILCRY\n\nMatchday Live\nhttps://premlge.co/f/2gRY1Q/3NSJK\n\nShop Offic
- ial Aston Villa Merchandise\nhttps://premlge.co/f/2nsjky/3NSJK\n\nDownload 
- the Aston Villa App\nhttps://premlge.co/f/2qCGKD/3NSJK\n\nShop Official Cry
- stal Palace Merchandise\nhttps://premlge.co/f/2nsjkB/3NSJK\n\nDownload the 
- Crystal Palace App\nhttps://premlge.co/f/2qCGKK/3NSJK\n\nManage my ECAL\nht
- tps://premlge.co/f/2gRY2t/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Tottenham Hotspur Stadium\, London
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261206T163000Z
-DTEND:20261206T183000Z
-SUMMARY:⚽️ Tottenham Hotspur v Arsenal
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848ab04b9f8
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 14 | Watch live on UK - Sky Sports. Li
- sten live on BBC Radio 5 Live | #TOTARS\n\nWatch Live\nhttps://premlge.co/f
- /2yHHhT/3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRY8R/3NSJK\n\nLatest
-  Tottenham Hotspur News\nhttps://premlge.co/f/2qCGGN/3NSJK\n\nTottenham Hot
- spur on X\nhttps://premlge.co/f/2nsjkm/3NSJK\n\nLatest Arsenal News\nhttps:
- //premlge.co/f/2nsjkp/3NSJK\n\nArsenal on X\nhttps://premlge.co/f/2nsjkq/3N
- SJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRY9f/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Selhurst Park\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20261213T190000Z
@@ -2387,39 +2449,13 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Tottenham Hotspur Stadium\, London
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261226T150000Z
-DTEND:20261226T170000Z
-SUMMARY:⚽️ Tottenham Hotspur v AFC Bournemouth
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848ab04ba0c
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 17 | Follow the game on Matchday Live 
- | #TOTBOU\n\nMatchday Live\nhttps://premlge.co/f/2gRYKG/3NSJK\n\nLatest Tot
- tenham Hotspur News\nhttps://premlge.co/f/2qCGSJ/3NSJK\n\nTottenham Hotspur
-  on X\nhttps://premlge.co/f/2nsjl2/3NSJK\n\nLatest AFC Bournemouth News\nht
- tps://premlge.co/f/2nsjl3/3NSJK\n\nAFC Bournemouth on X\nhttps://premlge.co
- /f/2nsjl5/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYLz/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stadium of Light\, Sunderland
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20261220T140000Z
 DTEND:20261220T160000Z
-SUMMARY:🆚⚽️ Sunderland v Crystal Palace
+SUMMARY:⚽️ Sunderland v Crystal Palace
 TRANSP:TRANSPARENT
 SEQUENCE:0
 UID:6a35075a54aa884dbe019945
@@ -2427,16 +2463,12 @@ PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Premier League Matchweek 16 | Watch live on UK - Sky Sports. Li
- sten live on BBC Radio 5 Live | #SUNCRY\n\n🆚 Sunderland are unbeaten in 
- their last three Premier League games against Crystal Palace (2 wins\, 1 dr
- aw)\, keeping two clean sheets in that run while conceding just one goal.\n
- \nDive into the latest news\, press conferences and the final injury update
- s.\n\nMatch Preview and Lineups\nhttps://premlge.co/f/2gRYy8/3NSJK\n\nLates
- t Premier League News\nhttps://premlge.co/f/2yZB2M/3NSJK\n\nLatest Sunderla
- nd News\nhttps://premlge.co/f/2qCGPj/3NSJK\n\nSunderland on X\nhttps://prem
- lge.co/f/2gRYyk/3NSJK\n\nLatest Crystal Palace News\nhttps://premlge.co/f/2
- qCGPp/3NSJK\n\nCrystal Palace on X\nhttps://premlge.co/f/2nsjkM/3NSJK\n\nMa
- nage my ECAL\nhttps://premlge.co/f/2gRYyK/3NSJK\n\n
+ sten live on BBC Radio 5 Live | #SUNCRY\n\nWatch Live\nhttps://premlge.co/f
+ /2yYjNK/3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRYy8/3NSJK\n\nLatest
+  Sunderland News\nhttps://premlge.co/f/2qCGPj/3NSJK\n\nSunderland on X\nhtt
+ ps://premlge.co/f/2gRYyk/3NSJK\n\nLatest Crystal Palace News\nhttps://preml
+ ge.co/f/2qCGPp/3NSJK\n\nCrystal Palace on X\nhttps://premlge.co/f/2nsjkM/3N
+ SJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYyK/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -2444,13 +2476,13 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Emirates Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20261220T163000Z
 DTEND:20261220T183000Z
-SUMMARY:⚡⚽️ Arsenal v Manchester United
+SUMMARY:⚽️ Arsenal v Manchester United
 TRANSP:TRANSPARENT
 SEQUENCE:0
 UID:6a35075a54aa884dbe01993c
@@ -2458,16 +2490,12 @@ PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Premier League Matchweek 16 | Watch live on UK - Sky Sports. Li
- sten live on BBC Radio 5 Live | #ARSMUN\n\n⚡ Premier League leaders Arsen
- al are unbeaten at the Emirates this season (6W\, 1D)\, while 19th-placed M
- anchester United are still searching for their first away league win (3D\, 
- 5L).\n\nDive into the latest news\, press conferences and the final injury 
- updates.\n\nMatch Preview and Lineups\nhttps://premlge.co/f/2gRYlT/3NSJK\n\
- nLatest Premier League News\nhttps://premlge.co/f/2yZCKZ/3NSJK\n\nLatest Ar
- senal News\nhttps://premlge.co/f/2gRYlX/3NSJK\n\nArsenal on X\nhttps://prem
- lge.co/f/2gRYm4/3NSJK\n\nLatest Manchester United News\nhttps://premlge.co/
- f/2qTR9w/3NSJK\n\nManchester United on X\nhttps://premlge.co/f/2gRYmf/3NSJK
- \n\nManage my ECAL\nhttps://premlge.co/f/2gRYmG/3NSJK\n\n
+ sten live on BBC Radio 5 Live | #ARSMUN\n\nWatch Live\nhttps://premlge.co/f
+ /2yYjNM/3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRYlT/3NSJK\n\nLatest
+  Arsenal News\nhttps://premlge.co/f/2gRYlX/3NSJK\n\nArsenal on X\nhttps://p
+ remlge.co/f/2gRYm4/3NSJK\n\nLatest Manchester United News\nhttps://premlge.
+ co/f/2qTR9w/3NSJK\n\nManchester United on X\nhttps://premlge.co/f/2gRYmf/3N
+ SJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYmG/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -2475,115 +2503,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Stamford Bridge\, London
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261221T200000Z
-DTEND:20261221T220000Z
-SUMMARY:⚽️ Chelsea v Aston Villa
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbe019940
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 16 | Watch live on UK - Sky Sports. Li
- sten live on TalkSport | #CHEVIL\n\nWatch Live\nhttps://premlge.co/f/2yYjNN
- /3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRYsJ/3NSJK\n\nLatest Chelse
- a News\nhttps://premlge.co/f/2qCGQv/3NSJK\n\nChelsea on X\nhttps://premlge.
- co/f/2gRYsV/3NSJK\n\nLatest Aston Villa News\nhttps://premlge.co/f/2qCGQy/3
- NSJK\n\nAston Villa on X\nhttps://premlge.co/f/2gRYt5/3NSJK\n\nManage my EC
- AL\nhttps://premlge.co/f/2gRYtr/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Hill Dickinson Stadium\, Liverpool
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261226T150000Z
-DTEND:20261226T170000Z
-SUMMARY:⚽️ Everton v Sunderland
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848ab04ba09
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 17 | Follow the game on Matchday Live 
- | #EVESUN\n\nMatchday Live\nhttps://premlge.co/f/2gRYCD/3NSJK\n\nShop Offic
- ial Everton Merchandise\nhttps://premlge.co/f/2qCtW2/3NSJK\n\nDownload the 
- Everton App\nhttps://premlge.co/f/2qCtW8/3NSJK\n\nShop Official Sunderland 
- Merchandise\nhttps://premlge.co/f/2gRYCT/3NSJK\n\nDownload the Sunderland A
- pp\nhttps://premlge.co/f/2qCtWh/3NSJK\n\nManage my ECAL\nhttps://premlge.co
- /f/2gRYDj/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Craven Cottage\, London
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261226T150000Z
-DTEND:20261226T170000Z
-SUMMARY:⚽️ Fulham v Brighton & Hove Albion
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbe01994a
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 17 | Follow the game on Matchday Live 
- | #FULBHA\n\nMatchday Live\nhttps://premlge.co/f/2gRYDw/3NSJK\n\nLatest Ful
- ham News\nhttps://premlge.co/f/2qCGTD/3NSJK\n\nFulham on X\nhttps://premlge
- .co/f/2gRYDP/3NSJK\n\nLatest Brighton & Hove Albion News\nhttps://premlge.c
- o/f/2qCGTK/3NSJK\n\nBrighton & Hove Albion on X\nhttps://premlge.co/f/2gRYF
- d/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYFz/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Portman Road\, Ipswich
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261226T150000Z
-DTEND:20261226T170000Z
-SUMMARY:⚽️ Ipswich Town v Brentford
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbc65c979
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 17 | Follow the game on Matchday Live 
- | #IPSBRE\n\nMatchday Live\nhttps://premlge.co/f/2gRYGH/3NSJK\n\nShop Offic
- ial Ipswich Town Merchandise\nhttps://premlge.co/f/2qTPth/3NSJK\n\nDownload
-  the Ipswich Town App\nhttps://premlge.co/f/2qTPtn/3NSJK\n\nShop Official B
- rentford Merchandise\nhttps://premlge.co/f/2qTPtw/3NSJK\n\nDownload the Bre
- ntford App\nhttps://premlge.co/f/2qTPtD/3NSJK\n\nManage my ECAL\nhttps://pr
- emlge.co/f/2gRYHy/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Gtech Community Stadium\, Brentford
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270102T150000Z
@@ -2608,62 +2529,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Coventry Building Society Arena\, Coventry
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261227T140000Z
-DTEND:20261227T160000Z
-SUMMARY:⚽️ Coventry City v Chelsea
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848ab04ba07
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 17 | Watch live on UK - Sky Sports | #
- COVCHE\n\nWatch Live\nhttps://premlge.co/f/2xHjM9/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRYzT/3NSJK\n\nShop Official Coventry City Merchandise
- \nhttps://premlge.co/f/2gRYzZ/3NSJK\n\nDownload the Coventry City App\nhttp
- s://premlge.co/f/2qCGSY/3NSJK\n\nShop Official Chelsea Merchandise\nhttps:/
- /premlge.co/f/2gRYB7/3NSJK\n\nDownload the Chelsea App\nhttps://premlge.co/
- f/2gRYBc/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYBs/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:MKM Stadium\, Hull
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261229T193000Z
-DTEND:20261229T213000Z
-SUMMARY:⚽️ Hull City v Leeds United
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbc65c97c
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 18 | Watch live on UK - Sky Sports | #
- HULLEE\n\nWatch Live\nhttps://premlge.co/f/2xMTld/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRYQN/3NSJK\n\nLatest Hull City News\nhttps://premlge.
- co/f/2qCGWB/3NSJK\n\nHull City on X\nhttps://premlge.co/f/2gRYQT/3NSJK\n\nL
- atest Leeds United News\nhttps://premlge.co/f/2qCGWG/3NSJK\n\nLeeds United 
- on X\nhttps://premlge.co/f/2jgBPy/3NSJK\n\nManage my ECAL\nhttps://premlge.
- co/f/2gRYRd/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Tottenham Hotspur Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20261229T193000Z
@@ -2675,14 +2542,14 @@ UID:6a35075a54aa884dbe019951
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 18 | Watch live on UK - Sky Sports | #
- TOTBHA\n\nWatch Live\nhttps://premlge.co/f/2xMTlG/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRYTj/3NSJK\n\nShop Official Tottenham Hotspur Merchan
- dise\nhttps://premlge.co/f/2gRYTv/3NSJK\n\nDownload the Tottenham Hotspur A
- pp\nhttps://premlge.co/f/2qCGX2/3NSJK\n\nShop Official Brighton & Hove Albi
- on Merchandise\nhttps://premlge.co/f/2qCGXc/3NSJK\n\nDownload the Brighton 
- & Hove Albion App\nhttps://premlge.co/f/2gRYTV/3NSJK\n\nManage my ECAL\nhtt
- ps://premlge.co/f/2gRYVl/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 18 | Watch live on UK - Sky Sports. Li
+ sten live on TalkSport | #TOTBHA\n\nWatch Live\nhttps://premlge.co/f/2z6vcF
+ /3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRYTj/3NSJK\n\nShop Official
+  Tottenham Hotspur Merchandise\nhttps://premlge.co/f/2gRYTv/3NSJK\n\nDownlo
+ ad the Tottenham Hotspur App\nhttps://premlge.co/f/2qCGX2/3NSJK\n\nShop Off
+ icial Brighton & Hove Albion Merchandise\nhttps://premlge.co/f/2qCGXc/3NSJK
+ \n\nDownload the Brighton & Hove Albion App\nhttps://premlge.co/f/2gRYTV/3N
+ SJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYVl/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -2690,8 +2557,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Hill Dickinson Stadium\, Liverpool
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20261229T201500Z
@@ -2703,13 +2570,13 @@ UID:6a35075a54aa8848ab04ba0e
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 18 | Watch live on UK - Sky Sports | #
- EVEMCI\n\nWatch Live\nhttps://premlge.co/f/2xMTll/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRYPs/3NSJK\n\nLatest Everton News\nhttps://premlge.co
- /f/2qTRny/3NSJK\n\nEverton on X\nhttps://premlge.co/f/2gRYPw/3NSJK\n\nLates
- t Manchester City News\nhttps://premlge.co/f/2qTRnJ/3NSJK\n\nManchester Cit
- y on X\nhttps://premlge.co/f/2qTRnP/3NSJK\n\nManage my ECAL\nhttps://premlg
- e.co/f/2gRYPT/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 18 | Watch live on UK - Sky Sports. Li
+ sten live on TalkSport | #EVEMCI\n\nWatch Live\nhttps://premlge.co/f/2z6vcG
+ /3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRYPs/3NSJK\n\nLatest Everto
+ n News\nhttps://premlge.co/f/2qTRny/3NSJK\n\nEverton on X\nhttps://premlge.
+ co/f/2gRYPw/3NSJK\n\nLatest Manchester City News\nhttps://premlge.co/f/2qTR
+ nJ/3NSJK\n\nManchester City on X\nhttps://premlge.co/f/2qTRnP/3NSJK\n\nMana
+ ge my ECAL\nhttps://premlge.co/f/2gRYPT/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -2717,36 +2584,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Old Trafford\, Manchester
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261230T193000Z
-DTEND:20261230T213000Z
-SUMMARY:⚽️ Manchester United v Sunderland
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dbe01994f
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 18 | Watch live on UK - Sky Sports | #
- MUNSUN\n\nWatch Live\nhttps://premlge.co/f/2xQ1r5/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRYRp/3NSJK\n\nShop Official Manchester United Merchan
- dise\nhttps://premlge.co/f/2qCGZ7/3NSJK\n\nDownload the Manchester United A
- pp\nhttps://premlge.co/f/2gRYRw/3NSJK\n\nShop Official Sunderland Merchandi
- se\nhttps://premlge.co/f/2gRYRB/3NSJK\n\nDownload the Sunderland App\nhttps
- ://premlge.co/f/2qCGZm/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYRY
- /3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Coventry Building Society Arena\, Coventry
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20261230T193000Z
@@ -2758,13 +2597,13 @@ UID:6a35075a54aa8848ab04ba0d
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 18 | Watch live on UK - Sky Sports | #
- COVBRE\n\nWatch Live\nhttps://premlge.co/f/2xQ1r7/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRYMR/3NSJK\n\nShop Official Coventry City Merchandise
- \nhttps://premlge.co/f/2gRYMY/3NSJK\n\nDownload the Coventry City App\nhttp
- s://premlge.co/f/2qCH12/3NSJK\n\nShop Official Brentford Merchandise\nhttps
- ://premlge.co/f/2gRYNb/3NSJK\n\nDownload the Brentford App\nhttps://premlge
- .co/f/2gRYNk/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYNy/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 18 | Watch live on UK - Sky Sports. Li
+ sten live on TalkSport | #COVBRE\n\nWatch Live\nhttps://premlge.co/f/2z6vcH
+ /3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRYMR/3NSJK\n\nLatest Covent
+ ry City News\nhttps://premlge.co/f/2qTR6b/3NSJK\n\nCoventry City on X\nhttp
+ s://premlge.co/f/2gRYN3/3NSJK\n\nLatest Brentford News\nhttps://premlge.co/
+ f/2qTR6g/3NSJK\n\nBrentford on X\nhttps://premlge.co/f/2qTR6k/3NSJK\n\nMana
+ ge my ECAL\nhttps://premlge.co/f/2gRYNy/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -2772,8 +2611,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Selhurst Park\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20261230T193000Z
@@ -2785,13 +2624,13 @@ UID:6a35075a54aa884dbc65c97b
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 18 | Watch live on UK - Sky Sports | #
- CRYBOU\n\nWatch Live\nhttps://premlge.co/f/2xQ1qY/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRYNJ/3NSJK\n\nLatest Crystal Palace News\nhttps://pre
- mlge.co/f/2qCtTz/3NSJK\n\nCrystal Palace on X\nhttps://premlge.co/f/2gRYNP/
- 3NSJK\n\nLatest AFC Bournemouth News\nhttps://premlge.co/f/2gRYNS/3NSJK\n\n
- AFC Bournemouth on X\nhttps://premlge.co/f/2gRYNV/3NSJK\n\nManage my ECAL\n
- https://premlge.co/f/2gRYPc/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 18 | Watch live on UK - Sky Sports. Li
+ sten live on TalkSport | #CRYBOU\n\nWatch Live\nhttps://premlge.co/f/2z6vcK
+ /3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRYNJ/3NSJK\n\nLatest Crysta
+ l Palace News\nhttps://premlge.co/f/2qCtTz/3NSJK\n\nCrystal Palace on X\nht
+ tps://premlge.co/f/2gRYNP/3NSJK\n\nLatest AFC Bournemouth News\nhttps://pre
+ mlge.co/f/2gRYNS/3NSJK\n\nAFC Bournemouth on X\nhttps://premlge.co/f/2gRYNV
+ /3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYPc/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -2799,35 +2638,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Portman Road\, Ipswich
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20261230T201500Z
-DTEND:20261230T221500Z
-SUMMARY:⚽️ Ipswich Town v Chelsea
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa884dc433f42d
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 18 | Watch live on UK - Sky Sports | #
- IPSCHE\n\nWatch Live\nhttps://premlge.co/f/2xQ1rc/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRVLM/3NSJK\n\nLatest Ipswich Town News\nhttps://preml
- ge.co/f/2gRVLS/3NSJK\n\nIpswich Town on X\nhttps://premlge.co/f/2gRVLY/3NSJ
- K\n\nLatest Chelsea News\nhttps://premlge.co/f/2qCGYQ/3NSJK\n\nChelsea on X
- \nhttps://premlge.co/f/2gRVM6/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f
- /2gRVMB/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Villa Park\, Birmingham
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20261230T201500Z
@@ -2839,13 +2651,13 @@ UID:6a35075a54aa884dbc65c97a
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 18 | Watch live on UK - Sky Sports | #
- VILLIV\n\nWatch Live\nhttps://premlge.co/f/2xQ1rd/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRYLQ/3NSJK\n\nShop Official Aston Villa Merchandise\n
- https://premlge.co/f/2nsjhW/3NSJK\n\nDownload the Aston Villa App\nhttps://
- premlge.co/f/2qCGYy/3NSJK\n\nShop Official Liverpool Merchandise\nhttps://p
- remlge.co/f/2nsjhZ/3NSJK\n\nDownload the Liverpool App\nhttps://premlge.co/
- f/2nsjj1/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYMD/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 18 | Watch live on UK - Sky Sports. Li
+ sten live on TalkSport | #VILLIV\n\nWatch Live\nhttps://premlge.co/f/2z6Pch
+ /3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRYLQ/3NSJK\n\nLatest Aston 
+ Villa News\nhttps://premlge.co/f/2qTPyd/3NSJK\n\nAston Villa on X\nhttps://
+ premlge.co/f/2gRYM4/3NSJK\n\nLatest Liverpool News\nhttps://premlge.co/f/2q
+ TPym/3NSJK\n\nLiverpool on X\nhttps://premlge.co/f/2gRYMf/3NSJK\n\nManage m
+ y ECAL\nhttps://premlge.co/f/2gRYMD/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -2853,8 +2665,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:American Express Stadium\, Falmer
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270102T123000Z
@@ -2866,13 +2678,14 @@ UID:6a35075a54aa884dc433f42f
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 19 | Watch live on UK - TNT Sports | #
- BHAMUN\n\nWatch Live\nhttps://premlge.co/f/2y1c5w/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRVRz/3NSJK\n\nLatest Brighton & Hove Albion News\nhtt
- ps://premlge.co/f/2qTRnW/3NSJK\n\nBrighton & Hove Albion on X\nhttps://prem
- lge.co/f/2qTRp2/3NSJK\n\nLatest Manchester United News\nhttps://premlge.co/
- f/2qTRp5/3NSJK\n\nManchester United on X\nhttps://premlge.co/f/2qTRp9/3NSJK
- \n\nManage my ECAL\nhttps://premlge.co/f/2gRVSz/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 19 | Watch live on UK - TNT Sports. Li
+ sten live on TalkSport | #BHAMUN\n\nWatch Live\nhttps://premlge.co/f/2y1c5w
+ /3NSJK\n\nMatchday Live\nhttps://premlge.co/f/2gRVRz/3NSJK\n\nLatest Bright
+ on & Hove Albion News\nhttps://premlge.co/f/2qTRnW/3NSJK\n\nBrighton & Hove
+  Albion on X\nhttps://premlge.co/f/2qTRp2/3NSJK\n\nLatest Manchester United
+  News\nhttps://premlge.co/f/2qTRp5/3NSJK\n\nManchester United on X\nhttps:/
+ /premlge.co/f/2qTRp9/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRVSz/3
+ NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -2880,8 +2693,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Emirates Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270102T150000Z
@@ -2893,13 +2706,13 @@ UID:6a35075a54aa884dbe019952
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 19 | Follow the game on Matchday Live 
- | #ARSIPS\n\nMatchday Live\nhttps://premlge.co/f/2gRYVD/3NSJK\n\nShop Offic
- ial Arsenal Merchandise\nhttps://premlge.co/f/2qTPzV/3NSJK\n\nDownload the 
- Arsenal App\nhttps://premlge.co/f/2qTPB1/3NSJK\n\nShop Official Ipswich Tow
- n Merchandise\nhttps://premlge.co/f/2qTPB4/3NSJK\n\nDownload the Ipswich To
- wn App\nhttps://premlge.co/f/2qTPB8/3NSJK\n\nManage my ECAL\nhttps://premlg
- e.co/f/2gRYWp/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 19 | Listen live on BBC Radio 5 Live |
+  #ARSIPS\n\nWatch Live\nhttps://premlge.co/f/2gRYVx/3NSJK\n\nMatchday Live\
+ nhttps://premlge.co/f/2gRYVD/3NSJK\n\nShop Official Arsenal Merchandise\nht
+ tps://premlge.co/f/2qTPzV/3NSJK\n\nDownload the Arsenal App\nhttps://premlg
+ e.co/f/2qTPB1/3NSJK\n\nShop Official Ipswich Town Merchandise\nhttps://prem
+ lge.co/f/2qTPB4/3NSJK\n\nDownload the Ipswich Town App\nhttps://premlge.co/
+ f/2qTPB8/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYWp/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -2907,8 +2720,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:The City Ground\, Nottingham
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270102T150000Z
@@ -2933,8 +2746,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Vitality Stadium\, Bournemouth
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270102T173000Z
@@ -2960,8 +2773,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stamford Bridge\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270103T140000Z
@@ -2988,8 +2801,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Emirates Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270105T193000Z
@@ -3015,8 +2828,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:The City Ground\, Nottingham
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270105T193000Z
@@ -3042,8 +2855,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stadium of Light\, Sunderland
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270105T201500Z
@@ -3069,8 +2882,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Selhurst Park\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270106T193000Z
@@ -3096,8 +2909,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Craven Cottage\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270106T193000Z
@@ -3124,8 +2937,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Coventry Building Society Arena\, Coventry
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270116T123000Z
@@ -3151,8 +2964,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:MKM Stadium\, Hull
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270116T150000Z
@@ -3178,8 +2991,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:St. James' Park\, Newcastle
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270116T150000Z
@@ -3204,8 +3017,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stadium of Light\, Sunderland
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270124T140000Z
@@ -3219,11 +3032,12 @@ X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Premier League Matchweek 22 | Watch live on UK - Sky Sports | #
  SUNCOV\n\nWatch Live\nhttps://premlge.co/f/2yFLYV/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRZRQ/3NSJK\n\nLatest Sunderland News\nhttps://premlge
- .co/f/2qTRDX/3NSJK\n\nSunderland on X\nhttps://premlge.co/f/2gRZS3/3NSJK\n\
- nLatest Coventry City News\nhttps://premlge.co/f/2qTRF3/3NSJK\n\nCoventry C
- ity on X\nhttps://premlge.co/f/2nB7M4/3NSJK\n\nManage my ECAL\nhttps://prem
- lge.co/f/2gRZSt/3NSJK\n\n
+ ttps://premlge.co/f/2gRZRQ/3NSJK\n\nShop Official Sunderland Merchandise\nh
+ ttps://premlge.co/f/2gRZRX/3NSJK\n\nDownload the Sunderland App\nhttps://pr
+ emlge.co/f/2qCHfL/3NSJK\n\nShop Official Coventry City Merchandise\nhttps:/
+ /premlge.co/f/2gRZS8/3NSJK\n\nDownload the Coventry City App\nhttps://preml
+ ge.co/f/2qCHfQ/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRZSt/3NSJK\n
+ \n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -3231,8 +3045,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Portman Road\, Ipswich
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270123T150000Z
@@ -3257,8 +3071,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Craven Cottage\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270123T150000Z
@@ -3284,8 +3098,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Emirates Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270123T173000Z
@@ -3299,12 +3113,11 @@ X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Premier League Matchweek 22 | Watch live on UK - Sky Sports | #
  ARSNEW\n\nWatch Live\nhttps://premlge.co/f/2yFkqb/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRZJH/3NSJK\n\nShop Official Arsenal Merchandise\nhttp
- s://premlge.co/f/2qTPLB/3NSJK\n\nDownload the Arsenal App\nhttps://premlge.
- co/f/2qTPLF/3NSJK\n\nShop Official Newcastle United Merchandise\nhttps://pr
- emlge.co/f/2qTPLN/3NSJK\n\nDownload the Newcastle United App\nhttps://preml
- ge.co/f/2qTPLT/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRZKn/3NSJK\n
- \n
+ ttps://premlge.co/f/2gRZJH/3NSJK\n\nLatest Arsenal News\nhttps://premlge.co
+ /f/2gRZJM/3NSJK\n\nArsenal on X\nhttps://premlge.co/f/2gRZJS/3NSJK\n\nLates
+ t Newcastle United News\nhttps://premlge.co/f/2qCHcb/3NSJK\n\nNewcastle Uni
+ ted on X\nhttps://premlge.co/f/2gRZK4/3NSJK\n\nManage my ECAL\nhttps://prem
+ lge.co/f/2gRZKn/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -3312,8 +3125,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:American Express Stadium\, Falmer
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270123T200000Z
@@ -3327,11 +3140,12 @@ X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Premier League Matchweek 22 | Watch live on UK - TNT Sports | #
  BHAMCI\n\nWatch Live\nhttps://premlge.co/f/2yFtqL/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRZKH/3NSJK\n\nLatest Brighton & Hove Albion News\nhtt
- ps://premlge.co/f/2qTRqn/3NSJK\n\nBrighton & Hove Albion on X\nhttps://prem
- lge.co/f/2qTRqq/3NSJK\n\nLatest Manchester City News\nhttps://premlge.co/f/
- 2qTRqw/3NSJK\n\nManchester City on X\nhttps://premlge.co/f/2qTRqB/3NSJK\n\n
- Manage my ECAL\nhttps://premlge.co/f/2gRZLm/3NSJK\n\n
+ ttps://premlge.co/f/2gRZKH/3NSJK\n\nShop Official Brighton & Hove Albion Me
+ rchandise\nhttps://premlge.co/f/2qCHcs/3NSJK\n\nDownload the Brighton & Hov
+ e Albion App\nhttps://premlge.co/f/2gRZKQ/3NSJK\n\nShop Official Manchester
+  City Merchandise\nhttps://premlge.co/f/2qCHcw/3NSJK\n\nDownload the Manche
+ ster City App\nhttps://premlge.co/f/2qCHcC/3NSJK\n\nManage my ECAL\nhttps:/
+ /premlge.co/f/2gRZLm/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -3339,8 +3153,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Old Trafford\, Manchester
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270124T163000Z
@@ -3354,12 +3168,11 @@ X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Premier League Matchweek 22 | Watch live on UK - Sky Sports | #
  MUNLIV\n\nWatch Live\nhttps://premlge.co/f/2yFPgp/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRZyN/3NSJK\n\nShop Official Manchester United Merchan
- dise\nhttps://premlge.co/f/2qCHfj/3NSJK\n\nDownload the Manchester United A
- pp\nhttps://premlge.co/f/2gRZz1/3NSJK\n\nShop Official Liverpool Merchandis
- e\nhttps://premlge.co/f/2gRZz7/3NSJK\n\nDownload the Liverpool App\nhttps:/
- /premlge.co/f/2gRZzc/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRZzr/3
- NSJK\n\n
+ ttps://premlge.co/f/2gRZyN/3NSJK\n\nLatest Manchester United News\nhttps://
+ premlge.co/f/2qTPN2/3NSJK\n\nManchester United on X\nhttps://premlge.co/f/2
+ qTPN6/3NSJK\n\nLatest Liverpool News\nhttps://premlge.co/f/2qTPNd/3NSJK\n\n
+ Liverpool on X\nhttps://premlge.co/f/2qTPNj/3NSJK\n\nManage my ECAL\nhttps:
+ //premlge.co/f/2gRZzr/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -3367,36 +3180,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Selhurst Park\, London
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270124T140000Z
-DTEND:20270124T160000Z
-SUMMARY:⚽️ Crystal Palace v Tottenham Hotspur
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848aa0a86a5
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 22 | Watch live on UK - Sky Sports | #
- CRYTOT\n\nWatch Live\nhttps://premlge.co/f/2yFLYW/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRZLs/3NSJK\n\nShop Official Crystal Palace Merchandis
- e\nhttps://premlge.co/f/2qTRDx/3NSJK\n\nDownload the Crystal Palace App\nht
- tps://premlge.co/f/2qTRDB/3NSJK\n\nShop Official Tottenham Hotspur Merchand
- ise\nhttps://premlge.co/f/2qTRDK/3NSJK\n\nDownload the Tottenham Hotspur Ap
- p\nhttps://premlge.co/f/2qTRDM/3NSJK\n\nManage my ECAL\nhttps://premlge.co/
- f/2gRZMb/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:The City Ground\, Nottingham
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270124T140000Z
@@ -3410,12 +3195,11 @@ X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Premier League Matchweek 22 | Watch live on UK - Sky Sports | #
  FORBOU\n\nWatch Live\nhttps://premlge.co/f/2yFLYX/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRYw4/3NSJK\n\nShop Official Nottingham Forest Merchan
- dise\nhttps://premlge.co/f/2qTPNx/3NSJK\n\nDownload the Nottingham Forest A
- pp\nhttps://premlge.co/f/2qTPNC/3NSJK\n\nShop Official AFC Bournemouth Merc
- handise\nhttps://premlge.co/f/2qTPNM/3NSJK\n\nDownload the AFC Bournemouth 
- App\nhttps://premlge.co/f/2qTPNQ/3NSJK\n\nManage my ECAL\nhttps://premlge.c
- o/f/2gRYx1/3NSJK\n\n
+ ttps://premlge.co/f/2gRYw4/3NSJK\n\nLatest Nottingham Forest News\nhttps://
+ premlge.co/f/2qCHfy/3NSJK\n\nNottingham Forest on X\nhttps://premlge.co/f/2
+ gRYwm/3NSJK\n\nLatest AFC Bournemouth News\nhttps://premlge.co/f/2gRYws/3NS
+ JK\n\nAFC Bournemouth on X\nhttps://premlge.co/f/2gRYwB/3NSJK\n\nManage my 
+ ECAL\nhttps://premlge.co/f/2gRYx1/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -3423,8 +3207,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Elland Road\, Leeds
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270125T200000Z
@@ -3438,11 +3222,11 @@ X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Premier League Matchweek 22 | Watch live on UK - Sky Sports | #
  LEECHE\n\nWatch Live\nhttps://premlge.co/f/2yGPXF/3NSJK\n\nMatchday Live\nh
- ttps://premlge.co/f/2gRZQd/3NSJK\n\nLatest Leeds United News\nhttps://preml
- ge.co/f/2qCHdZ/3NSJK\n\nLeeds United on X\nhttps://premlge.co/f/2gRZQl/3NSJ
- K\n\nLatest Chelsea News\nhttps://premlge.co/f/2qCHf6/3NSJK\n\nChelsea on X
- \nhttps://premlge.co/f/2gRZQB/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f
- /2gRZRc/3NSJK\n\n
+ ttps://premlge.co/f/2gRZQd/3NSJK\n\nShop Official Leeds United Merchandise\
+ nhttps://premlge.co/f/2qTRr6/3NSJK\n\nDownload the Leeds United App\nhttps:
+ //premlge.co/f/2qTRr9/3NSJK\n\nShop Official Chelsea Merchandise\nhttps://p
+ remlge.co/f/2qTRrg/3NSJK\n\nDownload the Chelsea App\nhttps://premlge.co/f/
+ 2qTRrj/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRZRc/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -3450,8 +3234,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Villa Park\, Birmingham
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270130T150000Z
@@ -3477,8 +3261,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stamford Bridge\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270130T173000Z
@@ -3505,8 +3289,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Vitality Stadium\, Bournemouth
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270131T140000Z
@@ -3532,8 +3316,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:MKM Stadium\, Hull
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270131T140000Z
@@ -3559,12 +3343,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Emirates Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270206T150000Z
-DTEND:20270206T170000Z
+DTSTART:20270207T163000Z
+DTEND:20270207T183000Z
 SUMMARY:⚽️ Arsenal v Liverpool
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -3572,13 +3356,13 @@ UID:6a35075a54aa884dc433f43a
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 24 | Follow the game on Matchday Live 
- | #ARSLIV\n\nMatchday Live\nhttps://premlge.co/f/2gRYYL/3NSJK\n\nShop Offic
- ial Arsenal Merchandise\nhttps://premlge.co/f/2qTPSp/3NSJK\n\nDownload the 
- Arsenal App\nhttps://premlge.co/f/2qTPSt/3NSJK\n\nShop Official Liverpool M
- erchandise\nhttps://premlge.co/f/2qTPSB/3NSJK\n\nDownload the Liverpool App
- \nhttps://premlge.co/f/2qTPSM/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f
- /2gRYZk/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 24 | Watch live on UK - Sky Sports | #
+ ARSLIV\n\nWatch Live\nhttps://premlge.co/f/2z6vd4/3NSJK\n\nMatchday Live\nh
+ ttps://premlge.co/f/2gRYYL/3NSJK\n\nLatest Arsenal News\nhttps://premlge.co
+ /f/2gRYYP/3NSJK\n\nArsenal on X\nhttps://premlge.co/f/2gRYYT/3NSJK\n\nLates
+ t Liverpool News\nhttps://premlge.co/f/2qCHkp/3NSJK\n\nLiverpool on X\nhttp
+ s://premlge.co/f/2gRYZ2/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRYZ
+ k/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -3586,8 +3370,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Gtech Community Stadium\, Brentford
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270201T200000Z
@@ -3614,8 +3398,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Selhurst Park\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270206T150000Z
@@ -3641,12 +3425,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Hill Dickinson Stadium\, Liverpool
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270206T150000Z
-DTEND:20270206T170000Z
+DTSTART:20270207T140000Z
+DTEND:20270207T160000Z
 SUMMARY:⚽️ Everton v Newcastle United
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -3654,12 +3438,13 @@ UID:6a35075a54aa884dbe019960
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 24 | Follow the game on Matchday Live 
- | #EVENEW\n\nMatchday Live\nhttps://premlge.co/f/2gS16k/3NSJK\n\nLatest Eve
- rton News\nhttps://premlge.co/f/2qTRFq/3NSJK\n\nEverton on X\nhttps://preml
- ge.co/f/2gS16t/3NSJK\n\nLatest Newcastle United News\nhttps://premlge.co/f/
- 2qTRFv/3NSJK\n\nNewcastle United on X\nhttps://premlge.co/f/2qTRFz/3NSJK\n\
- nManage my ECAL\nhttps://premlge.co/f/2gS16R/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 24 | Watch live on UK - Sky Sports | #
+ EVENEW\n\nWatch Live\nhttps://premlge.co/f/2z6vd8/3NSJK\n\nMatchday Live\nh
+ ttps://premlge.co/f/2gS16k/3NSJK\n\nLatest Everton News\nhttps://premlge.co
+ /f/2qTRFq/3NSJK\n\nEverton on X\nhttps://premlge.co/f/2gS16t/3NSJK\n\nLates
+ t Newcastle United News\nhttps://premlge.co/f/2qTRFv/3NSJK\n\nNewcastle Uni
+ ted on X\nhttps://premlge.co/f/2qTRFz/3NSJK\n\nManage my ECAL\nhttps://prem
+ lge.co/f/2gS16R/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -3667,8 +3452,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stadium of Light\, Sunderland
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270206T150000Z
@@ -3693,12 +3478,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Villa Park\, Birmingham
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270210T200000Z
-DTEND:20270210T220000Z
+DTSTART:20270209T193000Z
+DTEND:20270209T213000Z
 SUMMARY:⚽️ Aston Villa v AFC Bournemouth
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -3706,12 +3491,14 @@ UID:6a35075a54aa8848ab04ba10
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 25 | Follow the game on Matchday Live 
- | #VILBOU\n\nMatchday Live\nhttps://premlge.co/f/2gRZb5/3NSJK\n\nLatest Ast
- on Villa News\nhttps://premlge.co/f/2qCHp6/3NSJK\n\nAston Villa on X\nhttps
- ://premlge.co/f/2gRZbg/3NSJK\n\nLatest AFC Bournemouth News\nhttps://premlg
- e.co/f/2gRZbl/3NSJK\n\nAFC Bournemouth on X\nhttps://premlge.co/f/2gRZbr/3N
- SJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRZbJ/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 25 | Watch live on UK - TNT Sports | #
+ VILBOU\n\nWatch Live\nhttps://premlge.co/f/2z6vdf/3NSJK\n\nMatchday Live\nh
+ ttps://premlge.co/f/2gRZb5/3NSJK\n\nShop Official Aston Villa Merchandise\n
+ https://premlge.co/f/2qTRs9/3NSJK\n\nDownload the Aston Villa App\nhttps://
+ premlge.co/f/2qTRsf/3NSJK\n\nShop Official AFC Bournemouth Merchandise\nhtt
+ ps://premlge.co/f/2qTRsj/3NSJK\n\nDownload the AFC Bournemouth App\nhttps:/
+ /premlge.co/f/2qTRsn/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRZbJ/3
+ NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -3719,12 +3506,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Coventry Building Society Arena\, Coventry
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270210T200000Z
-DTEND:20270210T220000Z
+DTSTART:20270210T193000Z
+DTEND:20270210T213000Z
 SUMMARY:⚽️ Coventry City v Liverpool
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -3732,13 +3519,13 @@ UID:6a35075a54aa8848ab04ba11
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 25 | Follow the game on Matchday Live 
- | #COVLIV\n\nMatchday Live\nhttps://premlge.co/f/2gRZbS/3NSJK\n\nShop Offic
- ial Coventry City Merchandise\nhttps://premlge.co/f/2gRZbW/3NSJK\n\nDownloa
- d the Coventry City App\nhttps://premlge.co/f/2qCHpq/3NSJK\n\nShop Official
-  Liverpool Merchandise\nhttps://premlge.co/f/2gRZc7/3NSJK\n\nDownload the L
- iverpool App\nhttps://premlge.co/f/2gRZcd/3NSJK\n\nManage my ECAL\nhttps://
- premlge.co/f/2gRZcy/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 25 | Watch live on UK - TNT Sports | #
+ COVLIV\n\nWatch Live\nhttps://premlge.co/f/2z6vdk/3NSJK\n\nMatchday Live\nh
+ ttps://premlge.co/f/2gRZbS/3NSJK\n\nShop Official Coventry City Merchandise
+ \nhttps://premlge.co/f/2gRZbW/3NSJK\n\nDownload the Coventry City App\nhttp
+ s://premlge.co/f/2qCHpq/3NSJK\n\nShop Official Liverpool Merchandise\nhttps
+ ://premlge.co/f/2gRZc7/3NSJK\n\nDownload the Liverpool App\nhttps://premlge
+ .co/f/2gRZcd/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRZcy/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -3746,38 +3533,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Selhurst Park\, London
-X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270210T200000Z
-DTEND:20270210T220000Z
-SUMMARY:⚽️ Crystal Palace v Brentford
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35075a54aa8848ab04ba12
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 25 | Follow the game on Matchday Live 
- | #CRYBRE\n\nMatchday Live\nhttps://premlge.co/f/2gRZcQ/3NSJK\n\nLatest Cry
- stal Palace News\nhttps://premlge.co/f/2qCHpG/3NSJK\n\nCrystal Palace on X\
- nhttps://premlge.co/f/2gRZd1/3NSJK\n\nLatest Brentford News\nhttps://premlg
- e.co/f/2qCHpQ/3NSJK\n\nBrentford on X\nhttps://premlge.co/f/2gRZd6/3NSJK\n\
- nManage my ECAL\nhttps://premlge.co/f/2gRZdn/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Craven Cottage\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270210T200000Z
-DTEND:20270210T220000Z
+DTSTART:20270210T193000Z
+DTEND:20270210T213000Z
 SUMMARY:⚽️ Fulham v Nottingham Forest
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -3785,12 +3546,14 @@ UID:6a35075a54aa884dc433f442
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 25 | Follow the game on Matchday Live 
- | #FULFOR\n\nMatchday Live\nhttps://premlge.co/f/2gRZfn/3NSJK\n\nLatest Ful
- ham News\nhttps://premlge.co/f/2qCtZG/3NSJK\n\nFulham on X\nhttps://premlge
- .co/f/2gRZfy/3NSJK\n\nLatest Nottingham Forest News\nhttps://premlge.co/f/2
- qCtZR/3NSJK\n\nNottingham Forest on X\nhttps://premlge.co/f/2gRZfM/3NSJK\n\
- nManage my ECAL\nhttps://premlge.co/f/2gRZg2/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 25 | Watch live on UK - TNT Sports | #
+ FULFOR\n\nWatch Live\nhttps://premlge.co/f/2z6vdq/3NSJK\n\nMatchday Live\nh
+ ttps://premlge.co/f/2gRZfn/3NSJK\n\nShop Official Fulham Merchandise\nhttps
+ ://premlge.co/f/2qTPYZ/3NSJK\n\nDownload the Fulham App\nhttps://premlge.co
+ /f/2qTPZ6/3NSJK\n\nShop Official Nottingham Forest Merchandise\nhttps://pre
+ mlge.co/f/2qTPZd/3NSJK\n\nDownload the Nottingham Forest App\nhttps://preml
+ ge.co/f/2qTPZn/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRZg2/3NSJK\n
+ \n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -3798,12 +3561,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Hill Dickinson Stadium\, Liverpool
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270210T200000Z
-DTEND:20270210T220000Z
+DTSTART:20270210T193000Z
+DTEND:20270210T213000Z
 SUMMARY:⚽️ Everton v Leeds United
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -3811,13 +3574,13 @@ UID:6a35075a54aa8848ab04ba13
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 25 | Follow the game on Matchday Live 
- | #EVELEE\n\nMatchday Live\nhttps://premlge.co/f/2gRZdH/3NSJK\n\nShop Offic
- ial Everton Merchandise\nhttps://premlge.co/f/2qCtZ3/3NSJK\n\nDownload the 
- Everton App\nhttps://premlge.co/f/2qCtZ9/3NSJK\n\nShop Official Leeds Unite
- d Merchandise\nhttps://premlge.co/f/2gRZdY/3NSJK\n\nDownload the Leeds Unit
- ed App\nhttps://premlge.co/f/2qCtZp/3NSJK\n\nManage my ECAL\nhttps://premlg
- e.co/f/2gRZfc/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 25 | Watch live on UK - TNT Sports | #
+ EVELEE\n\nWatch Live\nhttps://premlge.co/f/2z6vdt/3NSJK\n\nMatchday Live\nh
+ ttps://premlge.co/f/2gRZdH/3NSJK\n\nLatest Everton News\nhttps://premlge.co
+ /f/2qTPYq/3NSJK\n\nEverton on X\nhttps://premlge.co/f/2gRZdT/3NSJK\n\nLates
+ t Leeds United News\nhttps://premlge.co/f/2qTPYz/3NSJK\n\nLeeds United on X
+ \nhttps://premlge.co/f/2nB7GR/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f
+ /2gRZfc/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -3825,12 +3588,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Portman Road\, Ipswich
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270210T200000Z
-DTEND:20270210T220000Z
+DTSTART:20270211T200000Z
+DTEND:20270211T220000Z
 SUMMARY:⚽️ Ipswich Town v Arsenal
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -3838,12 +3601,13 @@ UID:6a35075a54aa884dc433f444
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 25 | Follow the game on Matchday Live 
- | #IPSARS\n\nMatchday Live\nhttps://premlge.co/f/2gRZkF/3NSJK\n\nLatest Ips
- wich Town News\nhttps://premlge.co/f/2gRZkL/3NSJK\n\nIpswich Town on X\nhtt
- ps://premlge.co/f/2gRZl8/3NSJK\n\nLatest Arsenal News\nhttps://premlge.co/f
- /2gRZlh/3NSJK\n\nArsenal on X\nhttps://premlge.co/f/2gRZlp/3NSJK\n\nManage 
- my ECAL\nhttps://premlge.co/f/2gRZlF/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 25 | Watch live on UK - TNT Sports | #
+ IPSARS\n\nWatch Live\nhttps://premlge.co/f/2z6vdy/3NSJK\n\nMatchday Live\nh
+ ttps://premlge.co/f/2gRZkF/3NSJK\n\nLatest Ipswich Town News\nhttps://preml
+ ge.co/f/2gRZkL/3NSJK\n\nIpswich Town on X\nhttps://premlge.co/f/2gRZl8/3NSJ
+ K\n\nLatest Arsenal News\nhttps://premlge.co/f/2gRZlh/3NSJK\n\nArsenal on X
+ \nhttps://premlge.co/f/2gRZlp/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f
+ /2gRZlF/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -3851,12 +3615,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Old Trafford\, Manchester
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270210T200000Z
-DTEND:20270210T220000Z
+DTSTART:20270209T201500Z
+DTEND:20270209T221500Z
 SUMMARY:⚽️ Manchester United v Brighton & Hove Albion
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -3864,13 +3628,13 @@ UID:6a35075a54aa884dc433f445
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 25 | Follow the game on Matchday Live 
- | #MUNBHA\n\nMatchday Live\nhttps://premlge.co/f/2gRZm8/3NSJK\n\nShop Offic
- ial Manchester United Merchandise\nhttps://premlge.co/f/2qCv1X/3NSJK\n\nDow
- nload the Manchester United App\nhttps://premlge.co/f/2gRZmj/3NSJK\n\nShop 
- Official Brighton & Hove Albion Merchandise\nhttps://premlge.co/f/2qCv23/3N
- SJK\n\nDownload the Brighton & Hove Albion App\nhttps://premlge.co/f/2gRZms
- /3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gRZmL/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 25 | Watch live on UK - TNT Sports | #
+ MUNBHA\n\nWatch Live\nhttps://premlge.co/f/2z6vdG/3NSJK\n\nMatchday Live\nh
+ ttps://premlge.co/f/2gRZm8/3NSJK\n\nLatest Manchester United News\nhttps://
+ premlge.co/f/2qTQ1C/3NSJK\n\nManchester United on X\nhttps://premlge.co/f/2
+ qTQ1M/3NSJK\n\nLatest Brighton & Hove Albion News\nhttps://premlge.co/f/2qT
+ Q1R/3NSJK\n\nBrighton & Hove Albion on X\nhttps://premlge.co/f/2qTQ21/3NSJK
+ \n\nManage my ECAL\nhttps://premlge.co/f/2gRZmL/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -3878,12 +3642,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:St. James' Park\, Newcastle
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270210T200000Z
-DTEND:20270210T220000Z
+DTSTART:20270210T193000Z
+DTEND:20270210T213000Z
 SUMMARY:⚽️ Newcastle United v Chelsea
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -3891,12 +3655,13 @@ UID:6a35075a54aa8848ab04ba16
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 25 | Follow the game on Matchday Live 
- | #NEWCHE\n\nMatchday Live\nhttps://premlge.co/f/2gS1f5/3NSJK\n\nLatest New
- castle United News\nhttps://premlge.co/f/2qCv2v/3NSJK\n\nNewcastle United o
- n X\nhttps://premlge.co/f/2gS1fl/3NSJK\n\nLatest Chelsea News\nhttps://prem
- lge.co/f/2qCv2C/3NSJK\n\nChelsea on X\nhttps://premlge.co/f/2gS1fw/3NSJK\n\
- nManage my ECAL\nhttps://premlge.co/f/2gS1fM/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 25 | Watch live on UK - TNT Sports | #
+ NEWCHE\n\nWatch Live\nhttps://premlge.co/f/2z6vdP/3NSJK\n\nMatchday Live\nh
+ ttps://premlge.co/f/2gS1f5/3NSJK\n\nLatest Newcastle United News\nhttps://p
+ remlge.co/f/2qCv2v/3NSJK\n\nNewcastle United on X\nhttps://premlge.co/f/2gS
+ 1fl/3NSJK\n\nLatest Chelsea News\nhttps://premlge.co/f/2qCv2C/3NSJK\n\nChel
+ sea on X\nhttps://premlge.co/f/2gS1fw/3NSJK\n\nManage my ECAL\nhttps://prem
+ lge.co/f/2gS1fM/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -3904,12 +3669,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Tottenham Hotspur Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270210T200000Z
-DTEND:20270210T220000Z
+DTSTART:20270210T201500Z
+DTEND:20270210T221500Z
 SUMMARY:⚽️ Tottenham Hotspur v Manchester City
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -3917,13 +3682,14 @@ UID:6a35075a54aa8848ab04ba17
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
-DESCRIPTION:Premier League Matchweek 25 | Follow the game on Matchday Live 
- | #TOTMCI\n\nMatchday Live\nhttps://premlge.co/f/2gS1g5/3NSJK\n\nShop Offic
- ial Tottenham Hotspur Merchandise\nhttps://premlge.co/f/2gS1g9/3NSJK\n\nDow
- nload the Tottenham Hotspur App\nhttps://premlge.co/f/2qCv2Z/3NSJK\n\nShop 
- Official Manchester City Merchandise\nhttps://premlge.co/f/2qCv38/3NSJK\n\n
- Download the Manchester City App\nhttps://premlge.co/f/2qCv3f/3NSJK\n\nMana
- ge my ECAL\nhttps://premlge.co/f/2gS1gK/3NSJK\n\n
+DESCRIPTION:Premier League Matchweek 25 | Watch live on UK - TNT Sports | #
+ TOTMCI\n\nWatch Live\nhttps://premlge.co/f/2z6vdX/3NSJK\n\nMatchday Live\nh
+ ttps://premlge.co/f/2gS1g5/3NSJK\n\nShop Official Tottenham Hotspur Merchan
+ dise\nhttps://premlge.co/f/2gS1g9/3NSJK\n\nDownload the Tottenham Hotspur A
+ pp\nhttps://premlge.co/f/2qCv2Z/3NSJK\n\nShop Official Manchester City Merc
+ handise\nhttps://premlge.co/f/2qCv38/3NSJK\n\nDownload the Manchester City 
+ App\nhttps://premlge.co/f/2qCv3f/3NSJK\n\nManage my ECAL\nhttps://premlge.c
+ o/f/2gS1gK/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -3931,12 +3697,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Emirates Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270220T150000Z
-DTEND:20270220T170000Z
+DTSTART:20270220T123000Z
+DTEND:20270220T143000Z
 SUMMARY:⚽️ Arsenal v Fulham
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -3945,11 +3711,12 @@ PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Premier League Matchweek 26 | Follow the game on Matchday Live 
- | #ARSFUL\n\nMatchday Live\nhttps://premlge.co/f/2gS1gY/3NSJK\n\nLatest Ars
- enal News\nhttps://premlge.co/f/2gS1h5/3NSJK\n\nArsenal on X\nhttps://preml
- ge.co/f/2gS1hc/3NSJK\n\nLatest Fulham News\nhttps://premlge.co/f/2qCv3H/3NS
- JK\n\nFulham on X\nhttps://premlge.co/f/2gS1ht/3NSJK\n\nManage my ECAL\nhtt
- ps://premlge.co/f/2gS1hV/3NSJK\n\n
+ | #ARSFUL\n\nMatchday Live\nhttps://premlge.co/f/2gS1gY/3NSJK\n\nShop Offic
+ ial Arsenal Merchandise\nhttps://premlge.co/f/2qTQ2W/3NSJK\n\nDownload the 
+ Arsenal App\nhttps://premlge.co/f/2qTQ31/3NSJK\n\nShop Official Fulham Merc
+ handise\nhttps://premlge.co/f/2qTQ36/3NSJK\n\nDownload the Fulham App\nhttp
+ s://premlge.co/f/2qTQ3c/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gS1h
+ V/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -3957,8 +3724,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Vitality Stadium\, Bournemouth
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270220T150000Z
@@ -3984,8 +3751,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Gtech Community Stadium\, Brentford
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270220T150000Z
@@ -4010,12 +3777,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:American Express Stadium\, Falmer
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270220T150000Z
-DTEND:20270220T170000Z
+DTSTART:20270222T200000Z
+DTEND:20270222T220000Z
 SUMMARY:⚽️ Brighton & Hove Albion v Tottenham Hotspur
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -4037,8 +3804,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Elland Road\, Leeds
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270220T150000Z
@@ -4064,12 +3831,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Anfield\, Liverpool
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270220T150000Z
-DTEND:20270220T170000Z
+DTSTART:20270221T140000Z
+DTEND:20270221T160000Z
 SUMMARY:⚽️ Liverpool v Hull City
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -4078,11 +3845,12 @@ PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Premier League Matchweek 26 | Follow the game on Matchday Live 
- | #LIVHUL\n\nMatchday Live\nhttps://premlge.co/f/2gS1nJ/3NSJK\n\nLatest Liv
- erpool News\nhttps://premlge.co/f/2qCv6W/3NSJK\n\nLiverpool on X\nhttps://p
- remlge.co/f/2gS1p5/3NSJK\n\nLatest Hull City News\nhttps://premlge.co/f/2qC
- v75/3NSJK\n\nHull City on X\nhttps://premlge.co/f/2gS1pv/3NSJK\n\nManage my
-  ECAL\nhttps://premlge.co/f/2gS1q6/3NSJK\n\n
+ | #LIVHUL\n\nMatchday Live\nhttps://premlge.co/f/2gS1nJ/3NSJK\n\nShop Offic
+ ial Liverpool Merchandise\nhttps://premlge.co/f/2qTQ5D/3NSJK\n\nDownload th
+ e Liverpool App\nhttps://premlge.co/f/2qTQ5L/3NSJK\n\nShop Official Hull Ci
+ ty Merchandise\nhttps://premlge.co/f/2qTQ5S/3NSJK\n\nDownload the Hull City
+  App\nhttps://premlge.co/f/2qTQ5W/3NSJK\n\nManage my ECAL\nhttps://premlge.
+ co/f/2gS1q6/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -4090,12 +3858,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Etihad Stadium\, Manchester
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270220T150000Z
-DTEND:20270220T170000Z
+DTSTART:20270220T173000Z
+DTEND:20270220T193000Z
 SUMMARY:⚽️ Manchester City v Newcastle United
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -4104,12 +3872,11 @@ PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Premier League Matchweek 26 | Follow the game on Matchday Live 
- | #MCINEW\n\nMatchday Live\nhttps://premlge.co/f/2gS18b/3NSJK\n\nShop Offic
- ial Manchester City Merchandise\nhttps://premlge.co/f/2qCv7t/3NSJK\n\nDownl
- oad the Manchester City App\nhttps://premlge.co/f/2qCv7G/3NSJK\n\nShop Offi
- cial Newcastle United Merchandise\nhttps://premlge.co/f/2gS18v/3NSJK\n\nDow
- nload the Newcastle United App\nhttps://premlge.co/f/2gS18B/3NSJK\n\nManage
-  my ECAL\nhttps://premlge.co/f/2gS193/3NSJK\n\n
+ | #MCINEW\n\nMatchday Live\nhttps://premlge.co/f/2gS18b/3NSJK\n\nLatest Man
+ chester City News\nhttps://premlge.co/f/2qTQ6g/3NSJK\n\nManchester City on 
+ X\nhttps://premlge.co/f/2qTQ6p/3NSJK\n\nLatest Newcastle United News\nhttps
+ ://premlge.co/f/2qTQ6v/3NSJK\n\nNewcastle United on X\nhttps://premlge.co/f
+ /2qTQ6K/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f/2gS193/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -4117,12 +3884,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:The City Ground\, Nottingham
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270220T150000Z
-DTEND:20270220T170000Z
+DTSTART:20270221T163000Z
+DTEND:20270221T183000Z
 SUMMARY:⚽️ Nottingham Forest v Manchester United
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -4144,8 +3911,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stadium of Light\, Sunderland
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270220T150000Z
@@ -4171,12 +3938,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Villa Park\, Birmingham
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270227T150000Z
-DTEND:20270227T170000Z
+DTSTART:20270228T140000Z
+DTEND:20270228T160000Z
 SUMMARY:⚽️ Aston Villa v Chelsea
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -4185,11 +3952,12 @@ PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Premier League Matchweek 27 | Follow the game on Matchday Live 
- | #VILCHE\n\nMatchday Live\nhttps://premlge.co/f/2gS1bW/3NSJK\n\nLatest Ast
- on Villa News\nhttps://premlge.co/f/2qCv9d/3NSJK\n\nAston Villa on X\nhttps
- ://premlge.co/f/2gS1c6/3NSJK\n\nLatest Chelsea News\nhttps://premlge.co/f/2
- qCv9k/3NSJK\n\nChelsea on X\nhttps://premlge.co/f/2gS1cj/3NSJK\n\nManage my
-  ECAL\nhttps://premlge.co/f/2gS1cM/3NSJK\n\n
+ | #VILCHE\n\nMatchday Live\nhttps://premlge.co/f/2gS1bW/3NSJK\n\nShop Offic
+ ial Aston Villa Merchandise\nhttps://premlge.co/f/2qTR8y/3NSJK\n\nDownload 
+ the Aston Villa App\nhttps://premlge.co/f/2qTR8D/3NSJK\n\nShop Official Che
+ lsea Merchandise\nhttps://premlge.co/f/2qTR8K/3NSJK\n\nDownload the Chelsea
+  App\nhttps://premlge.co/f/2qTR8N/3NSJK\n\nManage my ECAL\nhttps://premlge.
+ co/f/2gS1cM/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -4197,8 +3965,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Coventry Building Society Arena\, Coventry
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270227T150000Z
@@ -4224,8 +3992,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Selhurst Park\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270227T150000Z
@@ -4250,8 +4018,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Hill Dickinson Stadium\, Liverpool
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270227T150000Z
@@ -4277,12 +4045,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:MKM Stadium\, Hull
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270227T150000Z
-DTEND:20270227T170000Z
+DTSTART:20270227T123000Z
+DTEND:20270227T143000Z
 SUMMARY:⚽️ Hull City v Manchester City
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -4304,8 +4072,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Portman Road\, Ipswich
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270227T150000Z
@@ -4331,12 +4099,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Old Trafford\, Manchester
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270227T150000Z
-DTEND:20270227T170000Z
+DTSTART:20270228T163000Z
+DTEND:20270228T183000Z
 SUMMARY:⚽️ Manchester United v Arsenal
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -4345,12 +4113,11 @@ PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Premier League Matchweek 27 | Follow the game on Matchday Live 
- | #MUNARS\n\nMatchday Live\nhttps://premlge.co/f/2gS1FK/3NSJK\n\nShop Offic
- ial Manchester United Merchandise\nhttps://premlge.co/f/2qCvdq/3NSJK\n\nDow
- nload the Manchester United App\nhttps://premlge.co/f/2gS1G7/3NSJK\n\nShop 
- Official Arsenal Merchandise\nhttps://premlge.co/f/2qCvdD/3NSJK\n\nDownload
-  the Arsenal App\nhttps://premlge.co/f/2qCvdJ/3NSJK\n\nManage my ECAL\nhttp
- s://premlge.co/f/2gS1Ht/3NSJK\n\n
+ | #MUNARS\n\nMatchday Live\nhttps://premlge.co/f/2gS1FK/3NSJK\n\nLatest Man
+ chester United News\nhttps://premlge.co/f/2qTQbs/3NSJK\n\nManchester United
+  on X\nhttps://premlge.co/f/2qTQbD/3NSJK\n\nLatest Arsenal News\nhttps://pr
+ emlge.co/f/2qTQbJ/3NSJK\n\nArsenal on X\nhttps://premlge.co/f/2qTQbN/3NSJK\
+ n\nManage my ECAL\nhttps://premlge.co/f/2gS1Ht/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -4358,8 +4125,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Vitality Stadium\, Bournemouth
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270303T200000Z
@@ -4385,12 +4152,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Tottenham Hotspur Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
-DTSTART:20270227T150000Z
-DTEND:20270227T170000Z
+DTSTART:20270227T173000Z
+DTEND:20270227T193000Z
 SUMMARY:⚽️ Tottenham Hotspur v Liverpool
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -4399,12 +4166,11 @@ PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Premier League Matchweek 27 | Follow the game on Matchday Live 
- | #TOTLIV\n\nMatchday Live\nhttps://premlge.co/f/2gS1LT/3NSJK\n\nShop Offic
- ial Tottenham Hotspur Merchandise\nhttps://premlge.co/f/2gS1Mb/3NSJK\n\nDow
- nload the Tottenham Hotspur App\nhttps://premlge.co/f/2qCvfp/3NSJK\n\nShop 
- Official Liverpool Merchandise\nhttps://premlge.co/f/2gS1MG/3NSJK\n\nDownlo
- ad the Liverpool App\nhttps://premlge.co/f/2gS1MR/3NSJK\n\nManage my ECAL\n
- https://premlge.co/f/2gS1NK/3NSJK\n\n
+ | #TOTLIV\n\nMatchday Live\nhttps://premlge.co/f/2gS1LT/3NSJK\n\nLatest Tot
+ tenham Hotspur News\nhttps://premlge.co/f/2qTQcs/3NSJK\n\nTottenham Hotspur
+  on X\nhttps://premlge.co/f/2qTQcB/3NSJK\n\nLatest Liverpool News\nhttps://
+ premlge.co/f/2qTQcG/3NSJK\n\nLiverpool on X\nhttps://premlge.co/f/2qTQcL/3N
+ SJK\n\nManage my ECAL\nhttps://premlge.co/f/2gS1NK/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -4412,8 +4178,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Emirates Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270303T200000Z
@@ -4438,8 +4204,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Gtech Community Stadium\, Brentford
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270303T200000Z
@@ -4464,8 +4230,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stamford Bridge\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270303T200000Z
@@ -4490,8 +4256,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Elland Road\, Leeds
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270303T200000Z
@@ -4517,8 +4283,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Anfield\, Liverpool
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270303T200000Z
@@ -4543,8 +4309,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:The City Ground\, Nottingham
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270303T200000Z
@@ -4569,8 +4335,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Etihad Stadium\, Manchester
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270303T200000Z
@@ -4596,8 +4362,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stadium of Light\, Sunderland
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270303T200000Z
@@ -4623,8 +4389,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Elland Road\, Leeds
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270313T150000Z
@@ -4650,8 +4416,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stamford Bridge\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270313T150000Z
@@ -4676,8 +4442,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Coventry Building Society Arena\, Coventry
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270313T150000Z
@@ -4703,8 +4469,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Selhurst Park\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270313T150000Z
@@ -4729,8 +4495,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Old Trafford\, Manchester
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270313T150000Z
@@ -4756,8 +4522,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Anfield\, Liverpool
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270313T150000Z
@@ -4782,8 +4548,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stadium of Light\, Sunderland
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270313T150000Z
@@ -4808,8 +4574,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Tottenham Hotspur Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270313T150000Z
@@ -4835,8 +4601,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Emirates Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270320T150000Z
@@ -4861,8 +4627,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Gtech Community Stadium\, Brentford
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270320T150000Z
@@ -4888,8 +4654,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:American Express Stadium\, Falmer
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270320T150000Z
@@ -4915,8 +4681,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Hill Dickinson Stadium\, Liverpool
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270320T150000Z
@@ -4942,8 +4708,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Craven Cottage\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270320T150000Z
@@ -4968,8 +4734,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:MKM Stadium\, Hull
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270320T150000Z
@@ -4995,8 +4761,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Portman Road\, Ipswich
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270320T150000Z
@@ -5021,8 +4787,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Etihad Stadium\, Manchester
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270320T150000Z
@@ -5048,8 +4814,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:St. James' Park\, Newcastle
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270320T150000Z
@@ -5074,8 +4840,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:The City Ground\, Nottingham
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270320T150000Z
@@ -5101,8 +4867,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Villa Park\, Birmingham
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270410T140000Z
@@ -5127,8 +4893,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stamford Bridge\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270410T140000Z
@@ -5153,8 +4919,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Coventry Building Society Arena\, Coventry
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270410T140000Z
@@ -5180,8 +4946,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Vitality Stadium\, Bournemouth
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270410T140000Z
@@ -5207,8 +4973,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Selhurst Park\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270410T140000Z
@@ -5233,8 +4999,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Elland Road\, Leeds
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270410T140000Z
@@ -5260,8 +5026,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Old Trafford\, Manchester
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270410T140000Z
@@ -5287,8 +5053,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stadium of Light\, Sunderland
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270410T140000Z
@@ -5313,8 +5079,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:American Express Stadium\, Falmer
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270417T140000Z
@@ -5339,8 +5105,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Emirates Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270417T140000Z
@@ -5365,8 +5131,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Gtech Community Stadium\, Brentford
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270417T140000Z
@@ -5392,8 +5158,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Hill Dickinson Stadium\, Liverpool
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270417T140000Z
@@ -5419,8 +5185,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Portman Road\, Ipswich
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270417T140000Z
@@ -5445,8 +5211,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:MKM Stadium\, Hull
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270417T140000Z
@@ -5472,8 +5238,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Hill Dickinson Stadium\, Liverpool
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270424T140000Z
@@ -5498,8 +5264,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:St. James' Park\, Newcastle
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270417T140000Z
@@ -5524,8 +5290,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:The City Ground\, Nottingham
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270417T140000Z
@@ -5551,8 +5317,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Vitality Stadium\, Bournemouth
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270424T140000Z
@@ -5578,8 +5344,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Gtech Community Stadium\, Brentford
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270424T140000Z
@@ -5604,8 +5370,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Tottenham Hotspur Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270424T140000Z
@@ -5630,8 +5396,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stamford Bridge\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270424T140000Z
@@ -5657,8 +5423,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Elland Road\, Leeds
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270424T140000Z
@@ -5684,8 +5450,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Old Trafford\, Manchester
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270424T140000Z
@@ -5710,8 +5476,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:St. James' Park\, Newcastle
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270424T140000Z
@@ -5737,8 +5503,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:The City Ground\, Nottingham
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270424T140000Z
@@ -5763,8 +5529,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Villa Park\, Birmingham
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270424T140000Z
@@ -5790,8 +5556,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Emirates Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270501T140000Z
@@ -5816,8 +5582,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Coventry Building Society Arena\, Coventry
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270501T140000Z
@@ -5842,8 +5608,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Selhurst Park\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270501T140000Z
@@ -5869,8 +5635,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Craven Cottage\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270501T140000Z
@@ -5895,8 +5661,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:MKM Stadium\, Hull
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270501T140000Z
@@ -5922,8 +5688,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Portman Road\, Ipswich
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270501T140000Z
@@ -5948,8 +5714,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Anfield\, Liverpool
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270501T140000Z
@@ -5975,8 +5741,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Etihad Stadium\, Manchester
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270501T140000Z
@@ -6001,8 +5767,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:American Express Stadium\, Falmer
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270508T140000Z
@@ -6027,8 +5793,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:St. James' Park\, Newcastle
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270508T140000Z
@@ -6054,8 +5820,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Craven Cottage\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270508T140000Z
@@ -6080,8 +5846,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Elland Road\, Leeds
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270508T140000Z
@@ -6107,8 +5873,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Etihad Stadium\, Manchester
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270508T140000Z
@@ -6133,8 +5899,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:The City Ground\, Nottingham
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270508T140000Z
@@ -6159,8 +5925,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Vitality Stadium\, Bournemouth
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270508T140000Z
@@ -6186,8 +5952,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Stadium of Light\, Sunderland
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270515T140000Z
@@ -6212,8 +5978,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Selhurst Park\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270515T140000Z
@@ -6239,8 +6005,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:MKM Stadium\, Hull
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270515T140000Z
@@ -6266,8 +6032,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Portman Road\, Ipswich
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270515T140000Z
@@ -6292,8 +6058,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Old Trafford\, Manchester
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270515T140000Z
@@ -6318,8 +6084,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Anfield\, Liverpool
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270515T140000Z
@@ -6345,8 +6111,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Elland Road\, Leeds
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270523T140000Z
@@ -6371,8 +6137,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Tottenham Hotspur Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270523T140000Z
@@ -6398,8 +6164,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Hill Dickinson Stadium\, Liverpool
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270523T140000Z
@@ -6425,8 +6191,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Craven Cottage\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270523T140000Z
@@ -6451,8 +6217,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Vitality Stadium\, Bournemouth
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270523T140000Z
@@ -6478,8 +6244,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Etihad Stadium\, Manchester
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270523T140000Z
@@ -6504,8 +6270,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:The City Ground\, Nottingham
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270523T140000Z
@@ -6530,8 +6296,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Gtech Community Stadium\, Brentford
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270523T140000Z
@@ -6557,8 +6323,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Emirates Stadium\, London
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270530T150000Z
@@ -6583,8 +6349,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Villa Park\, Birmingham
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270530T150000Z
@@ -6610,8 +6376,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Coventry Building Society Arena\, Coventry
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270530T150000Z
@@ -6637,8 +6403,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:MKM Stadium\, Hull
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270530T150000Z
@@ -6664,8 +6430,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Anfield\, Liverpool
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270530T150000Z
@@ -6691,8 +6457,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Old Trafford\, Manchester
 X-ECAL-SCHEDULE:574cf4a5cfc62813000044a9
 DTSTART:20270530T150000Z
@@ -6717,16 +6483,16 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
-DTSTART:20261205T110000Z
-DTEND:20261205T111500Z
-SUMMARY:FPL Deadline - Gameweek 14
+DTSTART:20270220T133000Z
+DTEND:20270220T134500Z
+SUMMARY:FPL Deadline - Gameweek 26
 TRANSP:TRANSPARENT
 SEQUENCE:0
-UID:68f0e77554aa883510057121
+UID:695551b154aa88b8c025ce12
 PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
@@ -6739,11 +6505,11 @@ DESCRIPTION:Are you ready to conquer another Gameweek? It’s time to tweak
  ks off.\n\nBut stay sharp - fixtures (and deadlines!) can shift\, and every
   point matters. Don’t get caught napping while your FPL rivals rack up th
  e points! 👀 Stay alert. Stay ahead. 👊📈\n\nPlay Now\nhttps://premlg
- e.co/f/272W72/3NSJK\n\nLatest Injury News\nhttps://premlge.co/f/2qwsfD/3NSJ
- K\n\nFPL Hints\nhttps://premlge.co/f/272W74/3NSJK\n\nStatistics\nhttps://pr
- emlge.co/f/272W73/3NSJK\n\nFacebook\nhttps://premlge.co/f/272W75/3NSJK\n\nX
- \nhttps://premlge.co/f/272W76/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f
- /272W79/3NSJK\n\n
+ e.co/f/29TmLb/3NSJK\n\nLatest Injury News\nhttps://premlge.co/f/2ccXb8/3NSJ
+ K\n\nFPL Hints\nhttps://premlge.co/f/29TmLd/3NSJK\n\nStatistics\nhttps://pr
+ emlge.co/f/29TmLc/3NSJK\n\nFacebook\nhttps://premlge.co/f/29TmLf/3NSJK\n\nX
+ \nhttps://premlge.co/f/29TmLg/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f
+ /29TmLk/3NSJK\n\n
 BEGIN:VALARM
 TRIGGER:-P1DT
 ACTION:DISPLAY
@@ -6756,8 +6522,47 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
+LOCATION:Fantasy Premier League
+X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
+DTSTART:20270227T133000Z
+DTEND:20270227T134500Z
+SUMMARY:FPL Deadline - Gameweek 27
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:695551b154aa88a3e459aaed
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Are you ready to conquer another Gameweek? It’s time to tweak
+  your FPL squad! 💪\n\nWhether you trust the tactics board or go with you
+ r gut - there’s no right or wrong way to play - there is only YOUR way. 
+ 😍\n\nSo\, check your team\, lock in your captain\, confirm your bench or
+ der\, and use your chips or transfers before the deadline if you want them 
+ to count. ‼️\n\n⏰ Deadlines are 90 minutes before the first match kic
+ ks off.\n\nBut stay sharp - fixtures (and deadlines!) can shift\, and every
+  point matters. Don’t get caught napping while your FPL rivals rack up th
+ e points! 👀 Stay alert. Stay ahead. 👊📈\n\nPlay Now\nhttps://premlg
+ e.co/f/29TmLl/3NSJK\n\nLatest Injury News\nhttps://premlge.co/f/2ccXbd/3NSJ
+ K\n\nFPL Hints\nhttps://premlge.co/f/29TmLn/3NSJK\n\nStatistics\nhttps://pr
+ emlge.co/f/29TmLm/3NSJK\n\nFacebook\nhttps://premlge.co/f/29TmLp/3NSJK\n\nX
+ \nhttps://premlge.co/f/29TmLq/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f
+ /29TmLt/3NSJK\n\n
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
 DTSTART:20261212T133000Z
@@ -6795,8 +6600,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
 DTSTART:20261219T110000Z
@@ -6835,8 +6640,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
 DTSTART:20261226T110000Z
@@ -6874,8 +6679,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
 DTSTART:20261229T180000Z
@@ -6913,8 +6718,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
 DTSTART:20270101T183000Z
@@ -6952,8 +6757,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
 DTSTART:20270105T180000Z
@@ -6991,12 +6796,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
-DTSTART:20270116T133000Z
-DTEND:20270116T134500Z
+DTSTART:20270116T110000Z
+DTEND:20270116T111500Z
 SUMMARY:FPL Deadline - Gameweek 21
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -7030,8 +6835,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
 DTSTART:20270123T133000Z
@@ -7069,12 +6874,12 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
-DTSTART:20270130T133000Z
-DTEND:20270130T134500Z
+DTSTART:20270130T110000Z
+DTEND:20270130T111500Z
 SUMMARY:FPL Deadline - Gameweek 23
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -7108,8 +6913,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
 DTSTART:20270206T133000Z
@@ -7147,8 +6952,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
 DTSTART:20270210T183000Z
@@ -7186,86 +6991,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Fantasy Premier League
-X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
-DTSTART:20270220T133000Z
-DTEND:20270220T134500Z
-SUMMARY:FPL Deadline - Gameweek 26
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:695551b154aa88b8c025ce12
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Are you ready to conquer another Gameweek? It’s time to tweak
-  your FPL squad! 💪\n\nWhether you trust the tactics board or go with you
- r gut - there’s no right or wrong way to play - there is only YOUR way. 
- 😍\n\nSo\, check your team\, lock in your captain\, confirm your bench or
- der\, and use your chips or transfers before the deadline if you want them 
- to count. ‼️\n\n⏰ Deadlines are 90 minutes before the first match kic
- ks off.\n\nBut stay sharp - fixtures (and deadlines!) can shift\, and every
-  point matters. Don’t get caught napping while your FPL rivals rack up th
- e points! 👀 Stay alert. Stay ahead. 👊📈\n\nPlay Now\nhttps://premlg
- e.co/f/29TmLb/3NSJK\n\nLatest Injury News\nhttps://premlge.co/f/2ccXb8/3NSJ
- K\n\nFPL Hints\nhttps://premlge.co/f/29TmLd/3NSJK\n\nStatistics\nhttps://pr
- emlge.co/f/29TmLc/3NSJK\n\nFacebook\nhttps://premlge.co/f/29TmLf/3NSJK\n\nX
- \nhttps://premlge.co/f/29TmLg/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f
- /29TmLk/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT2H
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
-LOCATION:Fantasy Premier League
-X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
-DTSTART:20270227T133000Z
-DTEND:20270227T134500Z
-SUMMARY:FPL Deadline - Gameweek 27
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:695551b154aa88a3e459aaed
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Are you ready to conquer another Gameweek? It’s time to tweak
-  your FPL squad! 💪\n\nWhether you trust the tactics board or go with you
- r gut - there’s no right or wrong way to play - there is only YOUR way. 
- 😍\n\nSo\, check your team\, lock in your captain\, confirm your bench or
- der\, and use your chips or transfers before the deadline if you want them 
- to count. ‼️\n\n⏰ Deadlines are 90 minutes before the first match kic
- ks off.\n\nBut stay sharp - fixtures (and deadlines!) can shift\, and every
-  point matters. Don’t get caught napping while your FPL rivals rack up th
- e points! 👀 Stay alert. Stay ahead. 👊📈\n\nPlay Now\nhttps://premlg
- e.co/f/29TmLl/3NSJK\n\nLatest Injury News\nhttps://premlge.co/f/2ccXbd/3NSJ
- K\n\nFPL Hints\nhttps://premlge.co/f/29TmLn/3NSJK\n\nStatistics\nhttps://pr
- emlge.co/f/29TmLm/3NSJK\n\nFacebook\nhttps://premlge.co/f/29TmLp/3NSJK\n\nX
- \nhttps://premlge.co/f/29TmLq/3NSJK\n\nManage my ECAL\nhttps://premlge.co/f
- /29TmLt/3NSJK\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT2H
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
 DTSTART:20270303T183000Z
@@ -7303,8 +7030,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
 DTSTART:20270313T133000Z
@@ -7342,8 +7069,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
 DTSTART:20270320T133000Z
@@ -7381,8 +7108,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
 DTSTART:20270410T123000Z
@@ -7422,8 +7149,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
 DTSTART:20270417T123000Z
@@ -7461,8 +7188,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
 DTSTART:20270424T123000Z
@@ -7500,8 +7227,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
 DTSTART:20270501T123000Z
@@ -7539,8 +7266,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
 DTSTART:20270508T123000Z
@@ -7578,8 +7305,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
 DTSTART:20270515T123000Z
@@ -7617,8 +7344,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
 DTSTART:20270523T123000Z
@@ -7656,8 +7383,8 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:20261218T213635Z
-DTSTAMP:20261218T213635Z
+LAST-MODIFIED:20261224T222936Z
+DTSTAMP:20261224T222936Z
 LOCATION:Fantasy Premier League
 X-ECAL-SCHEDULE:5b14f00053e3e8db7e8b4567
 DTSTART:20270530T133000Z
@@ -7783,39 +7510,6 @@ DESCRIPTION:English League Cup | Follow the live action on the Liverpool we
  nhttps://ecal.ai/f/2x51Pn/3NSJD\n\nFacebook\nhttps://ecal.ai/f/2x51Pq/3NSJD
  \n\nX\nhttps://ecal.ai/f/2x51Ps/3NSJD\n\nInstagram\nhttps://ecal.ai/f/2x51P
  v/3NSJD\n\nManage my ECAL\nhttps://ecal.ai/f/2x51PC/3NSJD\n\n
-BEGIN:VALARM
-TRIGGER:-P1DT
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT1H
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-LAST-MODIFIED:20261125T184318Z
-DTSTAMP:20261125T184318Z
-LOCATION:Anfield\, Liverpool
-X-ECAL-SCHEDULE:677e0a69d745973fb33fcd4a
-DTSTART:20270102T150000Z
-DTEND:20270102T170000Z
-SUMMARY:🔴⚽️ Liverpool vs Coventry City
-TRANSP:TRANSPARENT
-SEQUENCE:0
-UID:6a35078754aa8848ab04bf16
-PRIORITY:5
-X-MICROSOFT-CDO-IMPORTANCE:1
-CLASS:PUBLIC
-DESCRIPTION:Premier League | Follow the live action on the Liverpool websit
- e or App | Join in: #LIVCOV \n\nShow your colours\, shop official Liverpool
-  merchandise online. Worldwide shipping available. Shop now!\n\nMatch Centr
- e\nhttps://ecal.ai/f/2x7Byt/3NSJD\n\nAll Red Video\nhttps://ecal.ai/f/2gSPq
- s/3NSJD\n\nAll Red Membership\nhttps://ecal.ai/f/2gSPrp/3NSJD\n\nLFC Shop\n
- https://ecal.ai/f/2gSPsq/3NSJD\n\nFacebook\nhttps://ecal.ai/f/2gSPtP/3NSJD\
- n\nX\nhttps://ecal.ai/f/2gSPvF/3NSJD\n\nInstagram\nhttps://ecal.ai/f/2gSPwF
- /3NSJD\n\nManage my ECAL\nhttps://ecal.ai/f/2gSPzz/3NSJD\n\n
 BEGIN:VALARM
 TRIGGER:-P1DT
 ACTION:DISPLAY
@@ -8896,6 +8590,40 @@ DESCRIPTION:Premier League | Watch live on TalkSport\, UK - Sky Sports | Jo
  hop\nhttps://ecal.ai/f/2gSPdC/3NSJD\n\nFacebook\nhttps://ecal.ai/f/2gSPfv/3
  NSJD\n\nX\nhttps://ecal.ai/f/2gSPgz/3NSJD\n\nInstagram\nhttps://ecal.ai/f/2
  gSPhq/3NSJD\n\nManage my ECAL\nhttps://ecal.ai/f/2gSPkX/3NSJD\n\n
+X-ECAL-SCHEDULE:677e0a69d745973fb33fcd4a
+BEGIN:VALARM
+TRIGGER:-P1DT
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:00010101T000000Z
+DTSTAMP:00010101T000000Z
+LOCATION:Anfield\, Liverpool
+X-ECAL-SCHEDULE:
+DTSTART:20270102T150000Z
+DTEND:20270102T170000Z
+SUMMARY:🔴⚽️ Liverpool vs Coventry City
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6a35078754aa8848ab04bf16
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Premier League | Listen live on BBC Radio 5 Live | Join in: #LI
+ VCOV \n\nShow your colours\, shop official Liverpool merchandise online. Wo
+ rldwide shipping available. Shop now!\n\nMatch Centre\nhttps://ecal.ai/f/2x
+ 7Byt/3NSJD\n\nAll Red Video\nhttps://ecal.ai/f/2gSPqs/3NSJD\n\nAll Red Memb
+ ership\nhttps://ecal.ai/f/2gSPrp/3NSJD\n\nLFC Shop\nhttps://ecal.ai/f/2gSPs
+ q/3NSJD\n\nFacebook\nhttps://ecal.ai/f/2gSPtP/3NSJD\n\nX\nhttps://ecal.ai/f
+ /2gSPvF/3NSJD\n\nInstagram\nhttps://ecal.ai/f/2gSPwF/3NSJD\n\nManage my ECA
+ L\nhttps://ecal.ai/f/2gSPzz/3NSJD\n\n
 X-ECAL-SCHEDULE:677e0a69d745973fb33fcd4a
 BEGIN:VALARM
 TRIGGER:-P1DT
